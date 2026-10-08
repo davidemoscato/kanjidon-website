@@ -56,7 +56,7 @@ export async function referralLanding(request, env, catalog, fetchUpstream = fet
 <html lang="${escape(text.htmlLang)}" dir="${text.dir}" data-site-layout="home">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta name="color-scheme" content="light dark">
-<title>Kanjidon · ${escape(text.genericTitle)}</title><link rel="icon" href="/favicon.ico">
+<title>Kanjidon · ${escape(text.genericTitle)}</title><link rel="icon" href="/favicon.ico?v=0d4be7f5">
 <script src="/inner-theme.js?v=20260911-adaptive"></script>
 <link rel="stylesheet" href="/styles.css?v=20260905-review-swipe"><link rel="stylesheet" href="/site-theme.css?v=20260911-adaptive">
 <style>

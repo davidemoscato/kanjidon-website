@@ -2017,7 +2017,7 @@ export default {
       response.headers.set("X-Robots-Tag", "noindex, nofollow");
     } else if (
       pathname.startsWith("/assets/images/optimized/") ||
-      pathname === "/assets/images/og-image-wide.c3aa8cbc.png"
+      (pathname === "/assets/images/og-image-wide.c3aa8cbc.png" || pathname === "/assets/images/og-image-wide.82db35ca.png")
     ) {
       response.headers.set("Cache-Control", "public, max-age=31536000, immutable");
     } else if (pathname.startsWith("/assets/")) {
