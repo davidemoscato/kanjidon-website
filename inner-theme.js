@@ -8,7 +8,6 @@
     var STORAGE_KEY = "kanjidon-theme";
     var VALID_PREFERENCES = ["system", "light", "dark"];
     var labelsByLanguage = {
-    "ja": {"theme":"表示テーマ","system":"システム","light":"ライト","dark":"ダーク"},
     "en": {
         "theme": "Theme",
         "system": "System",
@@ -167,15 +166,15 @@
     },
     "uk": {
         "theme": "Тема",
-        "system": "Системная",
-        "light": "Светлая",
-        "dark": "Темная"
+        "system": "Системна",
+        "light": "Світла",
+        "dark": "Темна"
     },
     "uz": {
         "theme": "Mavzu",
         "system": "Tizim",
-        "light": "Yorug‘",
-        "dark": "Qorong‘i"
+        "light": "Yorugʻ",
+        "dark": "Qorongʻi"
     },
     "si": {
         "theme": "තේමාව",
@@ -217,19 +216,19 @@
         "theme": "ಥೀಮ್",
         "system": "ಸಿಸ್ಟಮ್",
         "light": "ಬೆಳಕು",
-        "dark": "ಥೀಮ್"
+        "dark": "ಕತ್ತಲೆ"
     },
     "mr": {
-        "theme": "Theme रूप",
-        "system": "System प्रणाली",
-        "light": "Light उजळ",
-        "dark": "Dark गडद"
+        "theme": "रूपसज्जा",
+        "system": "सिस्टम",
+        "light": "उजळ",
+        "dark": "गडद"
     },
     "te": {
-        "theme": "Theme థీమ్",
-        "system": "System సిస్టమ్",
-        "light": "Light వెలుగు",
-        "dark": "Dark చీకటి"
+        "theme": "థీమ్",
+        "system": "సిస్టమ్",
+        "light": "లైట్",
+        "dark": "డార్క్"
     },
     "nl": {
         "theme": "Thema",
@@ -248,6 +247,12 @@
         "system": "Systémový",
         "light": "Světlý",
         "dark": "Tmavý"
+    },
+    "ja": {
+        "theme": "表示テーマ",
+        "system": "システム",
+        "light": "ライト",
+        "dark": "ダーク"
     }
 };
     var systemDarkQuery = window.matchMedia("(prefers-color-scheme: dark)");
@@ -382,7 +387,59 @@
         (selected || menu.querySelector("button")).focus();
     }
 
+    function installLanguageMenu(selector) {
+        var nativeMenu = selector.tagName === "DETAILS";
+        var trigger = selector.querySelector("summary, .language-btn");
+        var list = selector.querySelector(".language-options, .language-dropdown");
+        if (!trigger || !list) return;
+
+        function isOpen() {
+            return nativeMenu ? selector.open : selector.hasAttribute("data-language-open");
+        }
+
+        function setOpen(open) {
+            if (nativeMenu) {
+                selector.open = open;
+            } else {
+                selector.toggleAttribute("data-language-open", open);
+                trigger.setAttribute("aria-expanded", String(open));
+                list.hidden = !open;
+            }
+        }
+
+        if (!nativeMenu) {
+            selector.dataset.languageMenu = "";
+            setOpen(false);
+            // Older pages attach different click handlers directly to the button.
+            selector.addEventListener("click", function (event) {
+                if (trigger.contains(event.target)) {
+                    event.stopPropagation();
+                    setOpen(!isOpen());
+                }
+            }, true);
+        }
+        document.addEventListener("click", function (event) {
+            if (isOpen() && !selector.contains(event.target)) setOpen(false);
+        }, true);
+        selector.addEventListener("keydown", function (event) {
+            if (event.key === "Escape" && isOpen()) {
+                event.preventDefault();
+                setOpen(false);
+                trigger.focus();
+            } else if (!nativeMenu && event.key === "ArrowDown" && event.target === trigger) {
+                event.preventDefault();
+                event.stopPropagation();
+                setOpen(true);
+                list.querySelector("a")?.focus();
+            }
+        }, true);
+        selector.addEventListener("focusout", function (event) {
+            if (event.relatedTarget && !selector.contains(event.relatedTarget)) setOpen(false);
+        });
+    }
+
     function installPicker() {
+        document.querySelectorAll(".language-selector").forEach(installLanguageMenu);
         var footerBottom = document.querySelector(".footer-bottom");
         var nav = document.querySelector(".nav-links");
         var target = footerBottom || nav;

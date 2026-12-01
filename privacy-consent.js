@@ -583,13 +583,11 @@
             #privacy-consent-banner :focus-visible, footer .cookie-preferences:focus-visible { outline: 3px solid var(--theme-on-soft, #f29669); outline-offset: 2px; }
             .privacy-consent-close { position: absolute; inset-block-start: 2px; inset-inline-end: 2px;
                 width: 44px; height: 44px; border: 0; background: transparent; color: inherit; font: 22px/1 system-ui; cursor: pointer; }
-            footer .cookie-preferences { display: inline-flex; align-items: center; gap: 6px; padding: 0; min-height: 32px;
+            footer .cookie-preferences { display: inline-flex; align-items: center; padding: 0; min-height: 32px;
                 border: 0; background: transparent; color: inherit; text-align: start; font: inherit; cursor: pointer; }
             .privacy-preferences-footer { display: flex; justify-content: center; align-items: center; gap: 20px;
                 padding: 16px; background: var(--theme-bg); color: var(--theme-text); }
             .privacy-preferences-footer a, .privacy-preferences-footer .cookie-preferences { min-height: 44px; display: inline-flex; align-items: center; }
-            footer .cookie-preferences svg { flex: none; color: #252525; --icon-mid: #c3c3c3; }
-            :root[data-theme="dark"] footer .cookie-preferences svg { color: #eee; --icon-mid: #707070; }
             @media (max-width: 650px) {
                 #privacy-consent-banner { grid-template-columns: 1fr; gap: 12px; padding: 16px; }
                 #privacy-consent-banner h2 { padding-inline-end: 32px; }
@@ -651,7 +649,7 @@
         preferencesButton.className = 'cookie-preferences';
         preferencesButton.setAttribute('aria-haspopup', 'dialog');
         preferencesButton.setAttribute('aria-label', text.choices);
-        preferencesButton.innerHTML = (language() === 'it' ? 'Cookie' : text.choices) + '<svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 64 64" fill="none"><g stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M34 7c-2 5 0 11 6 13-1 6 4 11 10 10 1 3 4 5 7 5-1 13-11 22-24 23C18 59 6 47 6 33 6 18 18 6 32 7Z" fill="var(--icon-mid)" /><g fill="currentColor" stroke="none"><path d="m18 20 6-2 3 5-5 4-5-2Zm13 16 4-5 6 3-1 6-6 1Zm-14 4 5-2 4 5-3 5-6-2Z" /><circle cx="40" cy="48" r="2.8" /></g></g></svg>';
+        preferencesButton.textContent = language() === 'it' ? 'Cookie' : text.choices;
         preferencesButton.addEventListener('click', function () { showBanner(true); });
         if (policy.parentElement.tagName === 'LI') {
             var item = document.createElement('li');
@@ -684,5 +682,3 @@
         start();
     }
 })();
-
-(function(){if(location.hostname!=="kanjidon.com")return;var s=document.createElement("script");s.src="/website-analytics.js?v=20260906-v1";s.defer=true;document.head.appendChild(s);}());

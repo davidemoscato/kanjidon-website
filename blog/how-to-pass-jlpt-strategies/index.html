@@ -4,7 +4,7 @@
 <head>
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" content="#1C1C1E" data-kanjidon-theme>
-<script src="/inner-theme.js?v=20261005-narrow-controls"></script>
+<script src="/inner-theme.js?v=20261201-language-menu"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="format-detection" content="telephone=no, date=no, email=no, address=no">
@@ -115,7 +115,7 @@
 }
     </script>
         <link rel="stylesheet" href="../../inner-pages.css?v=20261005-narrow-controls">
-    <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
+    <script src="/privacy-consent.js?v=20261201-cookie-preferences" defer></script>
     <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
     <meta name="twitter:image" content="https://kanjidon.com/assets/images/og-image-wide.82db35ca.png">
     <meta property="og:image:type" content="image/png">
@@ -123,7 +123,7 @@
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="How to Prepare for the JLPT: 10 Evidence-Informed Strategies">
     <meta name="twitter:image:alt" content="How to Prepare for the JLPT: 10 Evidence-Informed Strategies">
-<link rel="stylesheet" href="/site-theme.css?v=20261005-narrow-controls">
+<link rel="stylesheet" href="/site-theme.css?v=20261201-language-controls">
 </head>
 <body class="editorial-article challenger-inner" data-page-kind="article">
     <!-- Reading Progress Bar -->
@@ -247,173 +247,127 @@
                     <p>VAT ID IT01691020083</p>
                 </div>
                 <div class="language-selector">
-                    <button class="language-btn" aria-label="Change language">
-                        <span class="flag-icon">🇬🇧</span>
-                        <span class="language-name">English</span>
-                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                            <polyline points="6 9 12 15 18 9"/>
-                        </svg>
-                    </button>
+                    <button class="language-btn" aria-label="Change language"><span class="language-name">English</span></button>
                     <div class="language-dropdown">
-                        <a href="../../" class="language-option active">
-                            <span class="flag">🇬🇧</span>
-                            <span>English</span>
-                        </a>
-                        <a href="../../it/" class="language-option">
-                            <span class="flag">🇮🇹</span>
-                            <span>Italiano</span>
-                        </a>
-                        <a href="../../fr/" class="language-option">
-                            <span class="flag">🇫🇷</span>
-                            <span>Français</span>
-                        </a>
-                        <a href="../../es/" class="language-option">
-                            <span class="flag">🇪🇸</span>
-                            <span>Español</span>
-                        </a>
-                        <a href="../../de/" class="language-option">
-                            <span class="flag">🇩🇪</span>
-                            <span>Deutsch</span>
-                        </a>
-                        <a href="../../pt/" class="language-option">
-                            <span class="flag">🇵🇹</span>
-                            <span>Português</span>
-                        </a>
-                        <a href="../../ru/" class="language-option">
-                            <span class="flag">🇷🇺</span>
-                            <span>Русский</span>
-                        </a>
-                        <a href="../../ko/" class="language-option">
-                            <span class="flag">🇰🇷</span>
-                            <span>한국어</span>
-                        </a>
-                        <a href="../../zh/" class="language-option">
-                            <span class="flag">🇨🇳</span>
-                            <span>中文</span>
-                        </a>
-                        <a href="../../zh-tw/" class="language-option">
-                            <span class="flag">🇹🇼</span>
-                            <span>繁體中文</span>
-                        </a>
-                        <a href="../../ar/" class="language-option">
-                            <span class="flag">🇸🇦</span>
-                            <span>العربية</span>
-                        </a>
-                        <a href="../../hi/" class="language-option">
-                            <span class="flag">🇮🇳</span>
-                            <span>हिन्दी</span>
-                        </a>
-                        <a href="../../th/" class="language-option">
-                            <span class="flag">🇹🇭</span>
-                            <span>ไทย</span>
-                        </a>
-                        <a href="../../vi/" class="language-option">
-                            <span class="flag">🇻🇳</span>
-                            <span>Tiếng Việt</span>
-                        </a>
-                        <a href="../../id/" class="language-option">
-                            <span class="flag">🇮🇩</span>
+                        <a href="../../id/" class="language-option" lang="id">
                             <span>Bahasa Indonesia</span>
                         </a>
-                        <a href="../../ms/" class="language-option">
-                            <span class="flag">🇲🇾</span>
+                        <a href="../../ms/" class="language-option" lang="ms">
                             <span>Bahasa Melayu</span>
                         </a>
-                        <a href="../../tr/" class="language-option">
-                            <span class="flag">🇹🇷</span>
-                            <span>Türkçe</span>
+                        <a href="../../cs/" class="language-option" lang="cs">
+                            <span>Čeština</span>
                         </a>
-                        <a href="../../pl/" class="language-option">
-                            <span class="flag">🇵🇱</span>
-                            <span>Polski</span>
+                        <a href="../../de/" class="language-option" lang="de">
+                            <span>Deutsch</span>
                         </a>
-                        <a href="../../fa/" class="language-option">
-                            <span class="flag">🇮🇷</span>
-                            <span>فارسی</span>
+                        <a href="../../" class="language-option active" lang="en" aria-current="page">
+                            <span>English</span>
                         </a>
-                        <a href="../../fil/" class="language-option">
-                            <span class="flag">🇵🇭</span>
+                        <a href="../../es/" class="language-option" lang="es">
+                            <span>Español</span>
+                        </a>
+                        <a href="../../fil/" class="language-option" lang="fil">
                             <span>Filipino</span>
                         </a>
-                        <a href="../../mn/" class="language-option">
-                            <span class="flag">🇲🇳</span>
-                            <span>Монгол</span>
+                        <a href="../../fr/" class="language-option" lang="fr">
+                            <span>Français</span>
                         </a>
-                        <a href="../../ro/" class="language-option">
-                            <span class="flag">🇷🇴</span>
-                            <span>Română</span>
+                        <a href="../../it/" class="language-option" lang="it">
+                            <span>Italiano</span>
                         </a>
-                        <a href="../../bg/" class="language-option">
-                            <span class="flag">🇧🇬</span>
-                            <span>Български</span>
-                        </a>
-                        <a href="../../ne/" class="language-option">
-                            <span class="flag">🇳🇵</span>
-                            <span>नेपाली</span>
-                        </a>
-                        <a href="../../my/" class="language-option">
-                            <span class="flag">🇲🇲</span>
-                            <span>မြန်မာ</span>
-                        </a>
-                        <a href="../../bn/" class="language-option">
-                            <span class="flag">🇧🇩</span>
-                            <span>বাংলা</span>
-                        </a>
-                        <a href="../../uk/" class="language-option">
-                            <span class="flag">🇺🇦</span>
-                            <span>Українська</span>
-                        </a>
-                        <a href="../../uz/" class="language-option">
-                            <span class="flag">🇺🇿</span>
-                            <span>O'zbekcha</span>
-                        </a>
-                        <a href="../../si/" class="language-option">
-                            <span class="flag">🇱🇰</span>
-                            <span>සිංහල</span>
-                        </a>
-                        <a href="../../ta/" class="language-option">
-                            <span class="flag">🇮🇳</span>
-                            <span>தமிழ்</span>
-                        </a>
-                        <a href="../../ur/" class="language-option">
-                            <span class="flag">🇵🇰</span>
-                            <span>اردو</span>
-                        </a>
-                        <a href="../../hu/" class="language-option">
-                            <span class="flag">🇭🇺</span>
+                        <a href="../../hu/" class="language-option" lang="hu">
                             <span>Magyar</span>
                         </a>
-                        <a href="../../he/" class="language-option">
-                            <span class="flag">🇮🇱</span>
-                            <span>עברית</span>
-                        </a>
-                        <a href="../../km/" class="language-option">
-                            <span class="flag">🇰🇭</span>
-                            <span>ខ្មែរ</span>
-                        </a>
-                        <a href="../../kn/" class="language-option">
-                            <span class="flag">🇮🇳</span>
-                            <span>ಕನ್ನಡ</span>
-                        </a>
-                        <a href="../../mr/" class="language-option">
-                            <span class="flag">🇮🇳</span>
-                            <span>मराठी</span>
-                        </a>
-                        <a href="../../te/" class="language-option">
-                            <span class="flag">🇮🇳</span>
-                            <span>తెలుగు</span>
-                        </a>
-                        <a href="../../nl/" class="language-option">
-                            <span class="flag">🇳🇱</span>
+                        <a href="../../nl/" class="language-option" lang="nl">
                             <span>Nederlands</span>
                         </a>
-                        <a href="../../fi/" class="language-option">
-                            <span class="flag">🇫🇮</span>
+                        <a href="../../uz/" class="language-option" lang="uz">
+                            <span>O'zbekcha</span>
+                        </a>
+                        <a href="../../pl/" class="language-option" lang="pl">
+                            <span>Polski</span>
+                        </a>
+                        <a href="../../pt/" class="language-option" lang="pt">
+                            <span>Português</span>
+                        </a>
+                        <a href="../../ro/" class="language-option" lang="ro">
+                            <span>Română</span>
+                        </a>
+                        <a href="../../fi/" class="language-option" lang="fi">
                             <span>Suomi</span>
                         </a>
-                        <a href="../../cs/" class="language-option">
-                            <span class="flag">🇨🇿</span>
-                            <span>Čeština</span>
+                        <a href="../../vi/" class="language-option" lang="vi">
+                            <span>Tiếng Việt</span>
+                        </a>
+                        <a href="../../tr/" class="language-option" lang="tr">
+                            <span>Türkçe</span>
+                        </a>
+                        <a href="../../bg/" class="language-option" lang="bg">
+                            <span>Български</span>
+                        </a>
+                        <a href="../../mn/" class="language-option" lang="mn">
+                            <span>Монгол</span>
+                        </a>
+                        <a href="../../ru/" class="language-option" lang="ru">
+                            <span>Русский</span>
+                        </a>
+                        <a href="../../uk/" class="language-option" lang="uk">
+                            <span>Українська</span>
+                        </a>
+                        <a href="../../he/" class="language-option" lang="he">
+                            <span>עברית</span>
+                        </a>
+                        <a href="../../ur/" class="language-option" lang="ur">
+                            <span>اردو</span>
+                        </a>
+                        <a href="../../ar/" class="language-option" lang="ar">
+                            <span>العربية</span>
+                        </a>
+                        <a href="../../fa/" class="language-option" lang="fa">
+                            <span>فارسی</span>
+                        </a>
+                        <a href="../../ne/" class="language-option" lang="ne">
+                            <span>नेपाली</span>
+                        </a>
+                        <a href="../../mr/" class="language-option" lang="mr">
+                            <span>मराठी</span>
+                        </a>
+                        <a href="../../hi/" class="language-option" lang="hi">
+                            <span>हिन्दी</span>
+                        </a>
+                        <a href="../../bn/" class="language-option" lang="bn">
+                            <span>বাংলা</span>
+                        </a>
+                        <a href="../../ta/" class="language-option" lang="ta">
+                            <span>தமிழ்</span>
+                        </a>
+                        <a href="../../te/" class="language-option" lang="te">
+                            <span>తెలుగు</span>
+                        </a>
+                        <a href="../../kn/" class="language-option" lang="kn">
+                            <span>ಕನ್ನಡ</span>
+                        </a>
+                        <a href="../../si/" class="language-option" lang="si">
+                            <span>සිංහල</span>
+                        </a>
+                        <a href="../../th/" class="language-option" lang="th">
+                            <span>ไทย</span>
+                        </a>
+                        <a href="../../my/" class="language-option" lang="my">
+                            <span>မြန်မာ</span>
+                        </a>
+                        <a href="../../km/" class="language-option" lang="km">
+                            <span>ខ្មែរ</span>
+                        </a>
+                        <a href="../../ko/" class="language-option" lang="ko">
+                            <span>한국어</span>
+                        </a>
+                        <a href="../../zh/" class="language-option" lang="zh-CN">
+                            <span>简体中文</span>
+                        </a>
+                        <a href="../../zh-tw/" class="language-option" lang="zh-TW">
+                            <span>繁體中文</span>
                         </a>
                     </div>
                 </div>

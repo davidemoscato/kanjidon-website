@@ -57,8 +57,8 @@ export async function referralLanding(request, env, catalog, fetchUpstream = fet
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><meta name="color-scheme" content="light dark">
 <title>Kanjidon · ${escape(text.genericTitle)}</title><link rel="icon" href="/favicon.ico?v=0d4be7f5">
-<script src="/inner-theme.js?v=20260911-adaptive"></script>
-<link rel="stylesheet" href="/styles.css?v=20260905-review-swipe"><link rel="stylesheet" href="/site-theme.css?v=20260911-adaptive">
+<script src="/inner-theme.js?v=20261201-language-menu"></script>
+<link rel="stylesheet" href="/styles.css?v=20260905-review-swipe"><link rel="stylesheet" href="/site-theme.css?v=20261201-language-controls">
 <style>
 .referral-page{min-height:100svh;display:flex;flex-direction:column;overflow-wrap:break-word}
 .referral-page .site-header{position:static;justify-content:center;padding:20px 20px 8px;border:0;background:transparent}
