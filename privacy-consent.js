@@ -41,12 +41,12 @@
             close: 'Close and reject'
         },
         it: {
-            title: 'Privacy',
-            message: 'Con il tuo consenso usiamo strumenti pubblicitari per misurare i risultati delle campagne e creare segmenti di pubblico. Restano disattivati finché non accetti.',
+            title: 'Cookie e privacy',
+            message: 'Con il tuo consenso usiamo cookie e strumenti simili di Google Ads, Reddit e OpenAI per misurare le campagne pubblicitarie e creare segmenti di pubblico. Puoi accettare, rifiutare o modificare la tua scelta in qualsiasi momento.',
             reject: 'Rifiuta',
             accept: 'Accetta',
             policy: 'Privacy Policy',
-            choices: 'Scelte privacy',
+            choices: 'Preferenze cookie',
             close: 'Chiudi e rifiuta'
         },
         fr: {
@@ -537,10 +537,15 @@
         if (banner) banner.remove();
     }
 
+    var preferencesButton;
+    var openedFromFooter = false;
+
     function decide(choice) {
         var wasLoaded = pixelLoaded || googleTagLoaded || openaiPixelLoaded;
         writeConsent(choice);
         removeBanner();
+        if (openedFromFooter) preferencesButton.focus();
+        openedFromFooter = false;
 
         if (choice === 'accepted') {
             loadAdvertisingTools();
@@ -557,22 +562,45 @@
         if (document.getElementById('privacy-consent-styles')) return;
         var style = document.createElement('style');
         style.id = 'privacy-consent-styles';
-        style.textContent =
-            '#privacy-consent-banner{position:fixed;z-index:10000;left:14px;right:14px;bottom:14px;max-width:600px;margin:0 auto;padding:16px;background:#252527;color:#faf9f6;border:1px solid #3a3a3c;border-radius:14px;font-family:Nunito,system-ui,sans-serif;box-shadow:none}' +
-            '#privacy-consent-banner h2{margin:0 32px 6px 0;font-size:1.05rem;line-height:1.25;color:#faf9f6}' +
-            '#privacy-consent-banner p{margin:0 0 11px;font-size:.88rem;line-height:1.42;color:#d7d7dc}' +
-            '#privacy-consent-banner a{color:#f08a5d;text-decoration:underline;text-underline-offset:2px}' +
-            '.privacy-consent-actions{display:flex;gap:8px;flex-wrap:wrap}' +
-            '.privacy-consent-button{min-width:108px;padding:8px 15px;border:1px solid #545458;border-radius:999px;font:700 .9rem Nunito,system-ui,sans-serif;cursor:pointer}' +
-            '.privacy-consent-reject{background:#2c2c2e;color:#c7c7cc}' +
-            '.privacy-consent-accept{border-color:#c65326;background:#c65326;color:#fff}' +
-            '.privacy-consent-button:focus-visible,.privacy-consent-close:focus-visible{outline:3px solid #f08a5d;outline-offset:3px}' +
-            '.privacy-consent-close{position:absolute;top:9px;right:9px;width:32px;height:32px;border:0;background:transparent;color:#faf9f6;font-size:22px;line-height:1;cursor:pointer}' +
-            '@media(max-width:520px){#privacy-consent-banner{left:8px;right:8px;bottom:8px;padding:14px}.privacy-consent-actions{display:grid;grid-template-columns:1fr 1fr}.privacy-consent-button{min-width:0;width:100%;padding:9px 8px}}';
+        style.textContent = `
+            #privacy-consent-banner {
+                box-sizing: border-box; position: fixed; z-index: 10000; inset-inline: 12px;
+                bottom: max(12px, env(safe-area-inset-bottom)); max-width: 880px; margin: 0 auto;
+                max-height: 80vh; max-height: 80dvh; overflow-y: auto;
+                display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 16px 24px;
+                padding: 20px 48px 20px 24px; border: 1px solid var(--theme-line, #565659);
+                border-radius: 16px; background: var(--theme-raised, #2c2c2e); color: var(--theme-text, #faf9f6);
+                font: 600 15px/1.45 Nunito, system-ui, sans-serif; text-align: start;
+            }
+            #privacy-consent-banner h2 { margin: 0 0 6px; font: 800 20px/1.2 Nunito, system-ui, sans-serif; color: inherit; }
+            #privacy-consent-banner p { margin: 0 0 6px; color: var(--theme-muted, #d7d7dc); font: inherit; }
+            #privacy-consent-banner a { color: var(--theme-on-soft, #f29669); font-weight: 800; text-decoration: none; }
+            .privacy-consent-actions { display: flex; gap: 8px; }
+            .privacy-consent-button { min-width: 94px; min-height: 44px; padding: 9px 14px; border: 0; border-radius: 12px;
+                background: var(--theme-surface, #252527); color: inherit; font: 800 15px/1.2 Nunito, system-ui, sans-serif; cursor: pointer; }
+            .privacy-consent-accept { background: #b94a20; color: white; }
+            .privacy-consent-button:disabled { opacity: .55; cursor: default; }
+            #privacy-consent-banner :focus-visible, footer .cookie-preferences:focus-visible { outline: 3px solid var(--theme-on-soft, #f29669); outline-offset: 2px; }
+            .privacy-consent-close { position: absolute; inset-block-start: 2px; inset-inline-end: 2px;
+                width: 44px; height: 44px; border: 0; background: transparent; color: inherit; font: 22px/1 system-ui; cursor: pointer; }
+            footer .cookie-preferences { display: inline-flex; align-items: center; gap: 6px; padding: 0; min-height: 32px;
+                border: 0; background: transparent; color: inherit; text-align: start; font: inherit; cursor: pointer; }
+            .privacy-preferences-footer { display: flex; justify-content: center; align-items: center; gap: 20px;
+                padding: 16px; background: var(--theme-bg); color: var(--theme-text); }
+            .privacy-preferences-footer a, .privacy-preferences-footer .cookie-preferences { min-height: 44px; display: inline-flex; align-items: center; }
+            footer .cookie-preferences svg { flex: none; color: #252525; --icon-mid: #c3c3c3; }
+            :root[data-theme="dark"] footer .cookie-preferences svg { color: #eee; --icon-mid: #707070; }
+            @media (max-width: 650px) {
+                #privacy-consent-banner { grid-template-columns: 1fr; gap: 12px; padding: 16px; }
+                #privacy-consent-banner h2 { padding-inline-end: 32px; }
+                .privacy-consent-actions > button { flex: 1; min-width: 0; }
+            }
+        `;
         document.head.appendChild(style);
     }
 
-    function showBanner() {
+    function showBanner(fromFooter) {
+        openedFromFooter = fromFooter === true;
         removeBanner();
         injectStyles();
 
@@ -582,23 +610,61 @@
         banner.setAttribute('role', 'dialog');
         banner.setAttribute('aria-modal', 'false');
         banner.setAttribute('aria-labelledby', 'privacy-consent-title');
+        banner.setAttribute('aria-describedby', 'privacy-consent-description');
         banner.innerHTML =
             '<button class="privacy-consent-close" type="button" aria-label="' + text.close + '">&times;</button>' +
-            '<h2 id="privacy-consent-title">' + text.title + '</h2>' +
-            '<p>' + text.message + ' <a href="/privacy.html">' + text.policy + '</a>.</p>' +
+            '<div><h2 tabindex="-1" id="privacy-consent-title">' + text.title + '</h2>' +
+            '<p id="privacy-consent-description">' + text.message + '</p><a href="/privacy.html">' + text.policy + '</a></div>' +
             '<div class="privacy-consent-actions">' +
             '<button class="privacy-consent-button privacy-consent-reject" type="button">' + text.reject + '</button>' +
             '<button class="privacy-consent-button privacy-consent-accept" type="button">' + text.accept + '</button>' +
             '</div>';
 
         document.body.appendChild(banner);
+        if (openedFromFooter) banner.querySelector('h2').focus({ preventScroll: true });
+        banner.addEventListener('keydown', function (event) {
+            if (event.key === 'Escape') decide('rejected');
+        });
+        if (navigator.globalPrivacyControl === true) banner.querySelector('.privacy-consent-accept').disabled = true;
         banner.querySelector('.privacy-consent-close').addEventListener('click', function () { decide('rejected'); });
         banner.querySelector('.privacy-consent-reject').addEventListener('click', function () { decide('rejected'); });
         banner.querySelector('.privacy-consent-accept').addEventListener('click', function () { decide('accepted'); });
     }
 
+    function addPreferencesButton() {
+        var policy = document.querySelector('footer a[href$="privacy.html"]');
+        var text = copy[language()];
+        if (!policy) {
+            var footer = document.querySelector('footer');
+            if (!footer) {
+                footer = document.createElement('footer');
+                footer.className = 'privacy-preferences-footer';
+                document.body.appendChild(footer);
+            }
+            policy = document.createElement('a');
+            policy.href = '/privacy.html';
+            policy.textContent = text.policy;
+            footer.appendChild(policy);
+        }
+        preferencesButton = document.createElement('button');
+        preferencesButton.type = 'button';
+        preferencesButton.className = 'cookie-preferences';
+        preferencesButton.setAttribute('aria-haspopup', 'dialog');
+        preferencesButton.setAttribute('aria-label', text.choices);
+        preferencesButton.innerHTML = (language() === 'it' ? 'Cookie' : text.choices) + '<svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 64 64" fill="none"><g stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M34 7c-2 5 0 11 6 13-1 6 4 11 10 10 1 3 4 5 7 5-1 13-11 22-24 23C18 59 6 47 6 33 6 18 18 6 32 7Z" fill="var(--icon-mid)" /><g fill="currentColor" stroke="none"><path d="m18 20 6-2 3 5-5 4-5-2Zm13 16 4-5 6 3-1 6-6 1Zm-14 4 5-2 4 5-3 5-6-2Z" /><circle cx="40" cy="48" r="2.8" /></g></g></svg>';
+        preferencesButton.addEventListener('click', function () { showBanner(true); });
+        if (policy.parentElement.tagName === 'LI') {
+            var item = document.createElement('li');
+            item.appendChild(preferencesButton);
+            policy.parentElement.after(item);
+        } else {
+            policy.after(preferencesButton);
+        }
+    }
+
     function start() {
         injectStyles();
+        addPreferencesButton();
 
         if (navigator.globalPrivacyControl === true) {
             writeConsent('rejected');
