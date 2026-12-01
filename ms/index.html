@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"ms","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/ms/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"Ubah kanji menjadi kad koleksi. Kuiz, cerita, pertempuran dan pengulangan bersela dari JLPT N5 hingga N1. Kaedahnya serius. Aplikasinya kurang serius.","inLanguage":"ms","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">Muat turun percuma</a>
           <p>Tiada kad kredit. Tiada iklan.<br>Cuma kamu dan kanji pertama dalam koleksi.</p>
         </div>
+
+        <div class="hero-proof" aria-label="Kanjidon dalam angka">
+          <span><strong>35,000</strong> muat turun</span>
+          <span><strong>6,000+</strong> kad</span>
+          <span><strong>16</strong> jenis kuiz</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="Kanjidon pada telefon pintar">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="Pek kad JLPT N5" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="Kanjidon dalam angka">
-        <span><strong>33,000+</strong> muat turun</span>
-        <span><strong>6,000+</strong> kad</span>
-        <span><strong>16</strong> jenis kuiz</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon meraikan lima bintang" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="Ulasan lima bintang daripada pengguna Kanjidon">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="karusel" data-review-carousel aria-label="Ulasan lima bintang daripada pengguna Kanjidon">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="1 daripada 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Akhirnya, aplikasi yang direka dengan baik. Seronok dan betul-betul berguna untuk menghafal.</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">aplikasi bagus untuk bermula dalam bahasa Jepun</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">10 November 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="2 daripada 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Saya suka aplikasi ini dan menggunakannya setiap hari. Kanjidon ialah alat yang hebat untuk belajar mengenali kanji.</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">hello! Aplikasi yang menarik. Saya suka latihan, cerita dan penyampaian bahan. Pembangunan yang berjaya!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">1 November 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="3 daripada 63" data-review-tone="0" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Mengumpul kad seperti bermain permainan membuatkan kamu terus bermotivasi, dan kuiznya sangat membantu.</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">permohonan itu indah! Saya mencari untuk masa yang lama, tetapi tidak menemui yang bagus, ada yang berbayar atau tidak bekerja. di sini mereka akan mengunyah segala-galanya dan memasukkannya ke dalam mulut anda. Kanji, Hiragana, Katakana, Onyomi dan Kunyomi diamalkan. muat turun, anda tidak akan menyesal!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">28 Oktober 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="4 daripada 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Aplikasi yang sangat baik untuk pemula. Kamu belajar sambil mengumpul kad kanji, boleh bersaing dengan pengguna lain, membina profil, berkawan dan menyusun dek sendiri. Sebaiknya pelajari hiragana dan katakana dahulu. Jika mahu belajar, muat turun sahaja, saya sangat menyukainya.</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">Saya memberi 5 bintang kerana pada pendapat saya, ia dibina dengan sangat baik. Dengan teman seperti itu di dalam poket anda, anda boleh belajar kanji dengan cepat!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">22 Oktober 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="5 daripada 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Saya sangat suka Kanjidon.</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">Seronok belajar. Seperti permainan jika anda mendapat lebih banyak mata pengalaman.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">10 Oktober 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="6 daripada 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Saya baru memasangnya, tetapi tanggapan pertama sudah hebat: strukturnya ringkas dan tersusun baik. Ada banyak latihan untuk menulis, memahami dan mengingat. Idea membuka pek sangat bijak kerana terus menghubungkan imej dengan kanji. Pembangunnya mencipta aplikasi yang benar-benar istimewa.</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">Saya sangat menyukainya pada masa ini :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">9 Oktober 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="7 daripada 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Pendekatan yang santai dan menyeronokkan. Komuniti Discord mesra, manakala pasukan mudah dihubungi dan terbuka kepada cadangan. Terbaik.</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">Saya baru sahaja memasang aplikasi ini - ia kelihatan bagus dan berguna untuk menghafal kanji dan mengamalkan tatabahasa!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">6 Oktober 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="8 daripada 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Aplikasi hebat untuk belajar kanji dengan latihan menulis, kad, mendengar, pilihan berganda serta mod imej dan emoji kegemaran saya. Kad Kanjidon terasa seperti kad koleksi sebenar dan langsung tidak membosankan.</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">sangat cantik dan sangat berguna!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2 Oktober 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="9 daripada 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Sejak menemui Kanjidon, cara saya belajar kanji berubah sepenuhnya menjadi lebih baik. Pembelajaran terasa lancar, menyeronokkan dan akhirnya berkesan. Inilah alat yang saya cari. Jika serius mahu belajar bahasa Jepun, aplikasi ini benar-benar membawa perubahan. Sangat disyorkan.</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">yang terbaik belajar bahasa jepun</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">29 September 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="10 daripada 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Aplikasi ini jauh melebihi jangkaan saya. Kejutan yang sangat menyenangkan.</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">aplikasi pemula yang menyeronokkan untuk kana dan kanji. mempunyai potensi yang besar.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">24 September 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="11 daripada 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Aplikasi yang cantik. Jelas terasa betapa banyak kesungguhan dan usaha di sebaliknya. Syabas.</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">Aplikasi yang menakjubkan dan sokongan pelanggan yang benar-benar luar biasa! Mereka membantu saya menyelesaikan isu harga serantau dengan serta-merta. Sangat mengesyorkan kepada sesiapa yang belajar bahasa Jepun!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">16 Ogos 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="12 daripada 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Aplikasi yang bagus untuk belajar bahasa Jepun sambil berseronok. Saya suka mengumpul kad, dan warna serta ilustrasinya juga sangat menarik.</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">Kedudukan sokongan 1000 Mereka bertindak balas dengan cepat. Mereka mempunyai pepijat tetapi mereka membetulkannya dengan cepat, tahniah. Pasukan yang sangat prihatin, berbaloi untuk membeli langganan❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">12 Ogos 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="13 daripada 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Aplikasi cantik dengan idea baharu dan menyeronokkan yang benar-benar mendorong kita belajar.</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">Sangat baik, kad yang cantik dan memberi inspirasi.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">31 Julai 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="14 daripada 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Aplikasi menarik yang dibina seperti permainan kad. Usaha pembangun jelas kelihatan, dan respons pantas pasukan ialah kelebihan besar.</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">Akhirnya, aplikasi yang berguna dan menyeronokkan yang membantu saya menghafal kanji, cantik!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">25 Julai 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="15 daripada 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Saya suka aplikasi ini. Reka bentuknya berasaskan visual, jadi belajar terasa lebih mudah: setiap kad mempunyai ilustrasi, sebutan dan ayat contoh. Terdapat juga bacaan ringkas dalam bahasa Jepun, romaji dan Sepanyol. Latihannya sangat baik, malah versi percuma banyak membantu. Memang berbaloi dimuat turun.</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">nampak sangat bagus, berkualiti tinggi, sangat bagus dan difikirkan pelajaran dan penerangan, semoga semuanya percuma tetapi nahhh tetapi aplikasi yang bagus saya dapat melihatnya menjadi besar tidak lama lagi 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">24 Julai 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="16 daripada 63" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Aplikasi ini banyak bertambah baik. Hiragana, katakana dan kanji boleh dipelajari dengan cepat, mudah dan melalui pelbagai cara.</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">Aplikasi ini sangat baik untuk pelajar baru. Dalam aplikasi ini, kami mula belajar dengan mengumpul kad kanji. Kita juga boleh bersaing dengan orang lain dalam pembelajaran ini. Kita juga boleh memilih akaun dan berkawan. Sudah tentu, pertama anda perlu menghafal abjad seperti Hiragana katakana. Anda juga boleh menyediakan dek. Jika anda ingin belajar, pasang, ia adalah aplikasi yang bagus, saya menyukainya💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">23 Julai 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="17 daripada 63" data-review-tone="2" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Selepas mencuba banyak aplikasi, akhirnya saya menemui yang sempurna dan menyeronokkan. Versi percuma sudah sangat bagus, manakala langganan menjadikannya sukar ditandingi.</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">Saya menggunakan versi asas yang saya ingin cuba dahulu, tetapi dibuat dengan sangat baik. Idea untuk membuka sampul surat untuk membuka kunci kad adalah bernas, bahagian ceritanya juga sangat bagus dan tatabahasa nampaknya dilakukan dengan baik, disambungkan ke tahap n5 dan lain-lain. Jika ada sebarang tawaran saya pasti akan bertukar kepada versi premium tetapi sangat disyorkan!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">23 Julai 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="18 daripada 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
-            <p>Aplikasi pembelajaran yang benar-benar berbeza. Kad memainkan peranan penting, sementara kuiz dan kaedah pembelajarannya direka dengan baik. Pasukan sentiasa sedia menjawab soalan.</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">Hebat!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">18 Julai 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="19 daripada 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-18">Saya Suka KanjiDon</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">16 Julai 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="20 daripada 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-19">Saya baru sahaja memasang aplikasi itu, tetapi pada pandangan pertama ia mempunyai struktur yang sangat mudah dan dibuat dengan baik tidak seperti kebanyakan orang lain yang saya cuba. Anda boleh berlatih dengan banyak latihan berbeza untuk meningkatkan penulisan, pemahaman, ingatan dan banyak lagi. Tambahan pula, idea membongkar adalah benar-benar cemerlang dan membolehkan anda untuk segera mengaitkan imej dengan kanji itu sendiri. Tahniah kepada pembangun, teruskan di jalan ini kerana anda telah benar-benar mencipta permata.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">25 Jun 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="21 daripada 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-20">Aplikasi yang cantik, lengkap dan menggalakkan anda untuk terus belajar, setakat ini yang terbaik yang pernah saya cuba. soalan, adakah cara untuk tidak mempunyai imej sebagai latar belakang kanji semasa latihan? jika tidak, saya fokus pada imej dan bukan pada pukulan, terima kasih</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">21 Jun 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="22 daripada 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-21">Muat turun aplikasi dengan mata anda tertutup sekali dan ia gila dan menyeronokkan. Malah, tiada satu hari pun berlalu tanpa anda bermain dan belajar pada masa yang sama.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">21 Jun 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="23 daripada 63" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-22">aplikasi hebat yang menjadikan perkara yang membosankan seperti pembelajaran kanji menyeronokkan dan merangsang, juga hebat adalah hakikat bahawa terdapat tatabahasa semua peringkat jlpt, dan banyak dialog dibahagikan mengikut tahap, saya berharap untuk tahap N3, N2 dan N1 lebih banyak dialog ditambah, ia akan menjadi aplikasi muktamad</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">20 Jun 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="24 daripada 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-23">Selepas banyak percubaan akhirnya saya menemui aplikasi yang sempurna dan menyeronokkan!!! Percuma dan sudah ok tetapi dengan langganan ia menjadi tiada tandingan!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">16 Jun 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="25 daripada 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-24">Aplikasi ini bukan sahaja memainkan frasa, ia mengajar anda</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">11 Jun 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="26 daripada 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-25">Pendekatan suka bermain dan menyeronokkan. Perselisihan dengan komuniti yang mesra dan berpasukan yang boleh diakses dan terbuka kepada cadangan untuk penambahbaikan. Hebat.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">30 Mei 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="27 daripada 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-26">Aplikasi hebat untuk belajar kanji. Ia mempunyai beberapa mod untuk mempraktikkannya: Menulis, kad kilat, mendengar, pilihan dan kegemaran saya: mod imej/emoji. Kad Kanjidon Flash adalah dalam gaya kad permainan pokemon/digimon. Mereka tidak membosankan seperti aplikasi kad kilat lain.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">28 Mei 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="28 daripada 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-27">Lebih indah</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">19 Mac 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="29 daripada 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-28">Sejak saya menemui KanjiDon, pendekatan saya terhadap kanji telah berubah sepenuhnya menjadi lebih baik. Saya sangat gembira dengannya: apl menjadikan pembelajaran lancar, menyeronokkan dan akhirnya berkesan. Ia adalah alat yang saya cari untuk menghafal kanji dengan mudah. Jika anda ingin belajar bahasa Jepun dengan serius, aplikasi ini adalah penukar permainan. Sangat disyorkan! juga kerana selepas masa yang singkat anda akan menyedari bahawa anda boleh mengatasi dinding kanji sebagai kesukaran pembelajaran...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">18 Mac 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="30 daripada 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-29">Apl yang berbeza daripada yang lain untuk pembelajaran. Faktor kad memainkan peranan penting, di samping fakta bahawa kuiz dan kaedah pembelajaran disusun dengan baik. Pasukan sentiasa bersedia untuk menjawab sebarang soalan.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">17 Mac 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="31 daripada 63" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ Salah satu apl paling menarik yang saya cuba untuk mempelajari kanji. Idea kad yang boleh dikumpul menjadikan pembelajaran lebih menarik, dan cabaran PvP menambah elemen persaingan yang bagus. Cerita juga ditulis dengan baik dan membantu menjadikan kanji lebih mudah diingati. Ulangan jarak berfungsi dengan baik dan perkembangan JLPT adalah jelas. Penyepaduan dengan alatan seperti Satori Reader dan Anki akan menjadikannya lebih baik. Secara keseluruhan, aplikasi yang dibuat dengan sangat baik.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">14 Mac 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="32 daripada 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-31">Saya telah mencuba banyak apl dan yang ini mengatasinya dalam setiap aspek.
+Ia sentiasa menarik apabila anda membuka pek lain dengan set kanji baharu yang boleh anda pelajari.
+Pelbagai jenis kuiz yang mengesahkan pengetahuan anda tentang kanji dan anda mempunyai maklum balas segera sejauh mana anda mempelajari perkataan baharu.
+Bagi mereka yang suka pembelajaran kompetitif terdapat Battle Arena di mana anda boleh menyemak siapa yang lebih pantas dan lebih baik dalam mengenali kanji.
+Sekurang-kurangnya tetapi tidak lepas, pembangun sangat responsif dan terbuka kepada cadangan untuk menambah baik apl.
+Dan jika anda mempunyai sebarang masalah, sokongan adalah pantas dan membantu.
+Jadi, jika anda sedang mencari apl di mana anda akhirnya boleh benar-benar mempelajari kanji, saya rasa anda baru sahaja menemuinya.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 Mac 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="33 daripada 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-32">Kemas kini: dalam kemas kini terkini terjemahan kad telah diperbetulkan, ia tidak sempurna, tetapi lebih baik. Upd: aplikasi disokong secara aktif oleh pembangun. Sokongan bertindak balas dengan cepat kepada permintaan</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 Mac 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="34 daripada 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-33">Saya sangat menyukai aplikasi ini, ia mempunyai semua yang saya perlukan daripada aplikasi sedemikian, ia benar-benar kelihatan seperti pembangun melakukan yang terbaik. Ngomong-ngomong, mereka membantu saya menyelesaikan dua isu saya pada hari yang sama saya memintanya, terima kasih banyak kawan!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">4 Mac 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="35 daripada 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-34">Ia mengejutkan saya dengan sangat positif.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">19 Februari 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="36 daripada 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-35">luar biasa, sungguh</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">15 Februari 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="37 daripada 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-36">Aplikasi yang cantik! Terdapat banyak keghairahan di sebaliknya! Syabas!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">12 Februari 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="38 daripada 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-37">Saya rasa ia adalah aplikasi yang bagus di mana anda boleh belajar bahasa Jepun dengan cara yang menyeronokkan. Saya sangat suka mengumpul kad dan saya sangat menghargai warna dan reka bentuk</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 Januari 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="39 daripada 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-38">Saya sangat menyukai aplikasi itu. Jika harga langganan lebih rendah sedikit, saya akan membeli langganan. Jika yuran tahunan lebih rendah, saya boleh membelinya. Atau jika harga pilihan seumur hidup adalah lebih rendah daripada yuran tahunan, saya berpuas hati dengan semua yang lain.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 Januari 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="40 daripada 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-39">Aplikasi yang cantik dengan idea yang inovatif dan menyeronokkan untuk merangsang pembelajaran.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">23 Januari 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="41 daripada 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-40">Saya menemui apl itu di tiktok dan segera memuat turunnya. Saya telah menggunakannya selama beberapa minggu (saya melanggan sekarang) dan saya menyukainya, itulah yang saya cari sebagai pelajar Jepun pemula. Tambahan pula sokongannya sangat bagus! Saya sedang belajar kanji dengan cara yang menarik yang benar-benar berkesan untuk saya! Sangat disyorkan</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">23 Januari 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="42 daripada 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-41">Aplikasi yang hebat! Bolehkah anda menambah kanas untuk yi, ye, wi, wu dan kami?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">19 Januari 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="43 daripada 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-42">Aplikasi yang menarik. Mengasah untuk permainan kad. Sudah jelas bahawa pemaju cuba. Dan tambahan yang besar untuk komunikasi pantas dengan pasukan pembangunan.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">15 Januari 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="44 daripada 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-43">setakat ini sangat halus, menarik dan praktikal!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">12 Januari 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="45 daripada 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-44">Saya suka aplikasi ini dan saya menggunakannya setiap hari.  Apl berasaskan burung hantu telah menjadi sangat teruk sehingga saya terpaksa berhenti menggunakannya, tetapi saya masih mahukan sesuatu untuk membantu saya berlatih dan mempelajari beberapa bahasa Jepun.  Kanjidon ialah alat yang hebat untuk membantu anda belajar mengenali kanji yang berbeza.
+
+Tolong teruskan kerja yang baik, jangan buat kesilapan burung hantu!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">18 Disember 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="46 daripada 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-45">Sesiapa yang telah mencuba tangan mereka dalam mempelajari kanji akan tahu betapa membosankan dan kompleksnya. Pendekatan Kanjidon berbeza sama sekali. Ia menggabungkan permainan dan pembelajaran, cemerlang!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">1 Disember 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="47 daripada 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-46">Saya sentiasa belajar dengan bermain, jadi saya sangat menghargai gaya aplikasinya! Juga sangat berguna di akhir sesi pengajian untuk terus berlatih bahasa Jepun! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">20 November 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="48 daripada 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-47">Aplikasi yang sangat mudah dan menyeronokkan! Ia mempunyai beberapa bahagian yang menarik, malah ada yang agak tersembunyi dan menunggu untuk ditemui, untuk memastikan diri anda terlatih dan mempelajari kanji baharu! Ia hanya boleh menjadi lebih baik 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">19 November 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="49 daripada 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-48">Akhirnya aplikasi tersusun dengan baik! Seronok dan berguna untuk hafalan! 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">17 November 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="50 daripada 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-49">Aplikasi hebat untuk belajar/menyemak bahasa Jepun dari semua peringkat. Mudah, intuitif dan lengkap.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">14 November 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="51 daripada 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-50">Aplikasi yang sangat baik untuk mereka yang ingin melatih dan mempelajari bahasa Jepun, mudah, intuitif dan sangat menyeronokkan</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">13 November 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="52 daripada 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-51">cukup berguna</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">10 November 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="53 daripada 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-52">Sangat berguna, saya sedang belajar banyak kanji dan berseronok! Tiada iklan, dan itu adalah perkara yang jarang berlaku dalam apl, semua orang mempunyainya sekarang, sangat hebat</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">31 Oktober 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="54 daripada 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-53">Saya suka aplikasinya. Ia SANGAT visual dan lebih mudah untuk belajar dengan cara ini (setiap kad mempunyai gambar, sebutannya dan ayat contoh). Ia juga mempunyai bacaan mini (anda boleh melihat tulisan Jepun, dalam romaji dan Sepanyol). SANGAT berguna jika anda ingin belajar dengan cepat dan visual. Latihan latihan anda sangat bagus. Saya mempunyai versi percuma dan ia banyak membantu saya. Ia berbaloi untuk dimuat turun. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">26 Oktober 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="55 daripada 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-54">Platform ini ditambah baik, ia bagus, ia mudah dipelajari, cepat dan ia juga mempunyai banyak cara untuk mempelajari hiragana, katakana dan kanji.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">24 Oktober 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="56 daripada 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-55">ia sangat keren saya belajar bahasa Jepun lebih cepat</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">17 Oktober 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="57 daripada 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-56">Aplikasi yang sangat berguna untuk belajar kanji</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">5 Oktober 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="58 daripada 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-57">Aplikasi ini sangat bagus dan jauh lebih baik untuk belajar sambil berseronok adalah lebih baik untuk melakukan pemain menentang pemain seperti sedikit pertembungan royale tetapi berhati-hati ia mempunyai kualiti yang lebih tinggi daripada permainan lain mungkin terdapat sisi negatif tetapi buat masa ini saya tidak nampak tetapi permainan ini sangat bagus untuk berseronok dan jika anda suka membuka pek alfa seperti sedikit kad Pokémon atau sesuatu yang saya nasihatkan anda suka bahawa anda akan melihat anda akan lebih seronok</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">9 September 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="59 daripada 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-58">baik</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">5 September 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="60 daripada 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-59">Aplikasi yang hebat! Mudah dan menyeronokkan untuk belajar seperti ini, mengumpul kad seolah-olah ia adalah permainan merangsang anda dan kuiz juga banyak membantu anda!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">4 September 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="61 daripada 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-60">binatang pembelajaran kanji aplikasi ini... kumpul kad, pecahkan kuiz dan naikkan tahap seperti pro, misi menyeronokkan dan tiada BS. Sesuai untuk nerd Jepun. aplikasi ini adalah cara terbaik untuk belajar kanji tanpa omong kosong yang membosankan aplikasi lain</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">1 September 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ulasan" aria-label="62 daripada 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-61">Aplikasi yang sangat bermaklumat dan mudah digunakan. Pujian! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">31 Ogos 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ulasan" aria-label="63 daripada 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 daripada 5 bintang</span></div>
+            <p id="review-text-62">Akhirnya apl yang menyeronokkan untuk mempelajari kanji Jepun... Saya selalu mendapati apl yang membosankan dan mengecewakan tetapi akhirnya inilah aplikasi yang berwarna-warni dan suka bermain. Kemudian kuiz adalah sangat disasarkan dan benar-benar berkesan. tahniah</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">15 Julai 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="Baca ulasan penuh" data-collapse-label="Runtuhkan ulasan" data-expand-label="Baca ulasan penuh"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="Ulasan sebelumnya"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} daripada {total}">1 daripada 18</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} daripada {total}">1 daripada 63</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="Ulasan seterusnya"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>Kembali kepada ulasan terkini</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon, kembali ke atas"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

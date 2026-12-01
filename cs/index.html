@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"cs","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/cs/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"Proměň kanji v karty, které chceš sbírat dál. Kvízy, příběhy, bitvy a rozložené opakování od JLPT N5 po N1. Seriózní metoda. Méně seriózní aplikace.","inLanguage":"cs","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">Stáhnout zdarma</a>
           <p>Žádná platební karta. Žádné reklamy.<br>Jen ty a první kanji do tvé sbírky.</p>
         </div>
+
+        <div class="hero-proof" aria-label="Kanjidon v číslech">
+          <span><strong>35 000</strong> stažení</span>
+          <span><strong>6 000+</strong> karet</span>
+          <span><strong>16</strong> typů kvízů</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="Kanjidon spuštěný na chytrém telefonu">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="Balíček karet JLPT N5" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="Kanjidon v číslech">
-        <span><strong>33 000+</strong> stažení</span>
-        <span><strong>6 000+</strong> karet</span>
-        <span><strong>16</strong> typů kvízů</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon slaví pět hvězdiček" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="Pětihvězdičkové recenze uživatelů Kanjidonu">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="kolotoč" data-review-carousel aria-label="Pětihvězdičkové recenze uživatelů Kanjidonu">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="1 z 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Konečně pořádně postavená aplikace. Je zábavná a opravdu pomáhá pamatovat si kanji.</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">pěkná aplikace pro začátek v japonštině</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">10. listopadu 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="2 z 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Tuhle aplikaci miluju a používám ji každý den. Kanjidon je skvělý pomocník při rozpoznávání kanji.</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">Dobrý den! Zajímavá aplikace. Líbilo se mi cvičení, příběhy a prezentace látky. Úspěšný vývoj!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">1. listopadu 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="3 z 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Sbírání karet jako ve hře tě motivuje a kvízy opravdu hodně pomáhají.</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">aplikace je úžasná! Hledal jsem dlouho, ale nenašel jsem tak dobrý, byly tam buď placené, nebo nepracovní. tady vám všechno rozžvýkají a nacpou do pusy. Cvičí se Kanji, Hiragana, Katakana, Onyomi a Kunyomi. stáhněte si, nebudete litovat!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">28. října 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="4 z 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Skvělá aplikace pro začátečníky. Učíš se sbíráním karet kanji, můžeš soutěžit s ostatními, vytvořit si profil, poznat přátele a stavět vlastní balíčky. Nejdřív je dobré zvládnout hiraganu a katakanu. Jestli se chceš učit, nainstaluj si ji, mně se moc líbí.</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">Dávám 5 hvězdiček, protože je podle mého názoru velmi dobře postavený. S takovým společníkem v kapse se můžete naučit kanji rychle!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">22. října 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="5 z 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Miluju Kanjidon.</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">Je zábavné se učit. Jako ve hře získáte více zkušenostních bodů.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">10. října 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="6 z 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Aplikaci jsem právě nainstaloval a první dojem byl výborný: všechno je jednoduché a dobře navržené, na rozdíl od mnoha jiných aplikací. Nabízí spoustu cvičení na psaní, porozumění i paměť. Otevírání balíčků je geniální nápad a pomáhá okamžitě spojit obrázek s kanji. Vývojáři vytvořili opravdový klenot.</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">Momentálně se mi moc líbí :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">9. října 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="7 z 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Hravý a zábavný přístup. Na Discordu je příjemná komunita a tým je dostupný a otevřený návrhům. Paráda.</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">Právě jsem nainstaloval tuto aplikaci - vypadá hezky a užitečně jak pro zapamatování kanji, tak pro procvičování gramatiky!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">6. října 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="8 z 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Skvělá aplikace na kanji: psaní, kartičky, poslech, testy a můj oblíbený režim obrázků a emoji. Kartičky Kanjidonu působí jako skutečné sběratelské karty a nejsou vůbec nudné.</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">velmi krásné a velmi užitečné!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2. října 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="9 z 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Od chvíle, kdy jsem objevil Kanjidon, se můj přístup ke kanji úplně změnil k lepšímu. Učení je plynulé, zábavné a konečně účinné. Přesně takový nástroj jsem hledal. Každému, kdo to s japonštinou myslí vážně, může tahle aplikace všechno změnit. Rozhodně doporučuji.</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">to nejlepší z učení japonštiny</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">29. září 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="10 z 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Aplikace mě velmi příjemně překvapila.</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">zábavná začátečnická aplikace pro kana a kanji. má obrovský potenciál.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">24. září 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="11 z 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Nádherná aplikace. Je opravdu cítit, kolik vášně za ní stojí. Skvělá práce.</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">Úžasná aplikace a naprosto neuvěřitelná zákaznická podpora! Pomohli mi okamžitě vyřešit problém s regionálními cenami. Vřele doporučuji každému, kdo se učí japonsky!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">16. srpna 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="12 z 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Skvělá aplikace, se kterou se japonštinu učíš zábavně. Moc ráda sbírám karty a miluju její barvy i ilustrace.</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">Hodnocení podpory 1000 Rychle reagují. Měli chybu, ale rychle ji opravili, gratuluji. Velmi pozorný tým, vyplatí se koupit předplatné❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">12. srpna 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="13 z 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Nádherná aplikace s novátorským a zábavným nápadem, který skutečně motivuje k učení.</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">Velmi dobře zpracované, krásné karty a inspirativní.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">31. července 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="14 z 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Zajímavá aplikace postavená jako karetní hra. Je vidět, že se vývojáři snaží, a rychlá komunikace s týmem je obrovské plus.</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">Konečně užitečná, zábavná aplikace, která mi pomáhá zapamatovat si kanji, krásné!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">25. července 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="15 z 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Tuhle aplikaci miluju. Je velmi názorná, takže se učí snáz: každá karta obsahuje ilustraci, výslovnost a ukázkovou větu. Nechybí ani krátké texty v japonštině, romaji a španělštině. Cvičení jsou skvělá a hodně mi pomáhá i bezplatná verze. Stažení rozhodně stojí za to.</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">vypadá velmi pěkně, vysoce kvalitní, velmi dobré a promyšlené lekce a vysvětlování, přeji si, aby to bylo všechno zdarma, ale ne, ale dobré aplikace, vidím, že to bude brzy velké 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">24. července 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="16 z 63" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Aplikace se výrazně zlepšila. Hiraganu, katakanu a kanji se dá učit rychle, snadno a mnoha různými způsoby.</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">Aplikace je velmi dobrá pro nové studenty. V této aplikaci se začínáme učit sbíráním karet kanji. V tomto učení můžeme také soutěžit s ostatními. Můžeme si také vybrat účet a spřátelit se. Samozřejmě, nejprve si musíte zapamatovat abecedy, jako je Hiragana katakana. Můžete také nastavit palubu. Pokud se chcete naučit, nainstalujte si to, je to pěkná aplikace, líbilo se mi to💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">23. července 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="17 z 63" data-review-tone="2" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Po mnoha pokusech jsem konečně našel dokonalou a zároveň zábavnou aplikaci. Bezplatná verze je už skvělá, ale s předplatným nemá konkurenci.</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">Jsem u základní verze, kterou jsem chtěl vyzkoušet jako první, ale opravdu dobře zpracovanou. Myšlenka otevírání obálek pro odemknutí karet je geniální, část příběhu je také velmi pěkná a gramatika vypadá dobře, propojení s úrovní n5 atd. Pokud by byla nějaká nabídka, určitě bych přešel na prémiovou verzi, ale vřele doporučuji!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">23. července 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="18 z 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
-            <p>Opravdu odlišná výuková aplikace. Karty hrají důležitou roli a kvízy i metoda jsou skvěle promyšlené. Tým vždy ochotně odpoví na každý dotaz.</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">Skvělé!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">18. července 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="19 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-18">Miluji KanjiDon</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">16. července 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="20 z 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-19">Aplikaci jsem si právě nainstaloval, ale na první pohled má opravdu jednoduchou a dobře zpracovanou strukturu na rozdíl od mnoha jiných, které jsem zkoušel. Můžete trénovat s mnoha různými cvičeními, abyste zlepšili psaní, porozumění, paměť a mnoho dalšího. Kromě toho je nápad rozbalení opravdu skvělý a umožňuje vám okamžitě spojit obrázek se samotným kanji. Gratulujeme vývojářům, pokračujte v této cestě, protože jste skutečně vytvořili klenot.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">25. června 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="21 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-20">Krásná aplikace, kompletní a povzbuzuje vás k dalšímu studiu, zatím nejlepší, co jsem kdy vyzkoušel. otázka, existuje způsob, jak nemít obrázek jako pozadí kanji během cvičení? jinak se soustředím na obrázek a ne na tahy, díky</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">21. června 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="22 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-21">Stáhněte si aplikaci jednou se zavřenýma očima a je to šílené a zábavné. Ve skutečnosti neuplyne den, kdy byste si v něm nemohli hrát a zároveň se učit.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">21. června 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="23 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-22">fantastická aplikace, díky které je nudná věc jako učení kanji zábavná a stimulující, fantastická je také skutečnost, že existuje gramatika všech úrovní jlpt a spousta dialogů rozdělených podle úrovní, doufám, že pro úrovně N3, N2 a N1 budou přidány další dialogy, byla by to definitivní aplikace</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">20. června 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="24 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-23">Po mnoha pokusech jsem konečně našel perfektní a zábavnou aplikaci!!! Zdarma a již v pořádku, ale s předplatným se stává bezkonkurenční!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">16. června 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="25 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-24">Aplikace nejen hraje fráze, ale učí vás</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">11. června 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="26 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-25">Hravý a zábavný přístup. Rozpor s přátelskou a týmovou komunitou, která je přístupná a otevřená návrhům na zlepšení. Velký.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">30. května 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="27 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-26">Skvělá aplikace pro výuku kanji. Má několik režimů k jejich procvičování: Psaní, flash karty, poslech, volby a můj oblíbený: režim obrázků/emoji. Karty Kanjidon Flash jsou ve stylu hracích karet pokemon/digimon. Nejsou nudné jako jiné aplikace pro flash karty.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">28. května 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="28 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-27">Více než úžasné</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">19. března 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="29 z 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-28">Od té doby, co jsem objevil KanjiDon, se můj přístup ke kanji úplně změnil k lepšímu. Jsem s tím velmi spokojený: díky aplikaci je učení plynulé, zábavné a konečně efektivní. Je to nástroj, který jsem hledal, abych si bez námahy zapamatoval kanji. Pokud se chcete naučit japonsky vážně, tato aplikace změní hru. Vřele doporučujeme! také proto, že po krátké době si uvědomíte, že zeď kanji můžete překonat jako učební obtíž...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">18. března 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="30 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-29">Aplikace odlišná od ostatních pro učení. Důležitou roli hraje karetní faktor, kromě toho, že kvízy a metoda učení jsou dobře strukturované. Tým je vždy k dispozici, aby odpověděl na jakékoli dotazy.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">17. března 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="31 z 63" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ Jedna z nejzajímavějších aplikací, které jsem zkoušel pro učení kanji. Díky myšlence sběratelských karet je studium mnohem poutavější a výzvy PvP přidávají pěkný soutěžní prvek. Příběhy jsou také dobře napsané a pomáhají si kanji lépe zapamatovat. Rozložené opakování funguje dobře a progrese JLPT je jasná. Integrace s nástroji jako Satori Reader a Anki by to ještě zlepšila. Celkově velmi dobře zpracovaná aplikace.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">14. března 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="32 z 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-31">Vyzkoušel jsem mnoho aplikací a tato je překonává ve všech ohledech.
+Vždy je vzrušující, když otevřete další balíček s čerstvou sadou kanji, které se můžete naučit.
+Různé typy kvízů ověřující vaše znalosti kanji a máte okamžitou zpětnou vazbu, jak dobře jste se naučili nová slova.
+Pro ty, kteří mají rádi soutěživé učení, je tu Battle Arena, kde se můžete podívat, kdo je rychlejší a lepší v rozpoznávání kanji.
+V neposlední řadě jsou vývojáři velmi vstřícní a otevření návrhům na vylepšení aplikace.
+A pokud máte nějaké problémy, podpora je rychlá a užitečná.
+Takže pokud hledáte aplikaci, kde se můžete konečně opravdu naučit kanji, myslím, že jste ji právě našli.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5. března 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="33 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-32">Upd: v poslední aktualizaci byl opraven překlad karet, nebyl dokonalý, ale mnohem lepší. Aktualizace: aplikace je aktivně podporována vývojáři. Podpora rychle reaguje na požadavky</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5. března 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="34 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-33">Tato aplikace se mi velmi líbí, má vše, co od takové aplikace potřebuji, opravdu to vypadá, že vývojáři udělali maximum. Mimochodem, pomohli mi vyřešit mé dva problémy ve stejný den, kdy jsem o to požádal, moc vám děkuji!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">4. března 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="35 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-34">Překvapilo mě to velmi pozitivně.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">19. února 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="36 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-35">neuvěřitelné, opravdu</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">15. února 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="37 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-36">Krásná aplikace! Je za tím opravdu hodně vášně! Dobrá práce!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">12. února 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="38 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-37">Myslím, že je to pěkná aplikace, kde se můžete zábavnou formou naučit japonsky. Moc ráda sbírám kartičky a moc oceňuji barvy a designy</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25. ledna 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="39 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-38">Aplikace se mi velmi líbila. Pokud by cena předplatného byla o něco nižší, koupil bych si předplatné. Kdyby byl roční poplatek nižší, mohl bych si ho koupit. Nebo pokud by cena doživotní opce byla nižší než roční poplatek, se vším ostatním jsem spokojen.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25. ledna 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="40 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-39">Krásná aplikace s inovativním a zábavným nápadem na stimulaci učení.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">23. ledna 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="41 z 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-40">Aplikaci jsem objevil na tiktok a okamžitě si ji stáhl. Používám to pár týdnů (teď jsem se přihlásil k odběru) a líbí se mi to, je to přesně to, co jsem jako začínající student japonštiny hledal. Navíc podpora byla super milá! Učím se kanji poutavým způsobem, který mi opravdu funguje! Vřele doporučuji</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">23. ledna 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="42 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-41">Úžasná aplikace! Můžete přidat kanas pro yi, ye, wi, wu a my?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">19. ledna 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="43 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-42">Zajímavá aplikace. Ostření pro karetní hru. Je vidět, že se vývojáři snaží. A obrovské plus za rychlou komunikaci s vývojovým týmem.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">15. ledna 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="44 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-43">zatím velmi rafinované, zajímavé a praktické!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">12. ledna 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="45 z 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-44">Miluji tuto aplikaci a používám ji každý den.  Aplikace založená na sově byla tak naprosto hrozná, že jsem ji musel přestat používat, ale přesto jsem chtěl něco, co by mi pomohlo procvičit a naučit se japonsky.  Kanjidon je skvělý nástroj, který vám pomůže naučit se rozpoznávat různé kanji.
+
+Prosím, pokračujte v dobré práci, nedělejte sovy chyby!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">18. prosince 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="46 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-45">Každý, kdo si vyzkoušel studium kanji, ví, jak je to zdlouhavé a složité. Kanjidonův přístup je zcela odlišný. Kombinuje hru a učení, skvělé!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">1. prosince 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="47 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-46">Vždy jsem se učil hraním, takže opravdu oceňuji styl aplikace! Také velmi užitečné na konci studijního sezení pro pokračování v procvičování japonštiny! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">20. listopadu 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="48 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-47">Opravdu snadná a zábavná aplikace! Má několik zajímavých sekcí, některé dokonce trochu skryté a čekající na objevení, abyste se mohli trénovat a naučit se nové kanji! Už to může být jen lepší 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">19. listopadu 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="49 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-48">Konečně dobře strukturovaná aplikace! Zábavné a užitečné pro zapamatování! 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">17. listopadu 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="50 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-49">Fantastická aplikace pro učení / revizi japonštiny všech úrovní. Snadné, intuitivní a kompletní.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">14. listopadu 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="51 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-50">Vynikající aplikace pro ty, kteří chtějí trénovat a studovat japonský jazyk, jednoduchá, intuitivní a velmi zábavná</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">13. listopadu 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="52 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-51">docela užitečné</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">10. listopadu 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="53 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-52">Opravdu užitečné, učím se spoustu kanji a užívám si spoustu zábavy! Žádné reklamy, a to je v aplikacích vzácná věc, teď je má každý, opravdu skvělé</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">31. října 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="54 z 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-53">Miluji aplikaci. Je VELMI vizuální a je snazší se to naučit tímto způsobem (každá karta má obrázky, její výslovnost a příklad věty). Má také mini čtení (můžete vidět japonské písmo v romaji a španělštině). VELMI užitečné, pokud se chcete rychle učit a jste vizuální. Vaše cvičební cvičení jsou velmi dobrá. Mám bezplatnou verzi a hodně mi pomáhá. Vyplatí se stáhnout. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">26. října 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="55 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-54">Platforma je vylepšená, je dobrá, snadno se učí, je rychlá a má také mnoho způsobů, jak se naučit hiragana, katakana a kanji.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">24. října 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="56 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-55">je to skvělé, učím se japonsky rychleji</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">17. října 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="57 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-56">Velmi užitečná aplikace pro výuku kanji</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">5. října 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="58 z 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-57">Aplikace je velmi pěkná a mnohem lepší na učení a zároveň se baví, bylo by dobré hrát hráče proti hráčům jako trochu clash royale, ale pozor, má to větší kvalitu než ostatní hry, možná jsou tam i negativní stránky, ale momentálně to nevidím, ale tato hra je super příjemná na zábavu a pokud máte rádi otvírání balíčků alfa, jako jsou karty Pokémonů nebo něco, co vám opravdu radím, uvidíte, že se budete bavit</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">9. září 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="59 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-58">dobrý</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">5. září 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="60 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-59">Úžasná aplikace! Je snadné a zábavné se takto učit, sbírání karet, jako by to byla hra, vás stimuluje a kvízy vám také velmi pomáhají!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">4. září 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="61 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-60">tato aplikace je bestie pro učení kanji... sbírejte karty, rozbíjejte kvízy a zvyšujte úroveň jako profesionál, zábavné mise a žádné BS. Ideální pro japonské nerdy. tato aplikace je nejlepší způsob, jak se naučit kanji bez nudných nesmyslů jiných aplikací</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">1. září 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="recenze" aria-label="62 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-61">Velmi informativní a snadno použitelná aplikace. Komplimenty! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">31. srpna 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="recenze" aria-label="63 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 hvězdiček z 5</span></div>
+            <p id="review-text-62">Konečně zábavná aplikace pro výuku japonského kanji... Vždy mě aplikace nudily a zklamaly, ale konečně je tu jedna barevná a hravá. Pak jsou kvízy super cílené a skutečně účinné. gratuluji</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">15. července 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="Přečtěte si celou recenzi" data-collapse-label="Sbalit recenzi" data-expand-label="Přečtěte si celou recenzi"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="Předchozí recenze"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} z {total}">1 z 18</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} z {total}">1 z 63</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="Další recenze"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>Zpět k nejnovější recenzi</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon, zpět na začátek"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

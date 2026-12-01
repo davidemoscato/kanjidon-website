@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"tr","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/tr/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"Kanjileri koleksiyon kartlarına dönüştür. JLPT N5'ten N1'e quizler, hikâyeler, savaşlar ve aralıklı tekrar. Yöntem ciddi. Uygulamaysa biraz daha az ciddi.","inLanguage":"tr","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">Ücretsiz indir</a>
           <p>Kredi kartı yok. Reklam yok.<br>Sadece sen ve koleksiyonunun ilk kanjisi.</p>
         </div>
+
+        <div class="hero-proof" aria-label="Rakamlarla Kanjidon">
+          <span><strong>35.000</strong> indirme</span>
+          <span><strong>6.000+</strong> kart</span>
+          <span><strong>16</strong> quiz türü</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="Akıllı telefonda çalışan Kanjidon">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="JLPT N5 kart paketi" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="Rakamlarla Kanjidon">
-        <span><strong>33.000+</strong> indirme</span>
-        <span><strong>6.000+</strong> kart</span>
-        <span><strong>16</strong> quiz türü</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon beş yıldızı kutluyor" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="Kanjidon kullanıcılarından beş yıldızlı yorumlar">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="atlıkarınca" data-review-carousel aria-label="Kanjidon kullanıcılarından beş yıldızlı yorumlar">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="1 / 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Sonunda düzgün tasarlanmış bir uygulama. Eğlenceli ve ezberlemek için gerçekten faydalı.</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">Japonca'ya başlamak için güzel bir uygulama</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">10 Kasım 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="2 / 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Bu uygulamayı seviyorum ve her gün kullanıyorum. Kanjidon, kanjileri tanımayı öğrenmek için harika bir araç.</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">Merhaba! İlginç bir uygulama. Uygulamayı, hikayeleri ve materyalin sunumunu beğendim. Başarılı gelişme!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">1 Kasım 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="3 / 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Oyun gibi kart toplamak motivasyonunu koruyor, quizler de çok yardımcı oluyor.</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">uygulama harika! Uzun süre aradım ama bu kadar iyisini bulamadım, ya ücretli olanlar vardı ya da çalışmayanlar. burada her şeyi çiğneyip ağzınıza tıkacaklar. Kanji, Hiragana, Katakana, Onyomi ve Kunyomi uygulanmaktadır. İndirin, pişman olmayacaksınız!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">28 Ekim 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="4 / 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Yeni başlayanlar için harika bir uygulama. Kanji kartları biriktirerek öğreniyor, diğer kullanıcılarla yarışabiliyor, profil oluşturup arkadaş edinebiliyor ve kendi destelerinizi kurabiliyorsunuz. Önce hiragana ve katakana öğrenmekte fayda var. Öğrenmek istiyorsanız yükleyin; ben çok beğendim.</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">5 yıldız veriyorum çünkü bence çok iyi inşa edilmiş. Cebinizde böyle bir arkadaşınız varken kanjiyi hızlı bir şekilde öğrenebilirsiniz!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">22 Ekim 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="5 / 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Kanjidon'u seviyorum.</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">Öğrenmek eğlencelidir. Bir oyun gibi daha fazla deneyim puanı alıyorsunuz.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">10 Ekim 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="6 / 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Uygulamayı yeni yükledim ve ilk izlenimim mükemmel: Denediğim birçok uygulamanın aksine yapısı sade ve çok iyi tasarlanmış. Yazma, anlama, hafıza ve daha fazlasını geliştirmek için pek çok alıştırma var. Paket açma fikri gerçekten dahice; her kanjiyi hemen bir görselle eşleştirmeye yardımcı oluyor. Geliştiriciler gerçek bir cevher yaratmış.</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">Şu sıralar gerçekten hoşuma gidiyor :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">9 Ekim 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="7 / 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Oyunlaştırılmış ve eğlenceli bir yaklaşım. Discord topluluğu çok sıcak, ekip de ulaşılabilir ve önerilere açık. Harika.</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">Bu uygulamayı yeni yükledim; hem kanjiyi ezberlemek hem de gramer pratiği yapmak için güzel ve kullanışlı görünüyor!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">6 Ekim 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="8 / 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Kanji öğrenmek için harika bir uygulama. Yazma, bilgi kartları, dinleme, çoktan seçmeli sorular ve favorim olan görsel-emoji modu gibi pek çok çalışma seçeneği sunuyor. Kanjidon'un kartları gerçek koleksiyon kartları gibi hissettiriyor ve diğer uygulamalardaki gibi sıkıcı değil.</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">çok güzel ve çok kullanışlı!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2 Ekim 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="9 / 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Kanjidon'u keşfettiğimden beri kanjiye yaklaşımım tamamen olumlu yönde değişti. Öğrenme akıcı, eğlenceli ve sonunda gerçekten etkili. Aradığım araç tam olarak buydu. Japoncayı ciddi biçimde öğrenmek isteyenler için bu uygulama oyunun kurallarını değiştiriyor. Kesinlikle tavsiye ederim.</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">japonca öğrenmenin en iyisi</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">29 Eylül 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="10 / 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Beni çok olumlu şaşırttı.</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">kana ve kanji için eğlenceli başlangıç uygulaması. çok büyük bir potansiyele sahip.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">24 Eylül 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="11 / 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Çok güzel bir uygulama. Arkasında ne kadar büyük bir emek ve tutku olduğu belli. Tebrikler.</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">Harika bir uygulama ve kesinlikle inanılmaz müşteri desteği! Bölgesel bir fiyatlandırma sorununu anında çözmemde bana yardımcı oldular. Japonca öğrenen herkese şiddetle tavsiye ederim!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">16 Ağustos 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="12 / 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Eğlenerek Japonca öğrenmek için harika bir uygulama. Kartları biriktirmeye bayılıyorum; renkleri ve çizimleri de çok güzel.</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">Destek derecesi 1000 Hızlı yanıt veriyorlar. Bir hata vardı ama hemen düzelttiler, tebrikler. Çok özenli bir ekip, abone olmaya değer❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">12 Ağustos 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="13 / 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Öğrenme isteği uyandıran, yenilikçi ve eğlenceli bir fikre sahip harika bir uygulama.</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">Çok iyi yapılmış, güzel kartlar ve ilham verici.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">31 Temmuz 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="14 / 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Kart oyunu mantığıyla tasarlanmış ilginç bir uygulama. Geliştiricilerin gerçekten emek verdiği belli; ekibin hızlı dönüş yapması da büyük artı.</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">Sonunda kanjiyi ezberlememe yardımcı olan kullanışlı ve eğlenceli bir uygulama, çok güzel!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">25 Temmuz 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="15 / 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Uygulamayı çok seviyorum. Son derece görsel olduğu için öğrenmek daha kolay: Her kartta çizim, telaffuz ve örnek cümle var. Japonca, romaji ve İspanyolca kısa okumalar da bulunuyor. Alıştırmalar çok başarılı; ücretsiz sürüm bile bana çok yardımcı oluyor. İndirmeye kesinlikle değer.</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">çok güzel görünüyor, kaliteli, çok iyi ve düşünülmüş dersler ve açıklamalar, keşke hepsi ücretsiz olsaydı ama nahhh ama iyi uygulamalar yakında büyüyeceğini görebiliyorum 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">24 Temmuz 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="16 / 63" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Uygulama çok gelişti. Hiragana, katakana ve kanjiyi farklı yöntemlerle hızlı ve kolay biçimde öğrenmek mümkün.</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">Uygulama yeni öğrenenler için çok iyi.Bu uygulama da kanji kartları biriktirerek öğrenime başlıyoruz,Bu öğrenim de başkaları ile yarışma da yapabiliyoruz.Hesap seçip arkadaşlar da yapabiliyoruz.Tabii önce Hiragana katakana gibi alfabelerini ezberlemek gerekiyor.Deste de kurabilirsiniz. Öğrenmek istiyorsanız yükleyin güzel uygulama ben beğendim💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">23 Temmuz 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="17 / 63" data-review-tone="2" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Bunca denemeden sonra sonunda hem mükemmel hem de eğlenceli uygulamayı buldum. Ücretsiz sürüm zaten çok iyi, abonelikle birlikte rakipsiz oluyor.</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">İlk önce denemek istediğim ama gerçekten iyi yapılmış temel versiyondan yanayım. Kartların kilidini açmak için zarfları açma fikri harika, hikayenin kısmı da çok güzel ve dilbilgisi iyi işlenmiş gibi görünüyor, n5 seviyesine bağlı olmak vs. Herhangi bir teklif olsaydı kesinlikle premium versiyona geçerdim ama şiddetle tavsiye edilir!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">23 Temmuz 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="18 / 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
-            <p>Diğerlerinden gerçekten farklı bir öğrenme uygulaması. Kartlar önemli bir rol oynuyor; testler ve öğrenme yöntemi de çok iyi tasarlanmış. Ekip her soruyu yanıtlamaya her zaman hazır.</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">Harika!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">18 Temmuz 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="19 / 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-18">KanjiDon'u seviyorum</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">16 Temmuz 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="20 / 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-19">Uygulamayı yeni yükledim ama ilk bakışta denediğim pek çok uygulamanın aksine gerçekten basit ve iyi yapılmış bir yapıya sahip. Yazmayı, kavramayı, hafızayı ve çok daha fazlasını geliştirmek için birçok farklı egzersizle antrenman yapabilirsiniz. Dahası, paketi açma fikri gerçekten harika ve bir görüntüyü hemen kanjinin kendisiyle ilişkilendirmenize olanak tanıyor. Geliştiricileri tebrik ederiz, bu yolda devam edin çünkü gerçekten bir mücevher yarattınız.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">25 Haziran 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="21 / 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-20">Güzel bir uygulama, eksiksiz ve sizi çalışmaya devam etmeye teşvik ediyor, şu ana kadar denediklerimin en iyisi. Soru şu: Egzersizler sırasında resmin kanjinin arka planı olmamasının bir yolu var mı? aksi takdirde vuruşlara değil görüntüye odaklanırım, teşekkürler</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">21 Haziran 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="22 / 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-21">Uygulamayı gözleriniz kapalı bir kez indirin; çılgın ve eğlenceli. Aslında, aynı anda hem oynamak hem de öğrenmek için içinde bulunmadığınız bir gün geçmiyor.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">21 Haziran 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="23 / 63" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-22">Kanji öğrenmek gibi sıkıcı bir şeyi eğlenceli ve teşvik edici hale getiren harika bir uygulama, aynı zamanda jlpt'nin tüm seviyelerinin gramerinin olması ve seviyelere göre bölünmüş çok sayıda diyalogun olması da harika, umarım N3, N2 ve N1 seviyeleri için daha fazla diyalog eklenir, kesin uygulama olur</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">20 Haziran 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="24 / 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-23">Birçok denemeden sonra nihayet mükemmel ve eğlenceli uygulamayı buldum!!! Ücretsiz ve zaten sorun yok ama abonelikle rakipsiz oluyor!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">16 Haziran 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="25 / 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-24">Uygulama sadece cümleleri çalmakla kalmıyor, size öğretiyor</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">11 Haziran 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="26 / 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-25">Eğlenceli ve eğlenceli bir yaklaşım. Ulaşılabilir ve iyileştirme önerilerine açık, arkadaş canlısı ve ekip topluluğuyla uyumsuzluk. Harika.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">30 Mayıs 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="27 / 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-26">Kanji öğrenmek için harika bir uygulama. Bunları uygulamak için çeşitli modları vardır: Yazma, flash kartlar, dinleme, seçimler ve benim favorim: resim/emoji modu. Kanjidon Flash kartları pokemon/digimon oyun kartları tarzındadır. Diğer flash kart uygulamaları gibi sıkıcı değiller.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">28 Mayıs 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="28 / 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-27">Harikadan da öte</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">19 Mart 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="29 / 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-28">KanjiDon'u keşfettiğimden beri kanjiye yaklaşımım tamamen olumlu yönde değişti. Bundan çok memnunum: Uygulama öğrenmeyi akıcı, eğlenceli ve nihayet etkili hale getiriyor. Kanjiyi zahmetsizce ezberlemek için aradığım araçtı. Ciddi bir şekilde Japonca öğrenmek istiyorsanız bu uygulama oyunun kurallarını değiştirecek. Şiddetle tavsiye edilir! ayrıca kısa bir süre sonra öğrenme zorluğu olarak kanji duvarını aşabileceğinizi fark edeceksiniz...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">18 Mart 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="30 / 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-29">Öğrenmek için diğerlerinden farklı bir uygulama. Sınavların ve öğrenme yönteminin iyi yapılandırılmış olmasının yanı sıra kart faktörü de önemli bir rol oynamaktadır. Ekip her zaman her türlü soruyu yanıtlamaya hazırdır.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">17 Mart 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="31 / 63" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ Kanji öğrenmek için denediğim en ilginç uygulamalardan biri. Koleksiyonluk kart fikri çalışmayı çok daha ilgi çekici hale getiriyor ve PvP zorlukları güzel bir rekabet unsuru ekliyor. Hikayeler de iyi yazılmış ve kanjinin daha kolay hatırlanmasına yardımcı oluyor. Aralıklı tekrarlama iyi çalışıyor ve JLPT ilerlemesi net. Satori Reader ve Anki gibi araçlarla entegrasyon onu daha da iyi hale getirecektir. Genel olarak çok iyi hazırlanmış bir uygulama.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">14 Mart 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="32 / 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-31">Birçok uygulamayı denedim ve bu uygulama her açıdan onları geride bırakıyor.
+Öğrenebileceğiniz yeni kanji setini içeren başka bir paketi açmak her zaman heyecan vericidir.
+Kanji bilginizi doğrulayan çeşitli test türleri ve yeni kelimeleri ne kadar iyi öğrendiğinize anında geri bildirim alırsınız.
+Rekabetçi öğrenmeyi sevenler için, kanjiyi tanımada kimin daha hızlı ve daha iyi olduğunu görebileceğiniz Battle Arena var.
+En önemlisi, geliştiriciler son derece duyarlı ve uygulamanın iyileştirilmesine yönelik önerilere açık.
+Herhangi bir sorun yaşarsanız destek hızlı ve faydalıdır.
+Yani sonunda gerçekten kanji öğrenebileceğiniz bir uygulama arıyorsanız, sanırım az önce buldunuz.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 Mart 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="33 / 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-32">Güncelleme: En son güncellemede kartların çevirisi düzeltildi, mükemmel değildi ama çok daha iyiydi. Güncelleme: Uygulama geliştiriciler tarafından aktif olarak desteklenmektedir. Destek isteklere hızla yanıt verir</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 Mart 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="34 / 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-33">Bu uygulamayı gerçekten çok beğendim, böyle bir uygulamadan ihtiyacım olan her şeye sahip, geliştiriciler gerçekten ellerinden gelenin en iyisini yapmış gibi görünüyor. Bu arada, iki sorunumu istediğim gün çözmeme yardımcı oldular, çok teşekkürler!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">4 Mart 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="35 / 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-34">Beni çok olumlu yönde şaşırttı.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">19 Şubat 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="36 / 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-35">inanılmaz, gerçekten</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">15 Şubat 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="37 / 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-36">Güzel uygulama! Arkasında gerçekten çok fazla tutku var! Tebrikler!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">12 Şubat 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="38 / 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-37">Japonca'yı eğlenceli bir şekilde öğrenebileceğiniz güzel bir uygulama olduğunu düşünüyorum. Kart toplamayı gerçekten seviyorum ve renkleri ve tasarımları gerçekten takdir ediyorum</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 Ocak 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="39 / 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-38">Çok beğendim uygulamayı abonelik biraz daha düşük olsa fiyatı abonelik satın alacaktım yıllık ücreti daha düşük olsa satın alabilirim veya ömür boyu seçeneğinin fiyatı yıllık ücrete istenen olsaydı onun dışında herşey den memnunum</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 Ocak 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="40 / 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-39">Öğrenmeyi teşvik edecek yenilikçi ve eğlenceli bir fikir içeren güzel bir uygulama.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">23 Ocak 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="41 / 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-40">Uygulamayı tiktok'ta keşfettim ve hemen indirdim. Birkaç haftadır kullanıyorum (şimdi abone oldum) ve çok beğendim, Japonca öğrenmeye yeni başlayan biri olarak tam da aradığım şey bu. Ayrıca destek süper güzeldi! Kanji'yi gerçekten işime yarayacak ilgi çekici bir yöntemle öğreniyorum! Şiddetle tavsiye edilir</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">23 Ocak 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="42 / 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-41">Harika bir uygulama! Yi, ye, wi, wu ve biz için kana ekleyebilir misiniz?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">19 Ocak 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="43 / 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-42">İlginç bir uygulama. Bir kart oyunu için bileme. Geliştiricilerin denediği açıktır. Ve geliştirme ekibiyle hızlı iletişim için büyük bir artı.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">15 Ocak 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="44 / 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-43">şu ana kadar çok rafine, ilginç ve pratik!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">12 Ocak 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="45 / 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-44">Bu uygulamayı seviyorum ve her gün kullanıyorum.  Baykuş tabanlı uygulama o kadar berbat bir hale gelmişti ki kullanmayı bırakmak zorunda kaldım ama yine de pratik yapmama ve biraz Japonca öğrenmeme yardımcı olacak bir şey istiyordum.  Kanjidon, farklı kanjileri tanımayı öğrenmenize yardımcı olacak harika bir araçtır.
+
+Lütfen iyi çalışmaya devam edin, baykuşun hatalarını yapmayın!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">18 Aralık 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="46 / 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-45">Kanji çalışmayı deneyen herkes bunun ne kadar sıkıcı ve karmaşık olduğunu bilir. Kanjidon'un yaklaşımı tamamen farklı. Oyun ve öğrenmeyi birleştiriyor, harika!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">1 Aralık 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="47 / 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-46">Her zaman oynayarak öğrendim, bu yüzden uygulamanın tarzını gerçekten takdir ediyorum! Ayrıca çalışma toplantısının sonunda Japonca pratik yapmaya devam etmek de çok faydalı! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">20 Kasım 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="48 / 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-47">Gerçekten kolay ve eğlenceli bir uygulama! Kendinizi eğitmek ve yeni kanji öğrenmek için bazıları biraz gizli ve keşfedilmeyi bekleyen birçok ilginç bölüm var! Sadece daha iyi olabilir 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">19 Kasım 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="49 / 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-48">Sonunda iyi yapılandırılmış bir uygulama! Ezberlemek için eğlenceli ve kullanışlı! 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">17 Kasım 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="50 / 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-49">Her seviyede Japonca öğrenmek/revize etmek için harika bir uygulama. Kolay, sezgisel ve eksiksiz.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">14 Kasım 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="51 / 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-50">Japonca dilini eğitmek ve öğrenmek isteyenler için mükemmel bir uygulama, basit, sezgisel ve çok eğlenceli</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">13 Kasım 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="52 / 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-51">oldukça kullanışlı</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">10 Kasım 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="53 / 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-52">Gerçekten faydalı, çok fazla kanji öğreniyorum ve çok eğleniyorum! Reklam yok ve bu uygulamalarda nadir görülen bir şey, artık herkeste var, gerçekten harika</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">31 Ekim 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="54 / 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-53">Uygulamayı seviyorum. ÇOK görseldir ve bu şekilde öğrenmek daha kolaydır (her kartın resimleri, telaffuzu ve örnek cümlesi vardır). Ayrıca mini okumalar da vardır (Romaji ve İspanyolca Japonca yazıları görebilirsiniz). Hızlı öğrenmek istiyorsanız ve görsel iseniz ÇOK faydalıdır. Pratik egzersizleriniz çok iyi. Ücretsiz sürümüm var ve bana çok yardımcı oluyor. İndirmeye değer. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">26 Ekim 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="55 / 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-54">Platform geliştirildi, iyi, öğrenmesi kolay, hızlı ve ayrıca hiragana, katakana ve kanjiyi öğrenmenin birçok yolu var.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">24 Ekim 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="56 / 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-55">çok güzel Japoncayı daha hızlı öğreniyorum</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">17 Ekim 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="57 / 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-56">kanji öğrenmek için oldukça faydalı bir uygulama</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">5 Ekim 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="58 / 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-57">Uygulama çok güzel ve eğlenirken öğrenmek için çok daha iyi biraz Clash Royale gibi oyunculara karşı oynamak iyi olur ama dikkatli olun diğer oyunlara göre daha kaliteli belki olumsuz yanları var ama şu an için göremiyorum ama bu oyun eğlenmek için süper güzel ve eğer alfa paketlerini biraz Pokémon kartı falan açmayı seviyorsanız gerçekten tavsiye ederim size öyle göreceksiniz daha çok eğleneceksiniz</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">9 Eylül 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="59 / 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-58">iyi</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">5 Eylül 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="60 / 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-59">Harika bir uygulama! Bu şekilde öğrenmek kolay ve eğlenceli, sanki oyunmuş gibi kart toplamak sizi harekete geçiriyor ve testler de size çok yardımcı oluyor!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">4 Eylül 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="61 / 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-60">Bu uygulamanın kanji öğrenme canavarı... kartları toplayın, testleri çözün ve bir profesyonel gibi seviye atlayın, eğlenceli görevler ve BS yok. Japonya meraklıları için mükemmel. Bu uygulama diğer uygulamaların sıkıcı saçmalıkları olmadan kanji öğrenmenin en iyi yoludur</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">1 Eylül 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="yorum" aria-label="62 / 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-61">Oldukça bilgilendirici ve kullanımı kolay bir uygulama. Övgüler! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">31 Ağustos 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="yorum" aria-label="63 / 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 üzerinden 5 yıldız</span></div>
+            <p id="review-text-62">Sonunda Japonca kanji öğrenmek için eğlenceli bir uygulama... Uygulamaları her zaman sıkıcı ve hayal kırıklığı yaratan bulmuşumdur ama sonunda burada renkli ve eğlenceli bir uygulama var. O zaman sınavlar son derece hedefe yöneliktir ve gerçekten etkilidir. Tebrikler</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">15 Temmuz 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="İncelemenin tamamını okuyun" data-collapse-label="İncelemeyi daralt" data-expand-label="İncelemenin tamamını okuyun"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="Önceki yorum"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} / {total}">1 / 18</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} / {total}">1 / 63</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="Sonraki yorum"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>En son incelemeye geri dön</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon, başa dön"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

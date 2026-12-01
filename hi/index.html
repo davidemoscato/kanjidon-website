@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"hi","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/hi/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"कांजी को कलेक्टिबल कार्ड्स में बदलो। क्विज़, कहानियाँ, बैटल और स्पेस्ड रिपीटिशन के साथ JLPT N5 से N1 तक। तरीका गंभीर है। ऐप थोड़ा कम।","inLanguage":"hi","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">मुफ़्त डाउनलोड करो</a>
           <p>क्रेडिट कार्ड की ज़रूरत नहीं। कोई विज्ञापन नहीं।<br>बस तुम और तुम्हारे कलेक्शन का पहला कांजी।</p>
         </div>
+
+        <div class="hero-proof" aria-label="Kanjidon के मुख्य आँकड़े">
+          <span><strong>३५,०००</strong> डाउनलोड</span>
+          <span><strong>6,000+</strong> कार्ड्स</span>
+          <span><strong>16</strong> तरह के क्विज़</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="स्मार्टफ़ोन पर चलता Kanjidon">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="JLPT N5 कार्ड पैक" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="Kanjidon के मुख्य आँकड़े">
-        <span><strong>३३,०००+</strong> डाउनलोड</span>
-        <span><strong>6,000+</strong> कार्ड्स</span>
-        <span><strong>16</strong> तरह के क्विज़</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="पाँच सितारों का जश्न मनाता DoDon" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="Kanjidon उपयोगकर्ताओं की पाँच-सितारा समीक्षाएँ">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="हिंडोला" data-review-carousel aria-label="Kanjidon उपयोगकर्ताओं की पाँच-सितारा समीक्षाएँ">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 1" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>आखिरकार एक ढंग से बना ऐप मिला। मज़ेदार और याद करने में सच में काम का।</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">जापानी भाषा में शुरू करने के लिए अच्छा ऐप</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">10 नवंबर 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 2" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>मुझे यह ऐप बहुत पसंद है और मैं इसे रोज़ इस्तेमाल करता हूँ। कांजी पहचानना सीखने के लिए Kanjidon शानदार टूल है।</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">नमस्ते! दिलचस्प आवेदन. मुझे अभ्यास, कहानियाँ और सामग्री की प्रस्तुति पसंद आई। सफल विकास!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">1 नवंबर 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 3" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>गेम की तरह कार्ड्स कलेक्ट करना जोश बनाए रखता है, और क्विज़ बहुत मदद करते हैं।</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">एप्लिकेशन अद्भुत है! मैंने बहुत देर तक खोजा, लेकिन इतना अच्छा नहीं मिला, या तो भुगतान वाले या गैर-कार्यशील थे। यहां वे हर चीज को चबाकर आपके मुंह में ठूंस देंगे। कांजी, हीरागाना, कटकाना, ओनयोमी और कुनयोमी का अभ्यास किया जाता है। डाउनलोड करें, आपको पछतावा नहीं होगा!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">28 अक्टूबर 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 4" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>नए सीखने वालों के लिए यह ऐप बहुत बढ़िया है। कांजी कार्ड इकट्ठा करते हुए सीख सकते हैं, दूसरों से मुकाबला कर सकते हैं, अपनी प्रोफ़ाइल बना सकते हैं, दोस्त जोड़ सकते हैं और अपना डेक तैयार कर सकते हैं। पहले हिरागाना और काताकाना सीख लेना बेहतर है। सीखना चाहते हैं तो इसे इंस्टॉल करें, मुझे बहुत पसंद आया।</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">मैं 5 स्टार देता हूं क्योंकि, मेरी राय में, यह बहुत अच्छी तरह से बनाया गया है। आपकी जेब में ऐसे साथी के साथ आप जल्दी से कांजी सीख सकते हैं!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">22 अक्टूबर 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 5" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>मुझे Kanjidon बेहद पसंद है।</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">सीखना मजेदार है. एक खेल की तरह आपको अधिक अनुभव अंक मिलते थे।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">10 अक्टूबर 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 6" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>ऐप इंस्टॉल करते ही पहली छाप शानदार रही: बनावट सरल और सुविचारित है, और लिखने, समझने व याददाश्त सुधारने के लिए ढेरों अभ्यास हैं। पैक खोलने का विचार कमाल का है, तस्वीर और कांजी का संबंध तुरंत बन जाता है। डेवलपर्स ने सच में एक नायाब ऐप बनाया है।</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">मैं इस समय इसे सचमुच पसंद कर रहा हूँ :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">9 अक्टूबर 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 7" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>खेल-खेल में सीखने का मज़ेदार तरीका। Discord समुदाय दोस्ताना है, टीम से आसानी से संपर्क हो जाता है और वह सुझावों के लिए खुली रहती है। शानदार।</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">मैंने अभी यह ऐप इंस्टॉल किया है - यह कांजी याद करने और व्याकरण का अभ्यास करने दोनों के लिए अच्छा और उपयोगी लगता है!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">6 अक्टूबर 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 8" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>कांजी सीखने के लिए बेहतरीन ऐप। इसमें लिखना, फ़्लैशकार्ड, सुनना, बहुविकल्प और मेरा पसंदीदा चित्र/इमोजी मोड है। Kanjidon के कार्ड असली संग्रहणीय कार्ड जैसे लगते हैं, दूसरे फ़्लैशकार्ड ऐप्स की तरह उबाऊ नहीं।</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">बहुत सुंदर और बहुत उपयोगी!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2 अक्टूबर 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 9" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>Kanjidon मिलने के बाद कांजी सीखने का मेरा तरीका पूरी तरह बदल गया, और बेहतर हुआ। सीखना सहज, मज़ेदार और आखिरकार असरदार है। मुझे ठीक इसी साधन की तलाश थी। अगर जापानी गंभीरता से सीखना चाहते हैं, तो यह ऐप सच में बड़ा बदलाव लाता है। मेरी पक्की सिफ़ारिश।</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">जापानी सीखने का सबसे अच्छा तरीका</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">29 सितंबर 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 10" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>इसने मुझे सचमुच चौंका दिया, अच्छे मायने में।</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">काना और कांजी के लिए मज़ेदार शुरुआती ऐप। इसमें अपार संभावनाएं हैं.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">24 सितंबर 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 11" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>बहुत सुंदर ऐप! इसके पीछे की मेहनत और लगन साफ़ दिखाई देती है। शाबाश।</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">अद्भुत ऐप और बिल्कुल अविश्वसनीय ग्राहक सहायता! उन्होंने क्षेत्रीय मूल्य निर्धारण मुद्दे को तुरंत सुलझाने में मेरी मदद की। जापानी सीखने वाले किसी भी व्यक्ति को अत्यधिक अनुशंसा!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">16 अगस्त 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 12" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>मज़ेदार तरीके से जापानी सीखने के लिए बढ़िया ऐप। मुझे कार्ड इकट्ठा करना बहुत पसंद है और इसके रंग व चित्र बेहद खूबसूरत हैं।</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">समर्थन रेटिंग 1000 वे तुरंत प्रतिक्रिया देते हैं। उनमें एक बग था लेकिन उन्होंने इसे तुरंत ठीक कर लिया, बधाई हो। बहुत चौकस टीम, यह सदस्यता खरीदने लायक है❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">12 अगस्त 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 13" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>एक नई और मनोरंजक सोच वाला सुंदर ऐप, जो सचमुच सीखने की इच्छा जगाता है।</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">बहुत बढ़िया, सुंदर कार्ड और प्रेरणादायक।</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">31 जुलाई 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 14" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>कार्ड गेम की तरह बनाया गया दिलचस्प ऐप। डेवलपर्स की मेहनत दिखती है और टीम का तेज़ जवाब देना बहुत बड़ा फ़ायदा है।</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">अंततः एक उपयोगी, मज़ेदार ऐप जो मुझे कांजी याद करने में मदद करता है, सुंदर!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">25 जुलाई 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 15" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>मुझे यह ऐप बहुत पसंद है। इसका विज़ुअल डिज़ाइन सीखना आसान बना देता है: हर कार्ड पर चित्र, उच्चारण और उदाहरण वाक्य है। जापानी, रोमाजी और स्पैनिश में छोटे पाठ भी हैं। अभ्यास शानदार हैं और मुफ़्त संस्करण भी मेरे बहुत काम आ रहा है। इसे डाउनलोड करना वाकई सार्थक है।</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">बहुत अच्छा लगता है, उच्च गुणवत्ता, बहुत अच्छा और विचारशील पाठ और व्याख्या, काश यह सब मुफ़्त होता लेकिन नहीं, लेकिन अच्छे ऐप्स मैं इसे जल्द ही बड़ा होते हुए देख सकता हूँ 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">24 जुलाई 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 16" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>ऐप में बहुत सुधार हुआ है। हिरागाना, काताकाना और कांजी को आसानी से, तेज़ी से और कई तरीकों से सीखा जा सकता है।</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">यह एप्लिकेशन नए शिक्षार्थियों के लिए बहुत अच्छा है। इस एप्लिकेशन में, हम कांजी कार्ड इकट्ठा करके सीखना शुरू करते हैं। इस सीख में हम दूसरों से प्रतिस्पर्धा भी कर सकते हैं। हम एक खाता भी चुन सकते हैं और दोस्त बना सकते हैं। निःसंदेह, सबसे पहले आपको हीरागाना कटकाना जैसे अक्षर याद करने होंगे। आप एक डेक भी स्थापित कर सकते हैं. यदि आप सीखना चाहते हैं, तो इसे इंस्टॉल करें, यह एक अच्छा एप्लीकेशन है, मुझे यह पसंद आया</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">23 जुलाई 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 17" data-review-tone="2" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>कई ऐप आज़माने के बाद आखिरकार एकदम सही और मज़ेदार ऐप मिला। मुफ़्त संस्करण ही शानदार है, और सदस्यता के साथ इसका कोई मुकाबला नहीं।</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">मैं उस मूल संस्करण के साथ हूं जिसे मैं पहले आज़माना चाहता था, लेकिन वास्तव में अच्छी तरह से बनाया गया है। कार्डों को अनलॉक करने के लिए लिफाफे खोलने का विचार शानदार है, कहानी का हिस्सा भी बहुत अच्छा है और व्याकरण अच्छा लगता है, स्तर n5 आदि से जुड़ा हुआ है। यदि कोई प्रस्ताव होता तो मैं निश्चित रूप से प्रीमियम संस्करण पर स्विच करता लेकिन अत्यधिक अनुशंसित!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">23 जुलाई 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 18" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
-            <p>सीखने के लिए सचमुच अलग ऐप। कार्ड इसकी खासियत हैं और क्विज़ व सीखने का तरीका अच्छी तरह बनाया गया है। टीम भी हर सवाल का जवाब देने के लिए मौजूद रहती है।</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">बढ़िया!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">18 जुलाई 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 19" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-18">मुझे कांजीडॉन बहुत पसंद है</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">16 जुलाई 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 20" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-19">मैंने अभी-अभी एप्लिकेशन इंस्टॉल किया है, लेकिन पहली नज़र में मेरे द्वारा आज़माए गए कई अन्य एप्लिकेशन के विपरीत इसकी संरचना वास्तव में सरल और अच्छी तरह से बनाई गई है। आप लेखन, समझ, याददाश्त और बहुत कुछ बेहतर करने के लिए कई अलग-अलग अभ्यासों से प्रशिक्षण ले सकते हैं। इसके अलावा, अनपैकिंग का विचार वास्तव में शानदार है और आपको कांजी के साथ तुरंत एक छवि जोड़ने की अनुमति देता है। डेवलपर्स को बधाई, इस पथ पर चलते रहें क्योंकि आपने वास्तव में एक रत्न बनाया है।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">25 जून 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 21" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-20">सुंदर ऐप, पूर्ण और आपको पढ़ाई जारी रखने के लिए प्रोत्साहित करता है, अब तक का सबसे अच्छा ऐप जो मैंने कभी आज़माया है। प्रश्न, क्या अभ्यास के दौरान कांजी की पृष्ठभूमि के रूप में छवि को न रखने का कोई तरीका है? अन्यथा मैं छवि पर ध्यान केंद्रित करता हूं, स्ट्रोक पर नहीं, धन्यवाद</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">21 जून 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 22" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-21">एक बार आंखें बंद करके ऐप डाउनलोड करें और यह पागलपन भरा और मजेदार है। वास्तव में, ऐसा कोई दिन नहीं जाता जब आप इसमें एक ही समय पर खेलते और सीखते न हों।</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">21 जून 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 23" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-22">शानदार ऐप जो कांजी सीखने जैसी उबाऊ चीज़ को मज़ेदार और उत्तेजक बना देता है, शानदार तथ्य यह भी है कि इसमें jlpt के सभी स्तरों का व्याकरण है, और बहुत सारे संवाद स्तरों से विभाजित हैं, मुझे उम्मीद है कि स्तरों N3, N2 और N1 के लिए और अधिक संवाद जोड़े जाएंगे, यह निश्चित ऐप होगा</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">20 जून 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 24" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-23">कई प्रयासों के बाद आख़िरकार मुझे सही और मज़ेदार ऐप मिल गया!!! मुफ़्त और पहले से ही ठीक है लेकिन सदस्यता के साथ यह अपराजेय हो जाता है!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">16 जून 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 25" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-24">ऐप सिर्फ वाक्यांश नहीं बजाता, यह आपको सिखाता है</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">11 जून 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 26" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-25">चंचल और मनोरंजक दृष्टिकोण. एक मैत्रीपूर्ण और टीम समुदाय के साथ विवाद, जो सुलभ है और सुधार के लिए सुझावों के लिए खुला है। महान।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">30 मई 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 27" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-26">कांजी सीखने के लिए बढ़िया ऐप। इसका अभ्यास करने के कई तरीके हैं: लेखन, फ़्लैश कार्ड, सुनना, विकल्प और मेरा पसंदीदा: छवि/इमोजी मोड। कांजीडॉन फ़्लैश कार्ड पोकेमॉन/डिजीमोन प्लेइंग कार्ड की शैली में हैं। वे अन्य फ़्लैश कार्ड ऐप्स की तरह उबाऊ नहीं हैं।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">28 मई 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 28" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-27">अद्भुत से भी अधिक</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">19 मार्च 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 29" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-28">जब से मैंने कांजीडॉन की खोज की, कांजी के प्रति मेरा दृष्टिकोण बेहतरी के लिए पूरी तरह से बदल गया है। मैं इससे बहुत खुश हूं: ऐप सीखने को सहज, मनोरंजक और अंततः प्रभावी बनाता है। यह वह उपकरण है जिसे मैं आसानी से कांजी याद करने के लिए तलाश रहा था। यदि आप गंभीरता से जापानी सीखना चाहते हैं, तो यह ऐप गेम चेंजर है। अत्यधिक सिफारिशित! इसलिए भी कि थोड़े समय के बाद आपको एहसास होगा कि आप सीखने की कठिनाई के रूप में कांजी दीवार पर काबू पा सकते हैं...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">18 मार्च 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 30" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-29">सीखने के लिए दूसरों से अलग एक ऐप। कार्ड कारक एक महत्वपूर्ण भूमिका निभाता है, इस तथ्य के अलावा कि क्विज़ और सीखने की विधि अच्छी तरह से संरचित है। टीम किसी भी प्रश्न का उत्तर देने के लिए हमेशा उपलब्ध है।</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">17 मार्च 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 31" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ कांजी सीखने के लिए मेरे द्वारा आज़माए गए सबसे दिलचस्प ऐप्स में से एक। संग्रहणीय कार्ड का विचार अध्ययन को और अधिक आकर्षक बनाता है, और PvP चुनौतियाँ एक अच्छा प्रतिस्पर्धी तत्व जोड़ती हैं। कहानियाँ भी अच्छी तरह से लिखी गई हैं और कांजी को याद रखना आसान बनाने में मदद करती हैं। अंतराल वाली पुनरावृत्ति अच्छी तरह से काम करती है और जेएलपीटी की प्रगति स्पष्ट है। सैटोरी रीडर और अंकी जैसे उपकरणों के साथ एकीकरण इसे और भी बेहतर बना देगा। कुल मिलाकर, एक बहुत अच्छी तरह से बनाया गया ऐप।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">14 मार्च 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 32" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-31">मैंने कई ऐप्स आज़माए हैं और यह हर पहलू में उन्हें मात दे रहा है।
+यह हमेशा रोमांचक होता है जब आप कांजी के ताज़ा सेट के साथ एक और पैक खोलते हैं जिसे आप सीख सकते हैं।
+विभिन्न प्रकार की क्विज़ कांजी के बारे में आपके ज्ञान की पुष्टि करती हैं और आपको तुरंत प्रतिक्रिया मिलती है कि आपने कितनी अच्छी तरह नए शब्द सीखे हैं।
+जो लोग प्रतिस्पर्धी सीखना पसंद करते हैं उनके लिए बैटल एरेना है जहां आप देख सकते हैं कि कांजी पहचानने में कौन तेज़ और बेहतर है।
+कम से कम लेकिन अंतिम नहीं, डेवलपर्स बहुत संवेदनशील हैं और ऐप को बेहतर बनाने के लिए सुझावों के लिए खुले हैं।
+और यदि आपको कोई समस्या है, तो सहायता त्वरित और सहायक है।
+इसलिए यदि आप उस ऐप की तलाश कर रहे हैं जहां आप वास्तव में कांजी सीख सकें, तो मुझे लगता है कि आपको यह मिल गया है।</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 मार्च 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 33" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-32">अपडेट: नवीनतम अपडेट में कार्डों का अनुवाद सही किया गया, यह सही नहीं था, लेकिन काफी बेहतर था। अद्यतन: एप्लिकेशन डेवलपर्स द्वारा सक्रिय रूप से समर्थित है। समर्थन अनुरोधों पर तुरंत प्रतिक्रिया देता है</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 मार्च 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 34" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-33">मुझे वास्तव में यह ऐप पसंद है, इसमें वह सब कुछ है जो मुझे ऐसे एप्लिकेशन से चाहिए, ऐसा लगता है कि डेवलपर्स ने अपना सर्वश्रेष्ठ प्रयास किया है। वैसे, उन्होंने उसी दिन मेरी दो समस्याएं सुलझाने में मेरी मदद की, जिस दिन मैंने इसके लिए कहा था, आप लोगों को बहुत-बहुत धन्यवाद!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">4 मार्च 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 35" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-34">इसने मुझे बहुत सकारात्मक रूप से आश्चर्यचकित किया।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">19 फ़रवरी 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 36" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-35">अविश्वसनीय, सचमुच</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">15 फ़रवरी 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 37" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-36">सुंदर ऐप! इसके पीछे सचमुच बहुत जुनून है! बहुत अच्छा!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">12 फ़रवरी 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 38" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-37">मुझे लगता है कि यह एक अच्छा ऐप है जहां आप मज़ेदार तरीके से जापानी सीख सकते हैं। मुझे वास्तव में कार्ड इकट्ठा करना पसंद है और मैं वास्तव में रंगों और डिज़ाइनों की सराहना करता हूं</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 जनवरी 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 39" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-38">मुझे एप्लिकेशन बहुत पसंद आया. यदि सदस्यता मूल्य थोड़ा कम होता, तो मैं सदस्यता खरीद लेता। यदि वार्षिक शुल्क कम होता तो मैं इसे खरीद सकता था। या यदि आजीवन विकल्प की कीमत वार्षिक शुल्क से कम थी, तो मैं बाकी सभी चीजों से संतुष्ट हूं।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 जनवरी 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 40" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-39">सीखने को प्रोत्साहित करने के लिए एक अभिनव और मजेदार विचार वाला एक सुंदर ऐप।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">23 जनवरी 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 41" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-40">मैंने टिकटॉक पर ऐप खोजा और तुरंत इसे डाउनलोड कर लिया। मैं इसे कुछ हफ़्तों से उपयोग कर रहा हूँ (मैंने अब इसकी सदस्यता ले ली है) और मुझे यह पसंद है, यह वही है जो मैं एक शुरुआती जापानी शिक्षार्थी के रूप में तलाश रहा था। साथ ही समर्थन भी बहुत अच्छा था! मैं कांजी को एक आकर्षक तरीके से सीख रहा हूं जो वास्तव में मेरे लिए काम करता है! अत्यधिक सिफारिशित</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">23 जनवरी 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 42" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-41">अद्भुत ऐप! क्या आप लोग यी, ये, वाई, वू और वी के लिए कनास जोड़ सकते हैं?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">19 जनवरी 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 43" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-42">दिलचस्प आवेदन. कार्ड गेम के लिए पैनापन। यह स्पष्ट है कि डेवलपर्स प्रयास कर रहे हैं। और विकास टीम के साथ त्वरित संचार के लिए एक बड़ा प्लस।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">15 जनवरी 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 44" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-43">अब तक बहुत परिष्कृत, रोचक और व्यावहारिक!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">12 जनवरी 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 45" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-44">मुझे यह ऐप बहुत पसंद है और मैं इसे हर रोज इस्तेमाल करता हूं।  उल्लू-आधारित ऐप इतना भयानक हो गया था कि मुझे इसका उपयोग बंद करना पड़ा, लेकिन मैं अभी भी कुछ ऐसा चाहता था जो मुझे अभ्यास करने और कुछ जापानी सीखने में मदद करे।  विभिन्न कांजी को पहचानना सीखने में आपकी मदद करने के लिए कांजीडोन एक अद्भुत उपकरण है।
+
+कृपया अच्छा काम करते रहें, उल्लू जैसी गलतियाँ न करें!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">18 दिसंबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 46" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-45">जिस किसी ने भी कांजी सीखने में अपना हाथ आजमाया है, वह जानता होगा कि यह कितना कठिन और जटिल है। कांजीडोन का दृष्टिकोण बिल्कुल अलग है। यह खेल और सीखने को जोड़ता है, शानदार!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">1 दिसंबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 47" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-46">मैंने हमेशा खेलकर सीखा है, इसलिए मैं वास्तव में ऐप की शैली की सराहना करता हूं! अध्ययन सत्र के अंत में जापानी अभ्यास जारी रखने के लिए भी यह बहुत उपयोगी है! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">20 नवंबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 48" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-47">सचमुच आसान और मज़ेदार ऐप! इसमें कई दिलचस्प अनुभाग हैं, कुछ थोड़े छिपे हुए भी हैं और खोजे जाने की प्रतीक्षा में हैं, ताकि आप खुद को प्रशिक्षित रख सकें और नई कांजी सीख सकें! यह केवल बेहतर हो सकता है 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">19 नवंबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 49" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-48">अंततः एक अच्छी तरह से संरचित एप्लिकेशन! याद रखने के लिए मज़ेदार और उपयोगी! 5⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">17 नवंबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 50" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-49">सभी स्तरों पर जापानी सीखने/दोहराने के लिए शानदार ऐप। आसान, सहज और पूर्ण.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">14 नवंबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 51" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-50">उन लोगों के लिए उत्कृष्ट ऐप जो जापानी भाषा का प्रशिक्षण और अध्ययन करना चाहते हैं, सरल, सहज और बहुत मज़ेदार</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">13 नवंबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 52" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-51">काफी उपयोगी</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">10 नवंबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 53" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-52">वास्तव में उपयोगी, मैं बहुत सारी कांजी सीख रही हूं और बहुत आनंद ले रही हूं! कोई विज्ञापन नहीं, और ऐप्स में यह एक दुर्लभ चीज़ है, अब हर किसी के पास है, वास्तव में बढ़िया</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">31 अक्टूबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 54" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-53">मुझे ऐप बहुत पसंद है. यह बहुत दृश्यात्मक है और इस तरह से सीखना आसान है (प्रत्येक कार्ड में चित्र, उसका उच्चारण और एक उदाहरण वाक्य है)। इसमें मिनी रीडिंग भी हैं (आप जापानी लेखन, रोमाजी और स्पेनिश में देख सकते हैं)। यदि आप शीघ्रता से सीखना चाहते हैं और दृश्यदर्शी हैं तो यह बहुत उपयोगी है। आपके अभ्यास अभ्यास बहुत अच्छे हैं. मेरे पास मुफ़्त संस्करण है और इससे मुझे बहुत मदद मिल रही है। यह डाउनलोड करने लायक है. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">26 अक्टूबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 55" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-54">प्लेटफ़ॉर्म बेहतर है, अच्छा है, सीखना आसान है, तेज़ है और इसमें हीरागाना, कटकाना और कांजी सीखने के कई तरीके भी हैं।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">24 अक्टूबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 56" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-55">यह बहुत अच्छा है मैं तेजी से जापानी सीखता हूं</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">17 अक्टूबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 57" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-56">कांजी सीखने के लिए एक बहुत ही उपयोगी एप्लिकेशन</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">5 अक्टूबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 58" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-57">एप्लिकेशन बहुत अच्छा है और आनंद लेते हुए सीखने के लिए बहुत बेहतर है, इसमें खिलाड़ियों के खिलाफ क्लैश रोयाल जैसा कुछ करना अच्छा होगा, लेकिन सावधान रहें, इसमें अन्य खेलों की तुलना में अधिक गुणवत्ता है, शायद नकारात्मक पक्ष हैं, लेकिन फिलहाल मुझे नहीं दिख रहा है, लेकिन यह गेम मनोरंजन के लिए बहुत अच्छा है और यदि आप कुछ पोकेमॉन कार्ड या कुछ और जैसे अल्फा पैक खोलना पसंद करते हैं, तो मैं वास्तव में आपको सलाह देता हूं कि आप इसे देखेंगे तो आपको अधिक मज़ा आएगा।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">9 सितंबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 59" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-58">अच्छा</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">5 सितंबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 60" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-59">अद्भुत ऐप! इस तरह सीखना आसान और मजेदार है, कार्ड इकट्ठा करना जैसे कि यह एक खेल हो, आपको उत्तेजित करता है और क्विज़ भी आपकी बहुत मदद करते हैं!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">4 सितंबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 61" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-60">इस ऐप का कांजी सीखने वाला जानवर... कार्ड इकट्ठा करें, क्विज़ तोड़ें और एक पेशेवर की तरह स्तर बढ़ाएं, मज़ेदार मिशन और कोई बीएस नहीं। जापान के शौकीनों के लिए बिल्कुल उपयुक्त। यह ऐप अन्य ऐप्स की उबाऊ बकवास के बिना कांजी सीखने का सबसे अच्छा तरीका है</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">1 सितंबर 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 62" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-61">बहुत जानकारीपूर्ण और उपयोग में आसान ऐप। प्रशंसा! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">31 अगस्त 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="समीक्षा" aria-label="63 में से 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 में से 5 सितारे</span></div>
+            <p id="review-text-62">अंततः जापानी कांजी सीखने के लिए एक मज़ेदार ऐप... मुझे हमेशा ऐप्स उबाऊ और निराशाजनक लगे हैं, लेकिन आख़िरकार यहाँ एक रंगीन और चंचल ऐप है। फिर क्विज़ सुपर लक्षित और वास्तव में प्रभावी हैं। बधाई हो</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">15 जुलाई 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="पूरी समीक्षा पढ़ें" data-collapse-label="समीक्षा को संक्षिप्त करें" data-expand-label="पूरी समीक्षा पढ़ें"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="पिछली समीक्षा"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{total} में से {current}">18 में से 1</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{total} में से {current}">63 में से 1</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="अगली समीक्षा"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>नवीनतम समीक्षा पर वापस जाएँ</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon, ऊपर लौटो"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

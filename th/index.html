@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"th","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/th/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"เปลี่ยนคันจิเป็นการ์ดสะสม ควิซ เรื่องราว การต่อสู้ และการทบทวนแบบเว้นระยะ ตั้งแต่ JLPT N5 ถึง N1 วิธีจริงจัง แต่แอปไม่ต้องจริงจังขนาดนั้น","inLanguage":"th","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">ดาวน์โหลดฟรี</a>
           <p>ไม่ต้องใช้บัตรเครดิต ไม่มีโฆษณา<br>มีแค่เธอกับคันจิใบแรกในคอลเลกชัน</p>
         </div>
+
+        <div class="hero-proof" aria-label="ตัวเลขสำคัญของ Kanjidon">
+          <span><strong>35,000</strong> ดาวน์โหลด</span>
+          <span><strong>6,000+</strong> การ์ด</span>
+          <span><strong>16</strong> รูปแบบควิซ</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="Kanjidon บนสมาร์ตโฟน">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="แพ็คการ์ด JLPT N5" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="ตัวเลขสำคัญของ Kanjidon">
-        <span><strong>33,000+</strong> ดาวน์โหลด</span>
-        <span><strong>6,000+</strong> การ์ด</span>
-        <span><strong>16</strong> รูปแบบควิซ</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon ฉลองห้าดาว" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="รีวิวห้าดาวจากผู้ใช้ Kanjidon">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="ม้าหมุน" data-review-carousel aria-label="รีวิวห้าดาวจากผู้ใช้ Kanjidon">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="1/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>ในที่สุดก็มีแอปที่ออกแบบมาดี สนุกและช่วยจำได้จริง</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">แอพที่ดีที่จะเริ่มต้นเป็นภาษาญี่ปุ่น</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">10 พฤศจิกายน 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="2/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>ฉันชอบแอปนี้มากและใช้ทุกวัน Kanjidon เป็นเครื่องมือที่ยอดเยี่ยมสำหรับฝึกจำคันจิ</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">สวัสดี! แอปพลิเคชั่นที่น่าสนใจ ฉันชอบการฝึกฝน เรื่องราว และการนำเสนอเนื้อหา พัฒนาสำเร็จ!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">1 พฤศจิกายน 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="3/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>การสะสมการ์ดเหมือนเล่นเกมช่วยให้มีแรงเรียนต่อ และควิซก็ช่วยได้มาก</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">แอปพลิเคชั่นนี้ยอดเยี่ยมมาก! ฉันค้นหาเป็นเวลานาน แต่ไม่พบสิ่งที่ดีเช่นนี้มีทั้งแบบจ่ายเงินหรือไม่ทำงาน ที่นี่พวกเขาจะเคี้ยวทุกอย่างแล้วยัดเข้าปากของคุณ ฝึกใช้คันจิ ฮิระงะนะ คาตาคานะ โอนโยมิ และคุนโยมิ ดาวน์โหลด คุณจะไม่เสียใจเลย!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">28 ตุลาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="4/63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>เป็นแอปที่ดีมากสำหรับมือใหม่ เรียนผ่านการสะสมการ์ดคันจิ แข่งขันกับผู้ใช้อื่น สร้างโปรไฟล์ หาเพื่อน และจัดเด็คของตัวเองได้ ควรเรียนฮิรางานะกับคาตากานะก่อน ถ้าอยากเรียนจริง ๆ ลองดาวน์โหลดดู ฉันชอบมาก</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">ฉันให้ 5 ดาวเพราะในความคิดของฉันมันสร้างได้ดีมาก เมื่อมีเพื่อนแบบนี้ในกระเป๋า คุณจะเรียนคันจิได้เร็ว!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">22 ตุลาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="5/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>ฉันชอบ Kanjidon มาก</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">มันสนุกที่จะเรียนรู้ เช่นเดียวกับเกมที่คุณได้รับคะแนนประสบการณ์มากขึ้น</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">10 ตุลาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="6/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>เพิ่งติดตั้งไป แต่ความประทับใจแรกก็ดีมาก โครงสร้างเรียบง่ายและออกแบบมาดี มีแบบฝึกหัดมากมายทั้งการเขียน ความเข้าใจ และความจำ ไอเดียเปิดแพ็คฉลาดมาก เพราะช่วยเชื่อมภาพกับคันจิได้ทันที ทีมพัฒนาสร้างแอปที่เป็นเพชรเม็ดงามจริง ๆ</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">ฉันชอบมันมากตอนนี้ :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">9 ตุลาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="7/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>แนวทางสนุกเหมือนเล่นเกม ชุมชน Discord เป็นมิตร และทีมเข้าถึงง่ายพร้อมรับฟังข้อเสนอแนะ เยี่ยมมาก</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">ฉันเพิ่งติดตั้งแอปนี้ - มันดูดีและมีประโยชน์สำหรับทั้งการจำคันจิและการฝึกไวยากรณ์!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">6 ตุลาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="8/63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>แอปยอดเยี่ยมสำหรับเรียนคันจิ มีทั้งเขียน แฟลชการ์ด ฟัง เลือกคำตอบ และโหมดภาพกับอีโมจิที่ฉันชอบที่สุด การ์ดของ Kanjidon ให้ความรู้สึกเหมือนการ์ดสะสมจริง ๆ และไม่น่าเบื่อเลย</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">สวยงามมากและมีประโยชน์มาก!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2 ตุลาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="9/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>ตั้งแต่พบ Kanjidon วิธีที่ฉันเรียนคันจิก็เปลี่ยนไปในทางที่ดีขึ้นอย่างสิ้นเชิง การเรียนลื่นไหล สนุก และได้ผลจริง นี่คือเครื่องมือที่ตามหา ถ้าตั้งใจเรียนภาษาญี่ปุ่น แอปนี้ช่วยได้มากจริง ๆ แนะนำเลย</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">สิ่งที่ดีที่สุดในการเรียนภาษาญี่ปุ่น</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">29 กันยายน 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="10/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>ทำให้ฉันประทับใจเกินคาดจริง ๆ</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">แอพเริ่มต้นแสนสนุกสำหรับคานะและคันจิ มีศักยภาพมากมาย</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">24 กันยายน 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="11/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>แอปสวยมาก รู้สึกได้ถึงความตั้งใจและความหลงใหลที่อยู่เบื้องหลัง ทำได้ยอดเยี่ยม</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">แอพที่น่าทึ่งและการสนับสนุนลูกค้าที่น่าทึ่งอย่างแน่นอน! พวกเขาช่วยฉันแก้ไขปัญหาราคาระดับภูมิภาคได้ทันที ขอแนะนำให้กับทุกคนที่เรียนภาษาญี่ปุ่น!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">16 สิงหาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="12/63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>แอปดีมากสำหรับเรียนภาษาญี่ปุ่นอย่างสนุก ฉันชอบสะสมการ์ด และสีสันกับภาพประกอบก็สวยมาก</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">รองรับเรตติ้ง 1,000 พวกเขาตอบสนองอย่างรวดเร็ว พวกเขามีข้อบกพร่องแต่ก็แก้ไขได้อย่างรวดเร็ว ยินดีด้วย ทีมงานที่เอาใจใส่มาก คุ้มค่าที่จะซื้อการสมัครสมาชิก❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">12 สิงหาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="13/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>แอปสวยที่มีไอเดียใหม่และสนุก จนทำให้อยากเรียนจริง ๆ</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">ทำได้ดีมาก การ์ดสวยงามและสร้างแรงบันดาลใจ</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">31 กรกฎาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="14/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>แอปน่าสนใจที่ออกแบบเหมือนเกมการ์ด เห็นได้ชัดว่าทีมพัฒนาทุ่มเท และการตอบกลับที่รวดเร็วก็เป็นข้อดีมาก</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">ในที่สุดก็ได้แอปที่มีประโยชน์ สนุก ๆ ที่ช่วยให้จำตัวอักษรคันจิได้ สวยจัง!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">25 กรกฎาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="15/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>ฉันชอบแอปนี้มาก ดีไซน์เน้นภาพจึงทำให้เรียนง่าย แต่ละการ์ดมีภาพประกอบ การออกเสียง และประโยคตัวอย่าง ยังมีบทอ่านสั้น ๆ เป็นภาษาญี่ปุ่น โรมาจิ และสเปน แบบฝึกหัดยอดเยี่ยม และแม้แต่เวอร์ชันฟรีก็ช่วยได้มาก คุ้มค่าที่จะดาวน์โหลด</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">ดูดีมาก มีคุณภาพสูง ดีมาก มีความคิดและอธิบายบทเรียนได้ดี หวังว่ามันจะฟรีทั้งหมดแต่เปล่าเลย แต่แอปดีๆ ฉันเห็นว่ามันจะยิ่งใหญ่เร็วๆ นี้ 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">24 กรกฎาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="16/63" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>แอปพัฒนาขึ้นมาก มีหลายวิธีให้เรียนฮิรางานะ คาตากานะ และคันจิได้ง่ายและรวดเร็ว</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">แอปพลิเคชั่นนี้ดีมากสำหรับผู้เรียนใหม่ ในแอปพลิเคชันนี้ เราเริ่มเรียนรู้โดยรวบรวมการ์ดคันจิ เรายังสามารถแข่งขันกับผู้อื่นในการเรียนรู้นี้ได้ เรายังสามารถเลือกบัญชีและหาเพื่อนได้ แน่นอนว่า ก่อนอื่นคุณต้องจำตัวอักษร เช่น ฮิระงะนะ คาตาคานะ ก่อน คุณยังสามารถตั้งค่าสำรับได้ หากคุณต้องการเรียนรู้ ติดตั้งมันเลย มันเป็นแอปพลิเคชั่นที่ดี ฉันชอบมัน💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">23 กรกฎาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="17/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>หลังจากลองมาหลายครั้ง ในที่สุดก็เจอแอปที่ทั้งสมบูรณ์แบบและสนุก เวอร์ชันฟรีก็ดีมากแล้ว พอสมัครสมาชิกแล้วยิ่งไม่มีใครเทียบ</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">ฉันใช้เวอร์ชันพื้นฐานที่อยากลองใช้ก่อน แต่ก็ทำได้ดีมาก แนวคิดในการเปิดซองเพื่อปลดล็อคการ์ดนั้นยอดเยี่ยมมาก ส่วนของเรื่องก็ดีมากเช่นกัน และไวยากรณ์ก็ดูทำได้ดี เชื่อมโยงกับระดับ n5 เป็นต้น หากมีข้อเสนอใดๆ ฉันจะเปลี่ยนไปใช้เวอร์ชันพรีเมียมอย่างแน่นอน แต่ขอแนะนำเป็นอย่างยิ่ง!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">23 กรกฎาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="18/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
-            <p>แอปเรียนที่แตกต่างจริง ๆ การ์ดมีบทบาทสำคัญ และทั้งควิซกับวิธีเรียนก็ออกแบบมาดี ทีมพร้อมตอบทุกคำถามเสมอ</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">เยี่ยมมาก!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">18 กรกฎาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="19/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-18">ฉันรักคันจิด้ง</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">16 กรกฎาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="20/63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-19">ฉันเพิ่งติดตั้งแอปพลิเคชั่น แต่เมื่อดูเผินๆ ก็มีโครงสร้างที่เรียบง่ายและออกแบบมาอย่างดีซึ่งไม่เหมือนกับโปรแกรมอื่นๆ ที่ฉันเคยลองใช้ คุณสามารถฝึกด้วยแบบฝึกหัดต่างๆ มากมายเพื่อปรับปรุงการเขียน ความเข้าใจ ความจำ และอื่นๆ อีกมากมาย นอกจากนี้ แนวคิดในการแกะกล่องยังยอดเยี่ยมมากและช่วยให้คุณสามารถเชื่อมโยงรูปภาพกับตัวคันจิได้ทันที ขอแสดงความยินดีกับนักพัฒนา ก้าวต่อไปบนเส้นทางนี้เพราะคุณได้สร้างอัญมณีอย่างแท้จริง</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">25 มิถุนายน 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="21/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-20">แอพสวยงาม ครบถ้วนและกระตุ้นให้คุณเรียนต่อ ดีที่สุดเท่าที่ผมเคยลองมา คำถาม มีวิธีใดที่จะไม่ให้มีภาพเป็นพื้นหลังของตัวคันจิระหว่างแบบฝึกหัด? ไม่เช่นนั้นฉันจะเน้นที่ภาพและไม่เน้นที่ลายเส้น ขอบคุณ</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">21 มิถุนายน 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="22/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-21">ดาวน์โหลดแอปโดยหลับตาหนึ่งครั้งและมันก็สนุกและบ้ามาก ในความเป็นจริง ไม่มีวันผ่านไปโดยที่คุณอยู่ข้างในเพื่อเล่นและเรียนรู้ไปพร้อมๆ กัน</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">21 มิถุนายน 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="23/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-22">แอพที่ยอดเยี่ยมที่ทำให้สิ่งที่น่าเบื่อ เช่น การเรียนรู้คันจิเป็นเรื่องสนุกและน่าตื่นเต้น สิ่งมหัศจรรย์อีกอย่างก็คือความจริงที่ว่ามีไวยากรณ์ของทุกระดับของ jlpt และบทสนทนามากมายที่แบ่งตามระดับ ฉันหวังว่าสำหรับระดับ N3, N2 และ N1 บทสนทนาเพิ่มเติมจะถูกเพิ่มเข้าไป มันจะเป็นแอปที่ชัดเจน</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">20 มิถุนายน 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="24/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-23">หลังจากพยายามมาหลายครั้ง ในที่สุดฉันก็พบแอปที่สมบูรณ์แบบและสนุก!!! ฟรีและใช้ได้อยู่แล้ว แต่เมื่อสมัครสมาชิกแล้วจะไม่มีใครเทียบได้!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">16 มิถุนายน 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="25/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-24">แอปไม่เพียงแค่เล่นวลีเท่านั้น แต่ยังสอนคุณอีกด้วย</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">11 มิถุนายน 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="26/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-25">แนวทางที่สนุกสนานและสนุกสนาน ขัดแย้งกับชุมชนที่เป็นมิตรและเป็นทีมที่สามารถเข้าถึงได้และเปิดรับข้อเสนอแนะเพื่อการปรับปรุง ยอดเยี่ยม.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">30 พฤษภาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="27/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-26">แอพดีๆ สำหรับเรียนรู้คันจิ มีหลายโหมดให้ฝึกฝน: การเขียน แฟลชการ์ด การฟัง ตัวเลือก และโหมดโปรดของฉัน: โหมดรูปภาพ/อิโมจิ แฟลชการ์ดคันจิดอนเป็นแบบไพ่โปเกมอน/ดิจิมอน ไม่น่าเบื่อเหมือนแอปแฟลชการ์ดอื่นๆ</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">28 พฤษภาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="28/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-27">ยิ่งกว่ามหัศจรรย์</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">19 มีนาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="29/63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-28">ตั้งแต่ฉันค้นพบคันจิดอน วิธีการใช้คันจิของฉันก็เปลี่ยนไปในทางที่ดีขึ้นโดยสิ้นเชิง ฉันพอใจมากกับมัน แอปนี้ทำให้การเรียนรู้ลื่นไหล สนุก และได้ผลในที่สุด เป็นเครื่องมือที่ฉันกำลังมองหาเพื่อจดจำตัวอักษรคันจิอย่างง่ายดาย หากคุณต้องการเรียนภาษาญี่ปุ่นอย่างจริงจัง แอพนี้คือตัวเปลี่ยนเกม ขอแนะนำ! เพราะหลังจากช่วงเวลาสั้นๆ คุณจะรู้ว่าคุณสามารถเอาชนะกำแพงคันจิได้ในฐานะความยากลำบากในการเรียนรู้...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">18 มีนาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="30/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-29">แอพการเรียนรู้ที่แตกต่างจากแอพอื่น ปัจจัยการ์ดมีบทบาทสำคัญ นอกเหนือจากข้อเท็จจริงที่ว่าแบบทดสอบและวิธีการเรียนรู้มีโครงสร้างที่ดี ทีมงานพร้อมตอบทุกคำถามเสมอ</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">17 มีนาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="31/63" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ หนึ่งในแอปที่น่าสนใจที่สุดที่ฉันเคยลองใช้เพื่อเรียนคันจิ แนวคิดเกี่ยวกับการ์ดสะสมทำให้การเรียนน่าสนใจยิ่งขึ้น และความท้าทาย PvP ก็เพิ่มองค์ประกอบการแข่งขันที่ดี เรื่องราวยังเขียนได้ดีและช่วยให้จดจำตัวอักษรคันจิได้ง่ายขึ้น การเว้นระยะซ้ำทำงานได้ดีและความก้าวหน้าของ JLPT มีความชัดเจน การผสานรวมกับเครื่องมืออย่าง Satori Reader และ Anki จะทำให้ดียิ่งขึ้นไปอีก โดยรวมแล้วเป็นแอปที่ทำออกมาได้ดีมาก</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">14 มีนาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="32/63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-31">ฉันลองใช้แอปมาหลายตัวแล้วและอันนี้ก็เอาชนะพวกมันได้ในทุกด้าน
+จะน่าตื่นเต้นเสมอเมื่อคุณเปิดชุดใหม่ที่มีชุดคันจิใหม่ๆ ที่คุณสามารถเรียนรู้ได้
+แบบทดสอบหลากหลายประเภทที่ยืนยันความรู้ของคุณเกี่ยวกับคันจิ และคุณจะได้รับผลตอบรับทันทีว่าคุณเรียนรู้คำศัพท์ใหม่ได้ดีเพียงใด
+สำหรับผู้ที่ชอบการเรียนรู้แบบแข่งขัน มี Battle Arena ที่คุณสามารถดูว่าใครเร็วกว่าและดีกว่าในการจดจำคันจิ
+อย่างน้อยที่สุดแต่ไม่ท้ายสุด นักพัฒนาตอบสนองและเปิดรับข้อเสนอแนะในการปรับปรุงแอปเป็นอย่างดี
+และหากคุณมีปัญหาใดๆ การสนับสนุนก็รวดเร็วและเป็นประโยชน์
+ดังนั้นหากคุณกำลังมองหาแอปที่คุณสามารถเรียนรู้คันจิได้จริงๆ ฉันคิดว่าคุณเพิ่งค้นพบมันแล้ว</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 มีนาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="33/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-32">อัปเดต: ในการอัปเดตล่าสุดการแปลการ์ดได้รับการแก้ไขแล้ว มันไม่สมบูรณ์แบบ แต่ดีขึ้นมาก อัปเดต: แอปพลิเคชันได้รับการสนับสนุนโดยนักพัฒนา ฝ่ายสนับสนุนตอบสนองต่อคำขออย่างรวดเร็ว</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 มีนาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="34/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-33">ฉันชอบแอปนี้มาก มีทุกสิ่งที่ฉันต้องการจากแอปพลิเคชันดังกล่าว ดูเหมือนว่านักพัฒนาซอฟต์แวร์จะพยายามอย่างเต็มที่แล้ว อย่างไรก็ตาม พวกเขาช่วยฉันแก้ไขปัญหาสองข้อของฉันในวันเดียวกับที่ฉันขอ ขอบคุณมากพวกคุณ!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">4 มีนาคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="35/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-34">มันทำให้ฉันประหลาดใจมากในเชิงบวก</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">19 กุมภาพันธ์ 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="36/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-35">เหลือเชื่อจริงๆ</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">15 กุมภาพันธ์ 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="37/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-36">แอพสวย! มีความหลงใหลเบื้องหลังมากมายจริงๆ! ทำได้ดี!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">12 กุมภาพันธ์ 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="38/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-37">ฉันคิดว่ามันเป็นแอปที่ดีที่คุณสามารถเรียนภาษาญี่ปุ่นได้อย่างสนุกสนาน ฉันชอบสะสมการ์ดมาก และฉันก็ชอบสีสันและดีไซน์มาก</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 มกราคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="39/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-38">ฉันชอบแอปพลิเคชันมาก หากราคาการสมัครสมาชิกต่ำกว่าเล็กน้อย ฉันจะซื้อการสมัครสมาชิก ถ้าค่าธรรมเนียมรายปีถูกกว่า ผมก็ซื้อได้ หรือหากราคาของตัวเลือกตลอดชีพต่ำกว่าค่าธรรมเนียมรายปี ฉันก็พอใจกับอย่างอื่นทั้งหมด</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 มกราคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="40/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-39">แอพที่สวยงามพร้อมแนวคิดที่สร้างสรรค์และสนุกสนานเพื่อกระตุ้นการเรียนรู้</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">23 มกราคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="41/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-40">ฉันเจอแอปนี้ใน tiktok และดาวน์โหลดทันที ฉันใช้มันมาสองสามสัปดาห์แล้ว (ฉันสมัครเป็นสมาชิกแล้ว) และฉันชอบมันมาก มันเป็นสิ่งที่ฉันกำลังมองหาในฐานะผู้เรียนภาษาญี่ปุ่นระดับเริ่มต้น แถมการสนับสนุนก็เยี่ยมมาก! ฉันกำลังเรียนคันจิแบบมีส่วนร่วมซึ่งได้ผลสำหรับฉันจริงๆ! แนะนำเป็นอย่างยิ่ง</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">23 มกราคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="42/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-41">แอพที่ยอดเยี่ยม! พวกคุณช่วยเพิ่มคานาสให้กับยี เย่ วี วู และเราได้ไหม?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">19 มกราคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="43/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-42">แอปพลิเคชั่นที่น่าสนใจ เหลาสำหรับเกมไพ่ เห็นได้ชัดว่านักพัฒนากำลังพยายาม และข้อดีอย่างมากสำหรับการสื่อสารกับทีมพัฒนาอย่างรวดเร็ว</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">15 มกราคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="44/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-43">จนถึงตอนนี้ได้รับการขัดเกลาน่าสนใจและใช้งานได้จริง!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">12 มกราคม 2569</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="45/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-44">ฉันชอบแอพนี้และฉันใช้มันทุกวัน  แอปที่ใช้นกฮูกนั้นแย่มากจนฉันต้องหยุดใช้มัน แต่ฉันยังต้องการบางอย่างที่จะช่วยฝึกฝนและเรียนรู้ภาษาญี่ปุ่นได้บ้าง  คันจิด้งเป็นเครื่องมือที่ยอดเยี่ยมที่จะช่วยให้คุณเรียนรู้ที่จะจดจำคันจิต่างๆ
+
+โปรดติดตามผลงานดีๆ อย่าทำผิดพลาดแบบนกฮูก!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">18 ธันวาคม 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="46/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-45">ใครก็ตามที่ได้ลองเรียนคันจิด้วยตนเองจะรู้ว่ามันน่าเบื่อและซับซ้อนเพียงใด แนวทางของคันจิดอนแตกต่างไปจากเดิมอย่างสิ้นเชิง ผสมผสานการเล่นและการเรียนรู้เข้าด้วยกัน ยอดเยี่ยมมาก!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">1 ธันวาคม 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="47/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-46">ฉันเรียนรู้จากการเล่นมาโดยตลอด ดังนั้นฉันจึงชื่นชมสไตล์ของแอปนี้มาก! ยังมีประโยชน์มากเมื่อสิ้นสุดภาคการศึกษาเพื่อฝึกฝนภาษาญี่ปุ่นต่อไป! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">20 พฤศจิกายน 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="48/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-47">แอพที่ง่ายและสนุกจริงๆ! มีส่วนที่น่าสนใจหลายส่วน บางส่วนซ่อนเร้นอยู่เล็กน้อยและรอให้คุณค้นพบ เพื่อฝึกฝนตัวเองและเรียนรู้คันจิใหม่ๆ! มันจะดีขึ้นเท่านั้น👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">19 พฤศจิกายน 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="49/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-48">ในที่สุดก็เป็นแอปพลิเคชั่นที่มีโครงสร้างดี! สนุกและมีประโยชน์ต่อการท่องจำ! 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">17 พฤศจิกายน 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="50/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-49">แอพที่ยอดเยี่ยมสำหรับการเรียนรู้/ทบทวนภาษาญี่ปุ่นทุกระดับ ง่าย ใช้งานง่าย และสมบูรณ์</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">14 พฤศจิกายน 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="51/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-50">แอพที่ยอดเยี่ยมสำหรับผู้ที่ต้องการฝึกฝนและเรียนภาษาญี่ปุ่น เรียบง่าย ใช้งานง่ายและสนุกมาก</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">13 พฤศจิกายน 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="52/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-51">quite useful</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">10 พฤศจิกายน 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="53/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-52">มีประโยชน์จริงๆ ฉันกำลังเรียนรู้คันจิมากมายและสนุกมาก! ไม่มีโฆษณา และนั่นเป็นสิ่งที่หาได้ยากในแอป ทุกคนมีแล้ว ยอดเยี่ยมจริงๆ</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">31 ตุลาคม 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="54/63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-53">I love the app. เป็นภาพที่ชัดเจนมากและเรียนรู้ได้ง่ายกว่าด้วยวิธีนี้ (การ์ดแต่ละใบมีรูปภาพ การออกเสียง และประโยคตัวอย่าง) นอกจากนี้ยังมีการอ่านแบบย่อ (คุณสามารถดูการเขียนภาษาญี่ปุ่น โรมันจิ และสเปน) มีประโยชน์มากหากคุณต้องการเรียนรู้อย่างรวดเร็วและมีการมองเห็น แบบฝึกหัดของคุณดีมาก ฉันมีเวอร์ชันฟรีและมันช่วยฉันได้มาก It is worth downloading. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">26 ตุลาคม 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="55/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-54">แพลตฟอร์มได้รับการปรับปรุงให้ดีขึ้น ดี เรียนรู้ง่าย รวดเร็ว และยังมีวิธีการเรียนรู้ฮิระงะนะ คาตาคานะ และคันจิอีกมากมาย</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">24 ตุลาคม 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="56/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-55">มันเจ๋งมาก ฉันเรียนภาษาญี่ปุ่นได้เร็วขึ้น</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">17 ตุลาคม 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="57/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-56">แอปพลิเคชั่นที่มีประโยชน์มากสำหรับการเรียนรู้คันจิ</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">5 ตุลาคม 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="58/63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-57">แอปพลิเคชั่นนี้ดีมากและดีกว่ามากสำหรับการเรียนรู้ในขณะที่สนุกสนาน มันคงจะดีถ้าเล่นกับผู้เล่นเช่น clash royale นิดหน่อย แต่ระวังมันมีคุณภาพมากกว่าเกมอื่น ๆ อาจมีด้านลบ แต่ในขณะนี้ฉันไม่เห็น แต่เกมนี้ดีมากสำหรับการสนุกสนานและถ้าคุณชอบเปิดแพ็คอัลฟ่าเช่นการ์ดโปเกมอนเล็กน้อยหรือสิ่งที่ฉันแนะนำให้คุณจริงๆ แล้วคุณจะเห็นว่าคุณจะสนุกมากขึ้น</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">9 กันยายน 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="59/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-58">ดี</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">5 กันยายน 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="60/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-59">แอพที่ยอดเยี่ยม! การเรียนรู้เช่นนี้เป็นเรื่องง่ายและสนุก การรวบรวมไพ่ราวกับว่ามันเป็นเกมจะกระตุ้นคุณ และแบบทดสอบก็ช่วยคุณได้มากเช่นกัน!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">4 กันยายน 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="61/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-60">สัตว์แห่งการเรียนรู้คันจิของแอปนี้... รวบรวมการ์ด ทุบแบบทดสอบ และเพิ่มเลเวลอย่างมืออาชีพ ภารกิจที่สนุกสนาน และไม่มี BS เหมาะสำหรับผู้เนิร์ดชาวญี่ปุ่น แอพนี้เป็นวิธีที่ดีที่สุดในการเรียนรู้คันจิโดยไม่ต้องมีแอพอื่นเรื่องไร้สาระที่น่าเบื่อ</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">1 กันยายน 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="รีวิว" aria-label="62/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-61">แอพที่ให้ข้อมูลและใช้งานง่ายมาก ชมเชย! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">31 สิงหาคม 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="รีวิว" aria-label="63/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 จาก 5 ดาว</span></div>
+            <p id="review-text-62">ในที่สุดก็เป็นแอปสนุก ๆ สำหรับเรียนรู้คันจิภาษาญี่ปุ่น... ฉันพบว่าแอปนี้น่าเบื่อและน่าผิดหวังมาโดยตลอด แต่สุดท้ายก็เป็นแอปที่มีสีสันและขี้เล่น จากนั้นแบบทดสอบจะตรงเป้าหมายและมีประสิทธิภาพอย่างแท้จริง ขอแสดงความยินดี</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">15 กรกฎาคม 2568</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="อ่านบทวิจารณ์ฉบับเต็ม" data-collapse-label="ยุบบทวิจารณ์" data-expand-label="อ่านบทวิจารณ์ฉบับเต็ม"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="รีวิวก่อนหน้า"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current}/{total}">1/18</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current}/{total}">1/63</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="รีวิวถัดไป"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>กลับมาที่รีวิวล่าสุด</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon กลับไปด้านบน"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

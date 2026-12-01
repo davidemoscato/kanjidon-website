@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"my","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/my/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"kanji ကို စုဆောင်းကတ်များအဖြစ် သင်ယူပါ။ JLPT N5 မှ N1 အထိ ကွစ်ဇ်၊ ဇာတ်လမ်း၊ တိုက်ပွဲနှင့် အချိန်ခြားပြန်လေ့လာမှု ပါဝင်သည်။","inLanguage":"my","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">အခမဲ့ ဒေါင်းလုဒ်လုပ်</a>
           <p>ခရက်ဒစ်ကတ် မလို။ ကြော်ငြာ မရှိ။<br>မင်းနဲ့ မင်းရဲ့စုဆောင်းမှုထဲက ပထမဆုံး kanji ပဲ။</p>
         </div>
+
+        <div class="hero-proof" aria-label="ကိန်းဂဏန်းများနဲ့ Kanjidon">
+          <span><strong>35,000</strong> ဒေါင်းလုဒ်</span>
+          <span><strong>6,000+</strong> ကတ်</span>
+          <span><strong>16</strong> ကွစ်ဇ်အမျိုးအစား</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="စမတ်ဖုန်းပေါ်ရှိ Kanjidon">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="JLPT N5 ကတ်ထုပ်" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="ကိန်းဂဏန်းများနဲ့ Kanjidon">
-        <span><strong>33,000+</strong> ဒေါင်းလုဒ်</span>
-        <span><strong>6,000+</strong> ကတ်</span>
-        <span><strong>16</strong> ကွစ်ဇ်အမျိုးအစား</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon ကြယ်ငါးပွင့်ကို ဆင်နွှဲနေသည်" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="Kanjidon အသုံးပြုသူများ၏ ကြယ်ငါးပွင့် သုံးသပ်ချက်များ">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="ဝိုင်းလေး" data-review-carousel aria-label="Kanjidon အသုံးပြုသူများ၏ ကြယ်ငါးပွင့် သုံးသပ်ချက်များ">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 1" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>နောက်ဆုံးတော့ သေချာဖန်တီးထားတဲ့ အက်ပ်တစ်ခု။ ပျော်စရာကောင်းပြီး မှတ်မိဖို့ တကယ်အသုံးဝင်တယ်။</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">ဂျပန်ဘာသာဖြင့် စတင်ရန် ကောင်းသောအက်ပ်</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">၂၀၂၆ နိုဝင်ဘာ ၁၀</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 2" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>ဒီအက်ပ်ကို အရမ်းကြိုက်ပြီး နေ့တိုင်းသုံးတယ်။ Kanjidon က kanji ကို ခွဲသိဖို့ သင်ယူရာမှာ အရမ်းကောင်းတဲ့ ကိရိယာပါ။</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">မင်္ဂလာပါ! စိတ်ဝင်စားစရာလျှောက်လွှာ။ အလေ့အကျင့်တွေ၊ ဇာတ်လမ်းတွေနဲ့ အကြောင်းအရာတွေကို တင်ပြရတာ သဘောကျတယ်။ အောင်မြင်သောဖွံ့ဖြိုးတိုးတက်မှု။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">၂၀၂၆ နိုဝင်ဘာ ၁</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 3" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>ဂိမ်းလို ကတ်စုတာက စိတ်အားထက်သန်မှုကို ထိန်းထားပေးပြီး ကွစ်ဇ်တွေကလည်း အများကြီး ကူညီတယ်။</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">အပလီကေးရှင်းသည် အံ့ဩစရာပင်။ အချိန်အတော်ကြာအောင် လိုက်ရှာပေမယ့် မတွေ့ဘူး ၊ လစာကောင်း ၊ အလုပ်မလုပ်တဲ့ သူတွေ ရှိတယ်။ ဤအရပ်၌ ရှိသမျှတို့ကို ဝါး၍ ပါးစပ်ထဲသို့ သွင်းကြလိမ့်မည်။ Kanji, Hiragana, Katakana, Onyomi နှင့် Kunyomi တို့ကို လေ့ကျင့်သည်။ ဒေါင်းလုဒ်လုပ်ပါ၊ နောင်တရမည်မဟုတ်ပါ။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">၂၀၂၆ အောက်တိုဘာ ၂၈</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 4" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>စတင်လေ့လာသူတွေအတွက် အရမ်းကောင်းတဲ့ အက်ပ်ပါ။ ကန်ဂျီကတ်တွေ စုရင်း လေ့လာနိုင်တယ်၊ တခြားသူတွေနဲ့ ယှဉ်ပြိုင်နိုင်တယ်၊ ပရိုဖိုင်ဖန်တီးပြီး မိတ်ဆွေတွေလည်း ရှာနိုင်သလို ကိုယ်ပိုင်ကတ်အုပ်စုလည်း ဆောက်နိုင်ပါတယ်။ ဟီရဂနနဲ့ ကတကနကို အရင်လေ့လာထားရင် ပိုကောင်းပါတယ်။ သင်ချင်တယ်ဆိုရင် ဒေါင်းလုဒ်လုပ်ပါ, ကျွန်တော်တော့ အရမ်းကြိုက်ပါတယ်။</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">ငါ ကြယ် 5 ပွင့် ပေးတယ် ၊ ငါ့အမြင် အရ ၊ အဲဒါ က အရမ်း ကောင်းတယ် ၊ သင့်အိတ်ကပ်ထဲရှိ ထိုကဲ့သို့သောအဖော်နှင့်အတူ kanji ကို လျင်မြန်စွာလေ့လာနိုင်သည်။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">၂၀၂၆ အောက်တိုဘာ ၂၂</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 5" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>Kanjidon ကို ကျွန်တော် အရမ်းကြိုက်တယ်။</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">သင်ယူရတာ ပျော်စရာပါ။ ဂိမ်းတစ်ခုကဲ့သို့ပင် သင်သည် အတွေ့အကြုံရမှတ်များ ပိုမိုရရှိခဲ့သည်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">၂၀၂၆ အောက်တိုဘာ ၁၀</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 6" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>အက်ပ်ကို ထည့်သွင်းပြီးတာနဲ့ ပထမဆုံးခံစားချက်က အရမ်းကောင်းပါတယ်။ ဖွဲ့စည်းပုံက ရိုးရှင်းပြီး စနစ်တကျ စဉ်းစားထားသလို ရေးသားခြင်း၊ နားလည်ခြင်းနဲ့ မှတ်ဉာဏ်အတွက် လေ့ကျင့်ခန်းတွေလည်း အများကြီးပါ။ အထုပ်ဖွင့်တဲ့စိတ်ကူးက တကယ်ထူးချွန်တယ်, ပုံနဲ့ ကန်ဂျီကို ချက်ချင်းဆက်စပ်မိစေပါတယ်။ ဖန်တီးသူတွေ တကယ့်ရတနာတစ်ခု လုပ်ထားကြတာပါ။</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">လောလောဆယ် အရမ်းကြိုက်တယ် :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">၂၀၂၆ အောက်တိုဘာ ၉</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 7" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>ကစားရင်း သင်ယူရတဲ့ ပျော်စရာနည်းလမ်းပါ။ Discord အသိုင်းအဝိုင်းက ဖော်ရွေပြီး အဖွဲ့ကိုလည်း အလွယ်တကူ ဆက်သွယ်နိုင်ကာ အကြံပြုချက်တွေကို လက်ခံပါတယ်။ အရမ်းကောင်းတယ်။</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">ကျွန်တော် ဒီအက်ပ်ကို အခုလေးတင် ထည့်သွင်းထားပါတယ် - kanji ကျက်မှတ်ခြင်းနှင့် သဒ္ဒါလေ့ကျင့်ခြင်း နှစ်ခုစလုံးအတွက် အသုံးဝင်ပုံရသည်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">၂၀၂၆ အောက်တိုဘာ ၆</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 8" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>ကန်ဂျီသင်ဖို့ အရမ်းကောင်းတဲ့ အက်ပ်ပါ။ ရေးသားခြင်း၊ ဖလက်ရှ်ကတ်၊ နားထောင်ခြင်း၊ ရွေးချယ်မေးခွန်းနဲ့ ကျွန်တော်အကြိုက်ဆုံး ပုံ/အီမိုဂျီမုဒ်အထိ ရှိပါတယ်။ Kanjidon ကတ်တွေက တကယ့်စုဆောင်းကတ်တွေလို ခံစားရပြီး လုံးဝမပျင်းရပါဘူး။</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">အရမ်းလှပြီး အရမ်းအသုံးဝင်ပါတယ်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">၂၀၂၆ အောက်တိုဘာ ၂</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 9" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>Kanjidon ကို သိလာပြီးကတည်းက ကန်ဂျီသင်ယူတဲ့ ကျွန်တော့်နည်းလမ်း လုံးဝပြောင်းလဲပြီး ပိုကောင်းလာတယ်။ သင်ယူရတာ ချောမွေ့၊ ပျော်စရာကောင်းပြီး နောက်ဆုံးတော့ တကယ်ထိရောက်လာပါတယ်။ ကျွန်တော်ရှာနေခဲ့တဲ့ကိရိယာက ဒါပါပဲ။ ဂျပန်စာကို တကယ်အလေးအနက်ထားသင်ချင်သူတွေအတွက် ဒီအက်ပ်က ကြီးမားတဲ့ပြောင်းလဲမှုဖြစ်စေပါတယ်။ အထူးအကြံပြုပါတယ်။</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">Learning japanese ၏အကောင်းဆုံး</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">၂၀၂၆ စက်တင်ဘာ ၂၉</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 10" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>မျှော်လင့်ထားတာထက် အများကြီးကောင်းလို့ တကယ်အံ့အားသင့်ခဲ့ရတယ်။</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">kana နှင့် kanji အတွက် ပျော်စရာ စတင်သူအက်ပ်။ အလားအလာများစွာရှိသည်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">၂၀၂၆ စက်တင်ဘာ ၂၄</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 11" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>အရမ်းလှတဲ့ အက်ပ်ပါ! နောက်ကွယ်က စိတ်အားထက်သန်မှုနဲ့ အားထုတ်မှုကို တကယ်ခံစားရပါတယ်။ တော်လိုက်တာ။</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">အံ့သြဖွယ်အက်ပ်နှင့် လုံးဝမယုံနိုင်လောက်အောင် ဖောက်သည်ပံ့ပိုးမှု။ သူတို့က ဒေသတွင်း စျေးနှုန်းပြဿနာကို ချက်ချင်းဖြေရှင်းပေးခဲ့တယ်။ ဂျပန်စာလေ့လာနေသူတိုင်းကို အထူးအကြံပြုလိုပါတယ်။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">၂၀၂၆ ဩဂုတ် ၁၆</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 12" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>ပျော်ပျော်ရွှင်ရွှင် ဂျပန်စာသင်ဖို့ ကောင်းတဲ့အက်ပ်ပါ။ ကတ်စုရတာ အရမ်းကြိုက်ပြီး အရောင်တွေနဲ့ ပုံတွေကလည်း လှပါတယ်။</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">ပံ့ပိုးမှု အဆင့်သတ်မှတ်ချက် 1000 လျှင်မြန်စွာတုံ့ပြန်ကြသည်။ သူတို့မှာ ချို့ယွင်းချက်ရှိပေမယ့် မြန်မြန်ဆန်ဆန် ပြင်နိုင်ခဲ့လို့ ဂုဏ်ယူပါတယ်။ အရမ်းသတိထားရတဲ့အဖွဲ့ပါ၊ စာရင်းသွင်းမှုဝယ်ရတာ တန်ပါတယ် ❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">၂၀၂၆ ဩဂုတ် ၁၂</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 13" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>ဆန်းသစ်ပြီး ပျော်စရာကောင်းတဲ့ စိတ်ကူးနဲ့ ဖန်တီးထားတဲ့ လှပတဲ့အက်ပ်ပါ။ တကယ်သင်ချင်စိတ်ကို ဖြစ်စေတယ်။</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">အလွန်ကောင်းသည်၊ လှပသောကတ်များနှင့်လှုံ့ဆော်မှု။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">၂၀၂၆ ဇူလိုင် ၃၁</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 14" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>ကတ်ဂိမ်းလို ဖန်တီးထားတဲ့ စိတ်ဝင်စားစရာအက်ပ်ပါ။ ဖန်တီးသူတွေရဲ့ ကြိုးစားအားထုတ်မှုကို မြင်ရပြီး အဖွဲ့က မြန်မြန်ပြန်ဖြေပေးတာက အားသာချက်ကြီးတစ်ခုပါ။</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">နောက်ဆုံးအနေနဲ့ kanji ကို အလွတ်ကျက်နိုင်အောင် ကူညီပေးမယ့် အသုံးဝင်ပြီး ပျော်စရာကောင်းတဲ့ app တစ်ခုပါ။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">၂၀၂၆ ဇူလိုင် ၂၅</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 15" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>ဒီအက်ပ်ကို ကျွန်တော် အရမ်းကြိုက်တယ်။ ပုံရိပ်အခြေပြုတာကြောင့် သင်ရလွယ်တယ်, ကတ်တိုင်းမှာ ပုံ၊ အသံထွက်နဲ့ နမူနာဝါကျ ပါတယ်။ ဂျပန်စာ၊ ရိုမာဂျီနဲ့ စပိန်ဘာသာနဲ့ စာတိုလေးတွေလည်း ရှိပါတယ်။ လေ့ကျင့်ခန်းတွေ အရမ်းကောင်းပြီး အခမဲ့ဗားရှင်းတောင် ကျွန်တော့်အတွက် အများကြီးအသုံးဝင်တယ်။ ဒေါင်းလုဒ်လုပ်ရကျိုးနပ်ပါတယ်။</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">အရမ်းကောင်းတယ်၊ အရည်အသွေးမြင့်တယ်၊ အရမ်းကောင်းတယ်၊ သင်ခန်းစာတွေကိုစဉ်းစားပြီးရှင်းပြတယ်၊ အားလုံးအခမဲ့ဖြစ်ပါစေလို့ဆုတောင်းပါတယ် nahhh ဒါပေမယ့်ကောင်းတဲ့ app တွေကိုမကြာခင်မှာမြင်တွေ့ရမှာပါ👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">၂၀၂၆ ဇူလိုင် ၂၄</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 16" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>အက်ပ်က အများကြီးတိုးတက်လာပြီ။ ဟီရဂန၊ ကတကနနဲ့ ကန်ဂျီကို လွယ်လွယ်ကူကူ၊ မြန်မြန်နဲ့ နည်းလမ်းအမျိုးမျိုးဖြင့် သင်ယူနိုင်ပါတယ်။</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">လျှောက်လွှာသည် သင်ယူသူအသစ်များအတွက် အလွန်ကောင်းမွန်သည်။ ဤအပလီကေးရှင်းတွင်၊ ကျွန်ုပ်တို့သည် kanji ကတ်များကို စုဆောင်းခြင်းဖြင့် သင်ယူစပြုပါသည်။ ဤသင်ယူမှုတွင် အခြားသူများနှင့်လည်း ယှဉ်ပြိုင်နိုင်သည်။ အကောင့်တစ်ခုကို ရွေးချယ်ပြီး သူငယ်ချင်းဖွဲ့နိုင်ပါတယ်။ ဟုတ်ပါတယ်၊ အရင်ဆုံး Hiragana katakana လိုမျိုး အက္ခရာတွေကို အလွတ်ကျက်ဖို့ လိုပါတယ်။ ကုန်းပတ်တစ်ခုလည်း တပ်ဆင်နိုင်သည်။ လေ့လာချင်ရင် install လုပ်ပါ၊ ကောင်းတဲ့ application တစ်ခုပါ၊ သဘောကျတယ်💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">၂၀၂၆ ဇူလိုင် ၂၃</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 17" data-review-tone="2" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>အများကြီး စမ်းကြည့်ပြီးနောက် နောက်ဆုံးတော့ ပြည့်စုံပြီး ပျော်စရာကောင်းတဲ့အက်ပ်ကို တွေ့ပြီ။ အခမဲ့ဗားရှင်းကတောင် ကောင်းပြီး စာရင်းသွင်းလိုက်ရင် ပြိုင်ဘက်မရှိပါဘူး။</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">ကျွန်တော် အရင်စမ်းကြည့်ချင်ပေမယ့် တကယ်ကို ကောင်းကောင်းလုပ်ထားတဲ့ အခြေခံဗားရှင်းပါ။ ကတ်များကိုသော့ဖွင့်ရန် စာအိတ်များကိုဖွင့်ရန် စိတ်ကူးသည် ထက်မြက်သည်၊ ဇာတ်လမ်း၏အပိုင်းသည်လည်း အလွန်ကောင်းမွန်ပြီး သဒ္ဒါသည် ကောင်းမွန်ပုံရပြီး၊ အဆင့် n5 စသည်တို့နှင့် ချိတ်ဆက်ထားသည်။ ကမ်းလှမ်းမှုတစ်စုံတစ်ရာရှိပါက ကျွန်ုပ်သည် ပရီမီယံဗားရှင်းသို့ ကျိန်းသေပြောင်းမည်ဟု အကြံပြုထားသည်။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">၂၀၂၆ ဇူလိုင် ၂၃</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 18" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
-            <p>သင်ယူဖို့အတွက် တကယ်ထူးခြားတဲ့အက်ပ်ပါ။ ကတ်တွေက အရေးကြီးတဲ့အခန်းကဏ္ဍမှာရှိပြီး ကွစ်ဇ်တွေနဲ့ သင်ယူနည်းကို ကောင်းကောင်းဖန်တီးထားပါတယ်။ အဖွဲ့ကလည်း မေးခွန်းတိုင်းကို ဖြေပေးဖို့ အမြဲအသင့်ရှိတယ်။</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">စူပါ!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">၂၀၂၆ ဇူလိုင် ၁၈</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 19" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-18">KanjiDon ကို ချစ်တယ်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">၂၀၂၆ ဇူလိုင် ၁၆</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 20" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-19">အပလီကေးရှင်းကို ကျွန်တော် အခုလေးတင် install လုပ်ထားပေမယ့် ပထမတစ်ချက်မှာ ကျွန်တော်စမ်းဖူးတဲ့ တခြားသူတွေနဲ့မတူဘဲ တကယ်ကို ရိုးရှင်းပြီး ကောင်းမွန်စွာပြုလုပ်ထားတဲ့ ဖွဲ့စည်းပုံရှိပါတယ်။ အရေးအသား၊ နားလည်နိုင်မှု၊ မှတ်ဉာဏ်နှင့် အခြားအရာများစွာကို တိုးတက်စေရန်အတွက် မတူညီသောလေ့ကျင့်ခန်းများစွာဖြင့် လေ့ကျင့်နိုင်သည်။ ထို့အပြင်၊ ထုပ်ပိုးခြင်း၏စိတ်ကူးသည် အမှန်တကယ် ထက်မြက်ပြီး ပုံတစ်ပုံကို kanji ကိုယ်တိုင်နှင့် ချက်ချင်းချိတ်ဆက်နိုင်စေပါသည်။ ဆော့ဖ်ဝဲရေးသားသူများကို ဂုဏ်ပြုပါသည်၊ သင်သည် အမှန်တကယ် ကျောက်မျက်တစ်ခုကို ဖန်တီးထားသောကြောင့် ဤလမ်းကြောင်းကို ဆက်လုပ်ပါ။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">၂၀၂၆ ဇွန် ၂၅</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 21" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-20">လှပသောအက်ပ်၊ ပြီးပြည့်စုံပြီး ဆက်လက်လေ့လာရန် သင့်ကိုအားပေးသည်၊ ယခုအချိန်အထိ ကျွန်တော်ကြိုးစားဖူးသမျှ အကောင်းဆုံးဖြစ်သည်။ မေး၊ လေ့ကျင့်ခန်းလုပ်နေစဉ်အတွင်း kanji ၏နောက်ခံပုံသဏ္ဌာန်မရှိစေရန် နည်းလမ်းရှိပါသလား။ မဟုတ်ရင် ပုံပေါ်မှာပဲ အာရုံစူးစိုက်ပြီး ရိုက်တာမဟုတ်ပါဘူး ကျေးဇူးပါ။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">၂၀၂၆ ဇွန် ၂၁</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 22" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-21">မျက်လုံးမှိတ်ပြီး အက်ပ်ကို ဒေါင်းလုဒ်လုပ်ပြီး ရူးသွပ်ပြီး ပျော်စရာကောင်းသည်။ တကယ်တော့ တစ်ချိန်တည်းမှာ ကစားဖို့ သင်ယူဖို့ မင်းမရှိရင် တစ်ရက်ကုန်သွားတာ မဟုတ်ပါဘူး။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">၂၀၂၆ ဇွန် ၂၁</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 23" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-22">kanji သင်ယူခြင်းကဲ့သို့ ငြီးငွေ့ဖွယ်ကောင်းသော အက်ပ်သည် jlpt ၏ အဆင့်အားလုံး၏ သဒ္ဒါပါရှိခြင်း နှင့် အဆင့်အလိုက် ခွဲထားသော ဆွေးနွေးမှုများစွာပါရှိသောကြောင့် N3၊ N2 နှင့် N1 တို့အတွက် နောက်ထပ် ဒိုင်ယာလော့များကို ထပ်ပေါင်းထည့်ထားရန် မျှော်လင့်ပါသည်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">၂၀၂၆ ဇွန် ၂၀</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 24" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-23">အကြိမ်ကြိမ်ကြိုးစားပြီးနောက် နောက်ဆုံးမှာ ပြီးပြည့်စုံပြီး ပျော်စရာကောင်းတဲ့ app ကို ရှာတွေ့ခဲ့တယ်!!! အခမဲ့ဖြစ်ပြီး အဆင်ပြေသော်လည်း စာရင်းသွင်းခြင်းဖြင့် ၎င်းသည် မအောင်မြင်နိုင်ပါ။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">၂၀၂၆ ဇွန် ၁၆</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 25" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-24">အပလီကေးရှင်းသည် စကားစုများကို ဖွင့်ရုံသာမက၊ ၎င်းသည် သင့်ကို သင်ကြားပေးသည်။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">၂၀၂၆ ဇွန် ၁၁</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 26" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-25">အပျော်အပျက် နဲ့ ပျော်စရာ ချည်းပါပဲ။ ဖော်ရွေပြီး တိုးတက်မှုအတွက် အကြံပြုချက်များအတွက် လက်လှမ်းမီနိုင်သော ပွင့်လင်းမြင်သာသော အသင်းအဖွဲ့နှင့် သဘောထားမတိုက်ဆိုင်ပါ။ မိုက်တယ်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">၂၀၂၆ မေ ၃၀</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 27" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-26">kanji လေ့လာရန် အကောင်းဆုံးအက်ပ်။ ၎င်းတို့ကို လေ့ကျင့်ရန် မုဒ်များစွာ ပါရှိသည်- စာရေးခြင်း၊ flash ကတ်များ၊ နားထောင်ခြင်း၊ ရွေးချယ်မှုများ နှင့် ကျွန်ုပ်အနှစ်သက်ဆုံး- ရုပ်ပုံ/အီမိုဂျီမုဒ်။ Kanjidon Flash ကတ်များသည် pokemon/digimon ကစားကတ်များ၏ ပုံစံဖြစ်သည်။ ၎င်းတို့သည် အခြား flash cards အက်ပ်များကဲ့သို့ ငြီးငွေ့ဖွယ်မရှိပါ။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">၂၀၂၆ မေ ၂၈</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 28" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-27">အံ့သြစရာထက်</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">၂၀၂၆ မတ် ၁၉</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 29" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-28">KanjiDon ကို ရှာတွေ့ပြီးကတည်းက၊ kanji နဲ့ပတ်သက်တဲ့ ချဉ်းကပ်ပုံက လုံးဝကို ပိုကောင်းလာပါပြီ။ အဲဒါကို ကျွန်တော် အရမ်းပျော်ပါတယ်- အက်ပ်က သင်ယူမှုကို အရည်ပျော်စေပြီး ပျော်ရွှင်စရာကောင်းပြီး နောက်ဆုံးမှာ ထိရောက်မှုဖြစ်စေပါတယ်။ kanji ကို လွယ်လွယ်ကူကူ အလွတ်ကျက်ဖို့ ကျွန်တော်ရှာနေတဲ့ tool တစ်ခုပါ။ ဂျပန်စာကို အလေးအနက်လေ့လာလိုပါက၊ ဤအက်ပ်သည် ဂိမ်းပြောင်းလဲသူဖြစ်သည်။ အထူးအကြံပြုထားသည်။ သင်ယူမှုအခက်အခဲတစ်ခုအနေနဲ့ kanji wall ကို အချိန်တိုတိုအတွင်းမှာ ကျော်လွှားနိုင်မယ်ဆိုတာ သင်သဘောပေါက်လာပါလိမ့်မယ်...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">၂၀၂၆ မတ် ၁၈</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 30" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-29">သင်ယူရန်အတွက် အခြားသူများနှင့် မတူသော အက်ပ်တစ်ခု။ ဉာဏ်စမ်းမေးခွန်းများနှင့် သင်ယူမှုနည်းလမ်းကို ကောင်းမွန်စွာတည်ဆောက်ထားသည့်အချက်အပြင် ကတ်အချက်သည် အရေးကြီးသောအခန်းကဏ္ဍမှပါဝင်သည်။ မည်သည့်မေးခွန်းများကိုမဆို ဖြေကြားရန် အဖွဲ့သည် အမြဲရှိနေပါသည်။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">၂၀၂၆ မတ် ၁၇</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 31" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ kanji သင်ယူရန်အတွက် ကျွန်ုပ်ကြိုးစားခဲ့သည့် စိတ်ဝင်စားစရာအကောင်းဆုံးအက်ပ်များထဲမှတစ်ခု။ စုဆောင်းနိုင်သောကတ်အိုင်ဒီယာသည် လေ့လာသင်ယူမှုကို ပိုမိုဆွဲဆောင်မှုရှိစေပြီး PvP စိန်ခေါ်မှုများသည် ကောင်းမွန်သောယှဉ်ပြိုင်မှုအပိုင်းကို ပေါင်းထည့်ပါသည်။ ဇာတ်လမ်းများသည်လည်း ကောင်းမွန်စွာရေးသားထားပြီး kanji ကို မှတ်မိလွယ်စေရန် ကူညီပေးပါသည်။ နေရာလွတ် ထပ်ခါထပ်ခါလုပ်ခြင်းသည် ကောင်းမွန်စွာအလုပ်လုပ်ပြီး JLPT တိုးတက်မှုသည် ရှင်းလင်းသည်။ Satori Reader နှင့် Anki ကဲ့သို့သော ကိရိယာများဖြင့် ပေါင်းစည်းခြင်းဖြင့် ၎င်းကို ပိုကောင်းစေမည်ဖြစ်သည်။ ယေဘုယျအားဖြင့်၊ အလွန်ကောင်းမွန်သော app တစ်ခုဖြစ်သည်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">၂၀၂၆ မတ် ၁၄</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 32" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-31">အက်ပ်များစွာကို စမ်းကြည့်ဖူးပြီး ဤအရာသည် ကဏ္ဍတိုင်းတွင် ၎င်းတို့ကို အနိုင်ယူနေပါသည်။
+သင်သင်ယူနိုင်သော kanji အသစ်ပါသော အခြားအထုပ်ကိုဖွင့်သည့်အခါ အမြဲတမ်းစိတ်လှုပ်ရှားစရာဖြစ်သည်။
+kanji အသိပညာကို စစ်ဆေးသည့် ဉာဏ်စမ်းပဟေဠိ အမျိုးအစားအမျိုးမျိုးနှင့် စကားလုံးအသစ်များကို သင်ကောင်းစွာသင်ယူနိုင်ပုံကို ချက်ခြင်းတုံ့ပြန်ချက် သင့်တွင်ရှိသည်။
+အပြိုင်အဆိုင် သင်ယူခြင်းကို နှစ်သက်သူများအတွက် kanji ကို မှတ်မိရာတွင် ဘယ်သူက ပိုမြန်ပြီး ပိုကောင်းလဲ စစ်ဆေးကြည့်နိုင်သည့် Battle Arena ရှိပါသည်။
+အနည်းဆုံးသော်လည်းကောင်း နောက်ဆုံးမဟုတ်ပါ၊ ဆော့ဖ်ဝဲရေးသားသူများသည် အလွန်တုံ့ပြန်မှုရှိပြီး အက်ပ်ကို ပိုမိုကောင်းမွန်အောင်ပြုလုပ်ရန် အကြံပြုချက်များကို ပွင့်လင်းမြင်သာရှိကြသည်။
+သင့်တွင် ပြဿနာတစ်စုံတစ်ရာရှိပါက ပံ့ပိုးကူညီမှုသည် မြန်ဆန်ပြီး အထောက်အကူဖြစ်သည်။
+ဒါကြောင့် သင်နောက်ဆုံးမှာ kanji ကို တကယ်လေ့လာနိုင်တဲ့ အက်ပ်ကို ရှာနေတယ်ဆိုရင် သင်တွေ့ပြီထင်ပါတယ်။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">၂၀၂၆ မတ် ၅</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 33" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-32">Upd- နောက်ဆုံးအပ်ဒိတ်တွင် ကတ်များ၏ဘာသာပြန်ဆိုမှုကို ပြုပြင်ခဲ့ပြီး၊ ၎င်းသည် ပြီးပြည့်စုံခြင်းမရှိသော်လည်း များစွာပိုမိုကောင်းမွန်ပါသည်။ Upd- အပလီကေးရှင်းကို ဆော့ဖ်ဝဲရေးသားသူများမှ တက်ကြွစွာ ပံ့ပိုးထားသည်။ ပံ့ပိုးမှုသည် တောင်းဆိုမှုများကို လျင်မြန်စွာ တုံ့ပြန်သည်။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">၂၀၂၆ မတ် ၅</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 34" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-33">ဒီအက်ပ်ကို ကျွန်တော် အရမ်းကြိုက်ပါတယ်၊ အဲဒါက ဒီလို အက်ပလီကေးရှင်းကနေ ကျွန်တော် လိုအပ်တာတွေ အားလုံးကို ပါရှိပါတယ်၊ developer တွေက သူတို့ရဲ့ အကောင်းဆုံး လုပ်ဆောင်ခဲ့ပုံပါပဲ။ စကားမစပ်၊ ငါတောင်းဆိုတဲ့နေ့မှာပဲ ငါ့ပြဿနာနှစ်ခုကို ကူညီဖြေရှင်းပေးခဲ့တယ်၊ ကျေးဇူးအများကြီးတင်ပါတယ်</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">၂၀၂၆ မတ် ၄</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 35" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-34">ဒါဟာ ကျွန်မကို အရမ်းအံ့သြသွားစေတယ်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">၂၀၂၆ ဖေဖော်ဝါရီ ၁၉</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 36" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-35">မယုံနိုင်စရာ၊ တကယ်</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">၂၀၂၆ ဖေဖော်ဝါရီ ၁၅</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 37" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-36">လှပသောအက်ပ်။ နောက်ကွယ်မှာ စိတ်အားထက်သန်မှုတွေ အများကြီးရှိနေတယ်။ ကောင်းစွာပြီးဆုံးသည်!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">၂၀၂၆ ဖေဖော်ဝါရီ ၁၂</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 38" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-37">ဂျပန်စာကို ပျော်ပျော်ပါးပါး လေ့လာနိုင်တဲ့ app ကောင်းတစ်ခုလို့ ကျွန်တော်ထင်ပါတယ်။ ကတ်တွေစုဆောင်းရတာကို အရမ်းကြိုက်ပြီး အရောင်နဲ့ ဒီဇိုင်းတွေကို အရမ်းသဘောကျတယ်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">၂၀၂၆ ဇန်နဝါရီ ၂၅</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 39" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-38">လျှောက်လွှာကို အရမ်းကြိုက်တယ်။ စာရင်းသွင်းမှုစျေးနှုန်းအနည်းငယ်နိမ့်ပါက၊ ငါစာရင်းသွင်းမှုတစ်ခု ၀ ယ်လိမ့်မည်။ နှစ်စဉ်ကြေး သက်သာရင် ဝယ်လို့ရတယ်။ သို့မဟုတ် တစ်သက်တာရွေးချယ်ခွင့်၏စျေးနှုန်းသည် နှစ်စဉ်ကြေးထက် နိမ့်ပါက၊ အခြားအရာအားလုံးကို ကျွန်ုပ်ကျေနပ်ပါသည်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">၂၀၂၆ ဇန်နဝါရီ ၂၅</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 40" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-39">သင်ယူမှုကို လှုံ့ဆော်ရန် ဆန်းသစ်ပြီး ပျော်စရာကောင်းသော အိုင်ဒီယာပါသော လှပသောအက်ပ်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">၂၀၂၆ ဇန်နဝါရီ ၂၃</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 41" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-40">tiktok မှာ အက်ပ်ကို ရှာတွေ့ပြီး ချက်ချင်း ဒေါင်းလုဒ်လုပ်လိုက်တယ်။ ကျွန်တော်သုံးနေတာ ရက်သတ္တပတ်နှစ်ပတ်လောက်ရှိပြီ (ယခုစာရင်းသွင်းထားပါသည်) သဘောကျပါတယ်၊ ဂျပန်စာလေ့လာသူအနေနဲ့ စတင်ရှာဖွေနေတဲ့အရာတစ်ခုပါပဲ။ ဒါ့အပြင် ပံ့ပိုးမှုကလည်း အရမ်းကောင်းပါတယ်။ ကျွန်ုပ်အတွက် အမှန်တကယ်အကျိုးရှိသော ကာဂျိကို သင်ယူနေပါသည်။ အလွန်အကြံပြုထားသည်။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">၂၀၂၆ ဇန်နဝါရီ ၂၃</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 42" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-41">အံ့သြဖွယ်အက်ပ်။ yi၊ ye၊ wi၊ wu နဲ့ ငါတို့အတွက် kanas ထည့်လို့ရလား။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">၂၀၂၆ ဇန်နဝါရီ ၁၉</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 43" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-42">စိတ်ဝင်စားစရာလျှောက်လွှာ။ ကတ်ဂိမ်းအတွက် ချွန်သည်။ Developer တွေက ကြိုးစားနေတာ ထင်ရှားပါတယ်။ ဖွံ့ဖြိုးတိုးတက်ရေးအဖွဲ့နှင့် အမြန်ဆက်သွယ်မှုအတွက် ကြီးမားသော အားသာချက်ဖြစ်သည်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">၂၀၂၆ ဇန်နဝါရီ ၁၅</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 44" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-43">ယခုအချိန်အထိ အလွန်သန့်စင်ပြီး စိတ်ဝင်စားစရာကောင်းပြီး လက်တွေ့ကျသည်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">၂၀၂၆ ဇန်နဝါရီ ၁၂</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 45" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-44">ဒီအက်ပ်ကို နှစ်သက်ပြီး နေ့စဉ်သုံးပါတယ်။  ဇီးကွက်အခြေခံအက်ပလီကေးရှင်းသည် အလွန်ကြောက်စရာကောင်းလောက်အောင် ဆိုးရွားလာခဲ့သော်လည်း ကျွန်ုပ်အား လေ့ကျင့်ရန်နှင့် ဂျပန်စာလေ့လာရန် အထောက်အကူဖြစ်စေရန် တစ်စုံတစ်ခု လိုချင်နေသေးသည်။  Kanjidon သည် မတူညီသော kanji များကို သိရှိနားလည်ရန် ကူညီပေးရန်အတွက် အံ့ဖွယ်ကိရိယာတစ်ခုဖြစ်သည်။
+
+ကျေးဇူးပြု၍ ကောင်းသောအလုပ်ကိုဆက်လုပ်ပါ၊ ဇီးကွက်၏အမှားများကိုမပြုလုပ်ပါနှင့်။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">၂၀၂၅ ဒီဇင်ဘာ ၁၈</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 46" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-45">kanji ကိုလေ့လာပြီး စမ်းကြည့်ဖူးသူတိုင်း မည်မျှ ပျင်းစရာကောင်းပြီး ရှုပ်ထွေးသည်ကို သိပါလိမ့်မည်။ ကန်ဂျီဒွန်၏ ချဉ်းကပ်ပုံမှာ လုံးဝကွဲပြားသည်။ ကစားခြင်းနှင့် သင်ယူခြင်းတို့ကို ပေါင်းစပ်၍ တောက်ပသော၊</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">၂၀၂၅ ဒီဇင်ဘာ ၁</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 47" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-46">ကစားခြင်းဖြင့် အမြဲသင်ယူခဲ့ပြီးဖြစ်သောကြောင့် အက်ပ်၏စတိုင်ကို ကျွန်ုပ်တကယ်တန်ဖိုးထားပါသည်။ ဂျပန်စာကိုဆက်လက်လေ့ကျင့်ရန် စာသင်ချိန်အဆုံးတွင် အလွန်အသုံးဝင်ပါသည်။ 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">၂၀၂၅ နိုဝင်ဘာ ၂၀</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 48" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-47">တကယ်ကို လွယ်ကူပြီး ပျော်စရာကောင်းတဲ့ အက်ပ်ပါ။ သင့်ကိုယ်သင် လေ့ကျင့်ထားရန်နှင့် kanji အသစ်များကို လေ့လာရန် ၎င်းတွင် အနည်းငယ် လျှို့ဝှက်ထားပြီး ရှာဖွေတွေ့ရှိရန် စောင့်ဆိုင်းနေသည့် စိတ်ဝင်စားစရာ အပိုင်းများစွာပါရှိသည်။ 👏 ပိုကောင်းလာနိုင်ပါတယ်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">၂၀၂၅ နိုဝင်ဘာ ၁၉</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 49" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-48">နောက်ဆုံးတွင် ကောင်းမွန်သော ဖွဲ့စည်းတည်ဆောက်ထားသော လျှောက်လွှာတစ်ခု။ ပျော်စရာကောင်းပြီး အလွတ်ကျက်ဖို့ အသုံးဝင်ပါတယ်။ 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">၂၀၂၅ နိုဝင်ဘာ ၁၇</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 50" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-49">အဆင့်အားလုံး၏ဂျပန်ဘာသာစကားသင်ယူခြင်း / ပြန်လည်ပြင်ဆင်ခြင်းအတွက်အကောင်းဆုံးအက်ပ်။ လွယ်ကူ၊ အလိုလိုသိပြီး ပြီးပြည့်စုံသည်။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">၂၀၂၅ နိုဝင်ဘာ ၁၄</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 51" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-50">ဂျပန်ဘာသာစကားကို လေ့ကျင့်လေ့လာလိုသူများအတွက် ရိုးရှင်းသော၊ အလိုလိုသိနိုင်ပြီး အလွန်ပျော်စရာကောင်းသော app တစ်ခုဖြစ်သည်။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">၂၀၂၅ နိုဝင်ဘာ ၁၃</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 52" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-51">တော်တော်အသုံးဝင်တယ်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">၂၀၂၅ နိုဝင်ဘာ ၁၀</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 53" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-52">တကယ်ကို အသုံးဝင်ပါတယ်၊ ငါ kanji တွေအများကြီးကို သင်ယူပြီး ပျော်ရွှင်စရာတွေ အများကြီးပါ။ ကြော်ငြာမရှိပါ၊ ၎င်းသည် အက်ပ်များတွင် ရှားရှားပါးပါးဖြစ်သည်၊ လူတိုင်းတွင် ၎င်းတို့ရှိနေပြီ၊ တကယ်ကောင်းသည်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">၂၀၂၅ အောက်တိုဘာ ၃၁</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 54" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-53">အက်ပ်ကို နှစ်သက်သည်။ ၎င်းသည် အလွန်ကောင်းမွန်ပြီး ဤနည်းဖြင့် လေ့လာရန် ပိုမိုလွယ်ကူသည် (ကတ်တစ်ခုစီတွင် ပုံများ၊ ၎င်း၏ အသံထွက်နှင့် ဥပမာဝါကျတစ်ခုပါရှိသည်)။ ၎င်းတွင်အသေးစားဖတ်ရှုမှုများပါရှိသည် (သင်ဂျပန်စာအရေးအသား၊ ရိုမာဂျီနှင့်စပိန်ဘာသာဖြင့်ကြည့်ရှုနိုင်သည်) ။ မြန်မြန်ဆန်ဆန်နဲ့ အမြင်အာရုံကို လေ့လာချင်တယ်ဆိုရင် အရမ်းအသုံးဝင်ပါတယ်။ မင်းရဲ့ လေ့ကျင့်ခန်းတွေက အရမ်းကောင်းပါတယ်။ ကျွန်ုပ်တွင် အခမဲ့ဗားရှင်းရှိပြီး ၎င်းသည် ကျွန်ုပ်အား များစွာ အထောက်အကူ ပြုပါသည်။ ဒေါင်းလုဒ်ဆွဲရကျိုးနပ်သည်။ 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">၂၀၂၅ အောက်တိုဘာ ၂၆</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 55" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-54">ပလက်ဖောင်းကို မြှင့်တင်ထားတယ်၊ ကောင်းတယ်၊ သင်ယူရလွယ်တယ်၊ မြန်မြန်ဆန်ဆန်နဲ့ Hiragana၊ katakana နဲ့ kanji တို့ကို လေ့လာဖို့ နည်းလမ်းများစွာလည်း ပါရှိပါတယ်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">၂၀၂၅ အောက်တိုဘာ ၂၄</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 56" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-55">အရမ်းကောင်းတယ် ငါ ဂျပန်စာကို ပိုမြန်တယ်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">၂၀၂၅ အောက်တိုဘာ ၁၇</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 57" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-56">kanji သင်ယူခြင်းအတွက် အလွန်အသုံးဝင်သော application တစ်ခု</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">၂၀၂၅ အောက်တိုဘာ ၅</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 58" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-57">အပလီကေးရှင်းသည် အလွန်ကောင်းမွန်ပြီး သင်ယူရန် အလွန်ကောင်းမွန်သည်၊ ၎င်းသည် clash Royale ကဲ့သို့ ကစားသမားများနှင့် ကစားရသည်မှာ ကောင်းမွန်သော်လည်း ၎င်းသည် အခြားဂိမ်းများထက် အရည်အသွေးပို၍ ကောင်းမွန်သော်လည်း သတိထားရမည့်အရာမှာ အဆိုးဘက်များရှိနေသော်လည်း လောလောဆယ်တွင် မတွေ့ရသေးသော်လည်း ဤဂိမ်းသည် အလွန်ပျော်စရာကောင်းပြီး Pokémon ကတ်အနည်းငယ်ကဲ့သို့ alpha packs များကိုဖွင့်လိုလျှင် သို့မဟုတ် သင်ပိုပျော်မည်ဟု အကြံပြုလိုပါသည်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">၂၀၂၅ စက်တင်ဘာ ၉</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 59" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-58">ကောင်းတယ်</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">၂၀၂၅ စက်တင်ဘာ ၅</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 60" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-59">အံ့သြဖွယ်အက်ပ်။ ဤကဲ့သို့ သင်ယူရန် လွယ်ကူပြီး ပျော်စရာကောင်းသည်၊ ၎င်းသည် ဂိမ်းတစ်ခုကဲ့သို့ ကတ်များကို စုဆောင်းကာ သင့်အား လှုံ့ဆော်ပေးသည့်အပြင် ဉာဏ်စမ်းပဟေဠိများသည်လည်း သင့်အား များစွာ အထောက်အကူ ဖြစ်စေပါသည်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">၂၀၂၅ စက်တင်ဘာ ၄</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 61" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-60">ဤအက်ပ်၏ kanji သင်ယူခြင်းသားရဲ... ကတ်များကို စုဆောင်းပါ၊ ဉာဏ်စမ်းပဟေဠိများကို ဖြတ်ကာ ပရော်ဖက်ရှင်နယ်ကဲ့သို့ အဆင့်တက်ပါ၊ ပျော်ရွှင်စရာမစ်ရှင်များနှင့် BS မရှိပါ။ Japan nerds များအတွက် အထူးသင့်လျော်ပါသည်။ ဤအက်ပ်သည် အခြားအက်ပ်များ၏ ငြီးငွေ့ဖွယ်အဓိပ္ပာယ်မရှိဘဲ kanji ကို လေ့လာရန် အကောင်းဆုံးနည်းလမ်းဖြစ်သည်။</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">၂၀၂၅ စက်တင်ဘာ ၁</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 62" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-61">အလွန်သတင်းအချက်အလက်နှင့်အသုံးပြုရလွယ်ကူသော app ကို။ ချီးကျူးပါတယ်။ 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">၂၀၂၅ ဩဂုတ် ၃၁</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="သုံးသပ်ချက်" aria-label="63 ခုအနက် 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ကြယ် ၅ ပွင့်အနက် ၅ ပွင့်</span></div>
+            <p id="review-text-62">နောက်ဆုံးတော့ ဂျပန်ကန်ဂျိကိုလေ့လာဖို့ ပျော်စရာအက်ပ်တစ်ခု... ကျွန်တော်အမြဲတမ်း ငြီးငွေ့စရာကောင်းပြီး စိတ်ပျက်စရာကောင်းတဲ့အက်ပ်တွေကို တွေ့ဖူးပေမယ့် နောက်ဆုံးမှာတော့ အရောင်အသွေးစုံပြီး ကစားစရာတစ်ခုဖြစ်လာခဲ့ပါတယ်။ ထို့နောက် ဉာဏ်စမ်းမေးခွန်းများသည် အလွန်ပစ်မှတ်ထားပြီး အမှန်တကယ်ထိရောက်သည်။ ချီးကျူးပါတယ်။</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">၂၀၂၅ ဇူလိုင် ၁၅</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။" data-collapse-label="သုံးသပ်ချက်ကို လျှော့ပါ။" data-expand-label="သုံးသပ်ချက်အပြည့်အစုံကို ဖတ်ပါ။"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="ယခင်သုံးသပ်ချက်"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{total} ခုအနက် {current}">18 ခုအနက် 1</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{total} ခုအနက် {current}">63 ခုအနက် 1</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="နောက်သုံးသပ်ချက်"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>နောက်ဆုံးသုံးသပ်ချက်သို့ ပြန်သွားရန်</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon၊ အပေါ်ဆုံးသို့ ပြန်သွားရန်"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

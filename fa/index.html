@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"fa","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/fa/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"کانجی رو به کارت‌های کلکسیونی تبدیل کن. کوئیز، داستان، نبرد و مرور فاصله‌دار از JLPT N5 تا N1. روش جدیه؛ اپ کمی کمتر.","inLanguage":"fa","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">دانلود رایگان</a>
           <p>بدون کارت بانکی. بدون تبلیغ.<br>فقط تو و اولین کانجی مجموعه‌ات.</p>
         </div>
+
+        <div class="hero-proof" aria-label="آمار کلیدی Kanjidon">
+          <span><strong>۳۵٬۰۰۰</strong> دانلود</span>
+          <span><strong>+۶٬۰۰۰</strong> کارت</span>
+          <span><strong>۱۶</strong> نوع کوئیز</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="Kanjidon روی گوشی هوشمند">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="بسته‌ی کارت JLPT N5" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="آمار کلیدی Kanjidon">
-        <span><strong>+۳۳٬۰۰۰</strong> دانلود</span>
-        <span><strong>+۶٬۰۰۰</strong> کارت</span>
-        <span><strong>۱۶</strong> نوع کوئیز</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon پنج ستاره رو جشن می‌گیره" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="نظرهای پنج‌ستاره کاربران Kanjidon">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="چرخ فلک" data-review-carousel aria-label="نظرهای پنج‌ستاره کاربران Kanjidon">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="1 از 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>بالاخره یه اپ درست‌وحسابی. سرگرم‌کننده و واقعاً مفید برای به خاطر سپردن.</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">برنامه خوب برای شروع به زبان ژاپنی</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">۱۹ آبان ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="2 از 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>عاشق این اپم و هر روز ازش استفاده می‌کنم. Kanjidon ابزار فوق‌العاده‌ای برای یاد گرفتن تشخیص کانجیه.</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">سلام! اپلیکیشن جالب تمرین، داستان ها و ارائه مطالب را دوست داشتم. توسعه موفق!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">۱۰ آبان ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="3 از 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>جمع کردن کارت‌ها مثل بازی انگیزه‌ات رو نگه می‌داره و کوئیزها هم خیلی کمک می‌کنن.</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">برنامه فوق العاده است! من مدت زیادی جستجو کردم، اما نتوانستم به این خوبی پیدا کنم، یا پولی بود یا غیر کار. در اینجا آنها همه چیز را می جوند و در دهان شما فرو می کنند. کانجی، هیراگانا، کاتاکانا، اونیومی و کونیومی تمرین می شود. دانلود کنید، پشیمان نخواهید شد!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">۶ آبان ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="4 از 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>برای تازه‌کارها عالیه. با جمع‌کردن کارت‌های کانجی یاد می‌گیری، با بقیه رقابت می‌کنی، پروفایل می‌سازی، دوست پیدا می‌کنی و دسته‌های خودت رو می‌چینی. بهتره اول هیراگانا و کاتاکانا رو بلد باشی. اگر می‌خوای یاد بگیری نصبش کن؛ من خیلی دوستش داشتم.</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">من 5 ستاره می دهم زیرا به نظر من بسیار خوب ساخته شده است. با داشتن یک همراه مانند آن در جیب شما می توانید کانجی را به سرعت یاد بگیرید!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">۳۰ مهر ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="5 از 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>عاشق Kanjidonم.</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">یادگیری سرگرم کننده است. مانند بازی هایی که در آن امتیاز تجربه بیشتری کسب می کنید.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">۱۸ مهر ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="6 از 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>تازه نصبش کرده بودم، ولی همون اول عالی به نظر رسید: ساختارش ساده و حساب‌شده‌ست و کلی تمرین برای نوشتن، درک مطلب و حافظه داره. ایده‌ی باز کردن بسته‌ها واقعاً نابغه‌ست و تصویر رو فوری به کانجی وصل می‌کنه. سازنده‌ها واقعاً یه جواهر ساختن.</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">فعلا خیلی دوستش دارم :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">۱۷ مهر ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="7 از 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>یه روش بازی‌محور و سرگرم‌کننده. انجمن Discord صمیمیه و تیم هم در دسترسه و از پیشنهادها استقبال می‌کنه. عالیه.</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">من به تازگی این برنامه را نصب کردم - هم برای حفظ کانجی و هم برای تمرین گرامر خوب و مفید به نظر می رسد!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">۱۴ مهر ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="8 از 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>برای یادگیری کانجی عالیه: نوشتن، فلش‌کارت، شنیدن، چندگزینه‌ای و حالت محبوب من، تصویر و ایموجی. کارت‌های Kanjidon مثل کارت‌های کلکسیونی واقعی‌ان و اصلاً خسته‌کننده نیستن.</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">بسیار زیبا و بسیار مفید!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">۱۰ مهر ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="9 از 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>از وقتی Kanjidon رو پیدا کردم، روش یادگیری کانجی‌م کاملاً عوض شده و خیلی بهتره. یادگیری روان، سرگرم‌کننده و بالاخره مؤثره. دقیقاً همون ابزاریه که دنبالش بودم. برای یادگیری جدی ژاپنی واقعاً همه‌چیز رو عوض می‌کنه. شدیداً پیشنهادش می‌کنم.</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">بهترین یادگیری ژاپنی</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">۷ مهر ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="10 از 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>خیلی مثبت غافلگیرم کرد.</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">برنامه مبتدی سرگرم کننده برای کانا و کانجی. پتانسیل زیادی دارد</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">۲ مهر ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="11 از 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>اپ زیباییه. می‌شه اشتیاق پشتش رو واقعاً حس کرد. آفرین.</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">برنامه شگفت انگیز و پشتیبانی مشتری کاملاً باور نکردنی! آنها به من کمک کردند تا یک مشکل قیمت منطقه ای را فوراً حل کنم. به شدت به هر کسی که ژاپنی یاد می گیرد توصیه می شود!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">۲۵ مرداد ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="12 از 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>برای یادگیری سرگرم‌کننده‌ی ژاپنی عالیه. جمع‌کردن کارت‌ها رو دوست دارم و رنگ‌ها و تصویرسازی‌ها هم فوق‌العاده‌ان.</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">امتیاز پشتیبانی 1000 آنها به سرعت پاسخ می دهند. آنها یک اشکال داشتند اما سریع آن را برطرف کردند، تبریک می گویم. تیم بسیار توجه، ارزش خرید اشتراک را دارد❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">۲۱ مرداد ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="13 از 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>یه اپ زیبا با ایده‌ای تازه و سرگرم‌کننده که واقعاً آدم رو به یادگیری ترغیب می‌کنه.</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">بسیار خوب، کارت های زیبا و الهام بخش.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">۹ مرداد ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="14 از 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>اپ جالبیه که مثل بازی کارتی ساخته شده. تلاش سازنده‌ها پیداست و جواب سریع تیم هم یه امتیاز بزرگه.</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">در نهایت یک برنامه مفید و سرگرم کننده که به من کمک می کند کانجی را حفظ کنم، زیبا!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">۳ مرداد ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="15 از 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>عاشق این اپم. خیلی تصویریه و یادگیری رو راحت‌تر می‌کنه: هر کارت تصویر، تلفظ و جمله نمونه داره. متن‌های کوتاه ژاپنی، روماجی و اسپانیایی هم هست. تمرین‌ها عالی‌اند و حتی نسخه رایگان خیلی کمکم کرده. ارزش دانلود داره.</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">به نظر خیلی خوب، با کیفیت، بسیار خوب و اندیشیده شده درس و توضیح می دهد، ای کاش همه چیز رایگان بود اما نه، اما برنامه های خوبی می توانم ببینم که به زودی بزرگ می شود 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">۲ مرداد ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="16 از 63" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>اپ خیلی بهتر شده. می‌تونی هیراگانا، کاتاکانا و کانجی رو سریع، راحت و با روش‌های مختلف یاد بگیری.</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">این برنامه برای دانش آموزان جدید بسیار خوب است. در این اپلیکیشن با جمع آوری کارت های کانجی شروع به یادگیری می کنیم. ما همچنین می توانیم در این یادگیری با دیگران رقابت کنیم. ما همچنین می توانیم یک حساب کاربری انتخاب کنیم و دوست شویم. البته ابتدا باید الفبای هیراگانا کاتاکانا را حفظ کنید. شما همچنین می توانید یک عرشه راه اندازی کنید. اگه میخوای یاد بگیری نصبش کن برنامه خوبیه خوشم اومد💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">۱ مرداد ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="17 از 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>بعد از کلی امتحان بالاخره اپ کامل و سرگرم‌کننده رو پیدا کردم. نسخه‌ی رایگان خودش عالیه و با اشتراک دیگه رقیب نداره.</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">من با نسخه اصلی هستم که می خواستم ابتدا آن را امتحان کنم، اما واقعاً خوب ساخته شده است. ایده باز کردن پاکت ها برای باز کردن قفل کارت ها عالی است، قسمت داستان نیز بسیار زیبا است و گرامر به نظر خوب انجام شده است، به سطح n5 متصل است و غیره.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">۱ مرداد ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="18 از 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
-            <p>یه اپ آموزشی واقعاً متفاوته. کارت‌ها نقش مهمی دارن و کوئیزها و روش یادگیری هم خوب طراحی شدن. تیم همیشه جواب می‌ده.</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">عالیه</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">۲۷ تیر ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="19 از 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-18">من عاشق کانجیدون هستم</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">۲۵ تیر ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="20 از 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-19">من به تازگی برنامه را نصب کردم، اما در نگاه اول برخلاف بسیاری از برنامه های دیگر که امتحان کردم، ساختار بسیار ساده و خوش ساختی دارد. برای بهبود نوشتن، درک مطلب، حافظه و خیلی چیزهای دیگر می توانید با تمرینات مختلف تمرین کنید. علاوه بر این، ایده باز کردن بسته بندی واقعاً درخشان است و به شما امکان می دهد بلافاصله یک تصویر را با خود کانجی مرتبط کنید. به توسعه دهندگان تبریک می گویم، این مسیر را ادامه دهید زیرا واقعاً یک جواهر خلق کرده اید.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">۴ تیر ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="21 از 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-20">برنامه زیبا، کامل شده و شما را به ادامه تحصیل تشویق می کند، تا کنون بهترینی که تا به حال امتحان کرده ام. سوال، آیا راهی وجود دارد که در تمرینات، تصویر به عنوان پس زمینه کانجی نباشد؟ در غیر این صورت من روی تصویر تمرکز می کنم نه روی ضربه ها، با تشکر</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">۳۱ خرداد ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="22 از 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-21">یک بار برنامه را با چشمان بسته دانلود کنید و دیوانه کننده و سرگرم کننده است. در واقع روزی نمی گذرد که شما درون آن نباشید که همزمان بازی کنید و یاد بگیرید.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">۳۱ خرداد ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="23 از 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-22">برنامه فوق العاده ای که باعث می شود یک چیز خسته کننده مانند یادگیری کانجی سرگرم کننده و تحریک کننده باشد، همچنین فوق العاده است این واقعیت است که گرامر تمام سطوح jlpt وجود دارد و تعداد زیادی دیالوگ تقسیم بر سطوح، امیدوارم برای سطوح N3، N2 و N1 دیالوگ های بیشتری اضافه شود، این برنامه قطعی باشد.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">۳۰ خرداد ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="24 از 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-23">بعد از تلاش های زیاد بالاخره برنامه عالی و سرگرم کننده را پیدا کردم!!! رایگان و در حال حاضر خوب است، اما با یک اشتراک بی نظیر می شود!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">۲۶ خرداد ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="25 از 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-24">این برنامه فقط عبارات را پخش نمی کند، بلکه به شما آموزش می دهد</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">۲۱ خرداد ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="26 از 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-25">رویکرد بازیگوش و سرگرم کننده. با یک جامعه دوستانه و تیمی که در دسترس است و برای پیشنهادات برای بهبود آماده است، اختلاف نظر داشته باشید. عالیه</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">۹ خرداد ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="27 از 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-26">برنامه عالی برای یادگیری کانجی. چندین حالت برای تمرین آنها دارد: نوشتن، کارت های فلش، گوش دادن، انتخاب ها و حالت مورد علاقه من: حالت تصویر/ایموجی. کارت های فلش کانجیدون به سبک کارت های بازی پوکمون/دیجیمون هستند. آنها مانند سایر برنامه های فلش کارت خسته کننده نیستند.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">۷ خرداد ۱۴۰۵</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="28 از 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-27">بیشتر از فوق العاده</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">۲۸ اسفند ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="29 از 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-28">از زمانی که KanjiDon را کشف کردم، رویکرد من به کانجی کاملاً برای بهتر شدن تغییر کرده است. من از آن بسیار خوشحالم: این برنامه یادگیری را روان، سرگرم کننده و در نهایت موثر می کند. این ابزاری است که من به دنبال آن بودم تا کانجی را بدون زحمت حفظ کنم. اگر می خواهید ژاپنی را به طور جدی یاد بگیرید، این برنامه یک تغییر دهنده بازی است. بسیار توصیه می شود! همچنین به این دلیل که پس از مدت کوتاهی متوجه خواهید شد که می توانید بر دیوار کانجی به عنوان یک مشکل یادگیری غلبه کنید...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">۲۷ اسفند ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="30 از 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-29">برنامه ای متفاوت از بقیه برای یادگیری. فاکتور کارت نقش مهمی ایفا می کند، علاوه بر این که آزمون ها و روش یادگیری به خوبی ساختار یافته اند. تیم همیشه آماده پاسخگویی به هر سوالی است.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">۲۶ اسفند ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="31 از 63" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ یکی از جالب ترین برنامه هایی که برای یادگیری کانجی امتحان کرده ام. ایده کارت کلکسیونی مطالعه را بسیار جذاب تر می کند و چالش های PvP یک عنصر رقابتی خوب را اضافه می کند. داستان‌ها نیز به خوبی نوشته شده‌اند و به یاد آوردن کانجی کمک می‌کنند. تکرار فاصله به خوبی کار می کند و پیشرفت JLPT واضح است. ادغام با ابزارهایی مانند Satori Reader و Anki آن را حتی بهتر می کند. به طور کلی، یک برنامه بسیار خوب ساخته شده است.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">۲۳ اسفند ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="32 از 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-31">من برنامه های زیادی را امتحان کرده ام و این یکی از هر نظر آنها را شکست می دهد.
+همیشه هیجان انگیز است که بسته دیگری را با مجموعه جدیدی از کانجی باز کنید که می توانید یاد بگیرید.
+انواع مختلفی از آزمون‌ها که دانش شما از کانجی را تأیید می‌کنند و بازخورد فوری دارید که چقدر کلمات جدید را خوب یاد گرفته‌اید.
+برای کسانی که به یادگیری رقابتی علاقه دارند، Battle Arena وجود دارد که در آن می توانید بررسی کنید که چه کسی در تشخیص کانجی سریعتر و بهتر است.
+حداقل اما نه آخرین، توسعه دهندگان بسیار پاسخگو هستند و به پیشنهاداتی برای بهبود برنامه باز هستند.
+و اگر مشکلی دارید، پشتیبانی سریع و مفید است.
+بنابراین اگر به دنبال برنامه‌ای هستید که در نهایت بتوانید کانجی را یاد بگیرید، فکر می‌کنم تازه آن را پیدا کرده‌اید.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">۱۴ اسفند ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="33 از 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-32">آپدیت: در آخرین آپدیت ترجمه کارت ها درست شد، کامل نبود اما خیلی بهتر بود. به روز رسانی: برنامه به طور فعال توسط توسعه دهندگان پشتیبانی می شود. پشتیبانی به سرعت به درخواست ها پاسخ می دهد</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">۱۴ اسفند ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="34 از 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-33">من واقعاً این برنامه را دوست دارم، همه آنچه را که از چنین برنامه ای نیاز دارم را دارد، به نظر می رسد که توسعه دهندگان تمام تلاش خود را کرده اند. اتفاقاً همان روزی که درخواست کردم به من کمک کردند تا دو مشکلم را حل کنم، خیلی ممنون بچه ها!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">۱۳ اسفند ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="35 از 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-34">من را بسیار مثبت شگفت زده کرد.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">۳۰ بهمن ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="36 از 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-35">باور نکردنی، واقعا</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">۲۶ بهمن ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="37 از 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-36">برنامه زیبا! واقعاً اشتیاق زیادی پشت آن نهفته است! آفرین!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">۲۳ بهمن ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="38 از 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-37">من فکر می کنم این یک برنامه خوب است که در آن می توانید ژاپنی را به روشی سرگرم کننده یاد بگیرید. من خیلی دوست دارم کارت جمع آوری کنم و واقعاً از رنگ ها و طرح ها استقبال می کنم</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">۵ بهمن ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="39 از 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-38">من برنامه را خیلی دوست داشتم. اگر قیمت اشتراک کمی کمتر بود، اشتراک می خریدم. اگر هزینه سالانه کمتر بود، می توانستم آن را بخرم. یا اگر قیمت آپشن مادام العمر کمتر از کارمزد سالانه بود از بقیه راضی هستم.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">۵ بهمن ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="40 از 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-39">یک برنامه زیبا با یک ایده خلاقانه و سرگرم کننده برای تحریک یادگیری.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">۳ بهمن ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="41 از 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-40">من برنامه را در tiktok کشف کردم و بلافاصله آن را دانلود کردم. من چند هفته است که از آن استفاده می کنم (الان مشترک شدم) و دوستش دارم، این همان چیزی است که به عنوان یک زبان آموز مبتدی ژاپنی به دنبالش بودم. به علاوه پشتیبانی فوق العاده خوب بود! من کانجی را به روشی جذاب یاد می‌گیرم که واقعاً برای من مفید است! بسیار توصیه می شود</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">۳ بهمن ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="42 از 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-41">برنامه فوق العاده! بچه ها می توانید kanas را برای yi، ye، wi، wu و we اضافه کنید؟</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">۲۹ دی ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="43 از 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-42">اپلیکیشن جالب تیز کردن برای بازی با ورق. واضح است که توسعه دهندگان در حال تلاش هستند. و یک مزیت بزرگ برای ارتباط سریع با تیم توسعه.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">۲۵ دی ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="44 از 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-43">تا کنون بسیار تصفیه شده، جالب و کاربردی!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">۲۲ دی ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="45 از 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-44">من عاشق این برنامه هستم و هر روز از آن استفاده می کنم.  برنامه مبتنی بر جغد آنقدر وحشتناک شده بود که مجبور شدم استفاده از آن را متوقف کنم، اما همچنان می‌خواستم چیزی به من کمک کند تا کمی ژاپنی تمرین کنم و یاد بگیرم.  Kanjidon یک ابزار فوق العاده برای کمک به شما در یادگیری تشخیص کانجی های مختلف است.
+
+لطفا به کار خوب ادامه دهید، اشتباهات جغد را مرتکب نشوید!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">۲۷ آذر ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="46 از 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-45">هر کسی که تلاش خود را در مطالعه کانجی امتحان کرده باشد، می داند که چقدر خسته کننده و پیچیده است. رویکرد کانجیدون کاملا متفاوت است. این ترکیبی از بازی و یادگیری است، درخشان!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">۱۰ آذر ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="47 از 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-46">من همیشه با بازی کردن یاد گرفته‌ام، بنابراین واقعاً از سبک برنامه قدردانی می‌کنم! همچنین در پایان جلسه مطالعه برای ادامه تمرین ژاپنی بسیار مفید است! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">۲۹ آبان ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="48 از 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-47">برنامه واقعا آسان و سرگرم کننده! چندین بخش جالب دارد، برخی از آنها حتی کمی پنهان هستند و منتظر کشف شدن هستند تا خود را آموزش ببینید و کانجی جدید یاد بگیرید! فقط میتونه بهتر بشه👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">۲۸ آبان ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="49 از 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-48">در نهایت یک برنامه به خوبی ساختار یافته! سرگرم کننده و مفید برای حفظ! 5⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">۲۶ آبان ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="50 از 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-49">برنامه فوق العاده برای یادگیری / بازنگری ژاپنی در تمام سطوح. آسان، شهودی و کامل.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">۲۳ آبان ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="51 از 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-50">برنامه عالی برای کسانی که می خواهند زبان ژاپنی را آموزش و مطالعه کنند، ساده، شهودی و بسیار سرگرم کننده است</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">۲۲ آبان ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="52 از 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-51">کاملا مفید</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">۱۹ آبان ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="53 از 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-52">واقعاً مفید است، من کانجی زیادی یاد می‌گیرم و لذت زیادی می‌برم! بدون تبلیغات، و این یک چیز نادر در برنامه ها است، همه اکنون آنها را دارند، واقعا عالی است</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">۹ آبان ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="54 از 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-53">من عاشق برنامه هستم. این بسیار بصری است و یادگیری از این طریق آسان تر است (هر کارت دارای تصاویر، تلفظ آن و یک جمله مثال است). همچنین دارای خوانش های کوچک است (می توانید نوشته های ژاپنی را به زبان روماجی و اسپانیایی ببینید). اگر می خواهید سریع یاد بگیرید و بصری باشید بسیار مفید است. تمرینات شما خیلی خوب است. من نسخه رایگان را دارم و خیلی به من کمک می کند. ارزش دانلود را دارد. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">۴ آبان ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="55 از 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-54">این پلت فرم بهبود یافته است، خوب است، یادگیری آن آسان است، سریع است و همچنین راه های زیادی برای یادگیری هیراگانا، کاتاکانا و کانجی دارد.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">۲ آبان ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="56 از 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-55">خیلی باحاله من ژاپنی رو سریعتر یاد میگیرم</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">۲۵ مهر ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="57 از 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-56">یک برنامه بسیار مفید برای یادگیری کانجی</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">۱۳ مهر ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="58 از 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-57">این برنامه خیلی خوب است و برای یادگیری در حین سرگرمی بسیار بهتر است، خوب است که بازیکنان را در مقابل بازیکنان مانند یک کلش رویال انجام دهید، اما مراقب باشید نسبت به بازی های دیگر کیفیت بیشتری دارد، شاید جنبه های منفی داشته باشد، اما در حال حاضر من نمی بینم، اما این بازی برای سرگرمی بسیار خوب است و اگر دوست دارید بسته های آلفا را باز کنید مانند کارت های پوکمون یا چیزهایی که واقعاً سرگرم کننده تر هستند، به شما توصیه خواهم کرد که دوست داشته باشید.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">۱۸ شهریور ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="59 از 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-58">خوب</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">۱۴ شهریور ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="60 از 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-59">برنامه فوق العاده! یادگیری اینگونه آسان و سرگرم کننده است، جمع آوری کارت ها به گونه ای که انگار یک بازی است شما را تحریک می کند و آزمون ها نیز به شما کمک زیادی می کنند!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">۱۳ شهریور ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="61 از 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-60">جانور یادگیرنده کانجی این برنامه... کارت ها را جمع آوری کنید، آزمون ها را شکست دهید و مانند یک حرفه ای سطح خود را بالا ببرید، ماموریت های سرگرم کننده و بدون مدرک BS. ایده آل برای نردهای ژاپنی. این برنامه بهترین راه برای یادگیری کانجی بدون مزخرفات خسته کننده سایر برنامه ها است</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">۱۰ شهریور ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="نظر" aria-label="62 از 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-61">برنامه بسیار آموزنده و آسان برای استفاده. تعارف! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">۹ شهریور ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="نظر" aria-label="63 از 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">۵ ستاره از ۵</span></div>
+            <p id="review-text-62">در نهایت یک برنامه سرگرم کننده برای یادگیری کانجی ژاپنی... من همیشه برنامه ها را خسته کننده و ناامید کننده می دانستم، اما در نهایت این یک برنامه رنگارنگ و بازیگوش است. سپس آزمونها فوق العاده هدفمند و واقعاً مؤثر هستند. تبریک میگم</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">۲۴ تیر ۱۴۰۴</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="بررسی کامل را بخوانید" data-collapse-label="بازبینی را جمع کنید" data-expand-label="بررسی کامل را بخوانید"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="نظر قبلی"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} از {total}">1 از 18</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} از {total}">1 از 63</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="نظر بعدی"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>بازگشت به آخرین بررسی</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon، برگشت به بالای صفحه"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

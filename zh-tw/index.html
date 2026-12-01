@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"zh-TW","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/zh-tw/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"把日文漢字變成可收集的卡牌。測驗、故事、對戰和間隔重複，涵蓋 JLPT N5 到 N1。方法很認真，App 沒那麼正經。","inLanguage":"zh-TW","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">免費下載</a>
           <p>不用綁卡。沒有廣告。<br>只有你，和收藏裡的第一個漢字。</p>
         </div>
+
+        <div class="hero-proof" aria-label="Kanjidon 數字一覽">
+          <span><strong>35,000</strong> 次下載</span>
+          <span><strong>6,000+</strong> 張卡牌</span>
+          <span><strong>16</strong> 種測驗</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="手機上的 Kanjidon">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="JLPT N5 卡包" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="Kanjidon 數字一覽">
-        <span><strong>33,000+</strong> 次下載</span>
-        <span><strong>6,000+</strong> 張卡牌</span>
-        <span><strong>16</strong> 種測驗</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="慶祝五星好評的 DoDon" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="Kanjidon 使用者的五星好評">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="旋轉木馬" data-review-carousel aria-label="Kanjidon 使用者的五星好評">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="1/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>終於找到一款設計得這麼用心的 App。好玩，而且真的能幫我記住漢字。</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">不錯的應用程序，以日語開頭</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">2026年11月10日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="2/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>我非常喜歡這款 App，每天都在用。Kanjidon 是學習辨認漢字的絕佳工具。</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">你好！有趣的應用程式。我喜歡這種練習、故事和材料的呈現。開發成功！</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">2026年11月1日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="3/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>像玩遊戲一樣收集卡牌，很容易保持動力，測驗也非常有幫助。</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">該應用程式很棒！我找了好久，沒找到這麼好的，要嘛是付費的，要嘛是非工作的。在這裡，他們會把所有東西嚼碎然後塞進你的嘴裡。練習漢字、平假名、片假名、Onyomi 和 Kunyomi。下載，你不會後悔的！</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">2026年10月28日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="4/63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>非常適合新手。你可以一邊收集漢字卡一邊學習，還能與其他使用者對戰、建立個人檔案、結交朋友並組成自己的牌組。最好先掌握平假名和片假名。想學日文的話就下載吧，我很喜歡。</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">我給 5 顆星，因為在我看來，它建造得非常好。口袋裡有這樣的夥伴，你就能快速學會漢字！</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">2026年10月22日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="5/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>我真的很喜歡 Kanjidon。</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">學習很有趣。就像玩遊戲一樣，你可以獲得更多的經驗值。</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">2026年10月10日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="6/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>剛安裝就留下很好的第一印象：結構簡單又清楚，比我試過的許多應用程式都更用心。寫字、理解、記憶等練習非常豐富。開卡包的設計很聰明，能立刻把圖像和漢字連結起來。開發者做出了一款真正的寶藏應用。</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">我現在真的很喜歡它:)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">2026年10月9日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="7/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>學習方式輕鬆又有趣。Discord 社群很友善，團隊也容易聯絡，而且願意聽取改進建議。很棒。</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">我剛剛安裝了這個應用程式 - 它看起來不錯，對於記憶漢字和練習語法都很有用！</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">2026年10月6日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="8/63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>練習方式很多，包括書寫、字卡、聽力、選擇題，以及我最喜歡的圖像和表情符號模式。Kanjidon 的字卡像真正的收藏卡，一點也不枯燥。</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">非常漂亮而且非常有用！</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2026年10月2日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="9/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>遇到 Kanjidon 後，我學習漢字的方式徹底改變了，而且越變越好。整個過程流暢、有趣，也真正有效。這正是我一直在找的工具。想認真學日文的話，它會帶來很大的改變。強烈推薦。</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">最好的學習日語</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">2026年9月29日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="10/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>遠超出預期，真的很驚喜。</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">有趣的假名和漢字初學者應用程式。具有巨大的潛力。</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">2026年9月24日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="11/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>非常漂亮的應用程式。能感受到背後投入了多少熱情。做得真好。</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">令人驚嘆的應用程式和絕對令人難以置信的客戶支援！他們幫助我立即解決了區域定價問題。強烈推薦給所有學日文的人！</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">2026年8月16日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="12/63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>一款能讓人開心學日文的好應用。我很喜歡收集卡片，配色和插畫也特別棒。</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">支持率 1000 他們反應很快。他們有一個錯誤，但很快就修復了，恭喜。非常細心的團隊，值得購買訂閱❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">2026年8月12日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="13/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>漂亮又有創意，真正讓人產生學習慾望。</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">做得很好，卡片很漂亮，很鼓舞人心。</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">2026年7月31日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="14/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>像卡牌遊戲一樣設計，很有意思。能看出開發者很用心，團隊回覆迅速也是巨大的加分。</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">終於有一個有用、有趣的應用程式可以幫助我記住漢字，漂亮！ ！</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">2026年7月25日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="15/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>我很喜歡這款應用。它非常直觀，每張卡都有插畫、發音和例句，還有日文、羅馬字和西班牙文短文。練習設計得很好，免費版也幫了我很多。值得下載。</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">看起來非常好，高品質，非常好，經過深思熟慮的課程和解釋，希望一切都是免費的，但是不，但是很好的應用程序，我可以看到它很快就會變得很大👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">2026年7月24日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="16/63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>這款 App 進步很多。學習平假名、片假名和漢字既快又輕鬆，而且方式非常多。</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">該應用程式對於新學習者來說非常好。在此應用程式中，我們透過收集漢字卡開始學習。我們還可以在這種學習中與其他人競爭。我們也可以選擇一個帳戶並結交朋友。當然，首先你需要記住平假名片假名等字母。您也可以設定一個甲板。如果你想學習，就安裝它，這是一個不錯的應用程序，我喜歡它💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">2026年7月23日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="17/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>試過很多應用後，我終於找到既完美又有趣的那一款。免費版已經很好，訂閱後更是無可匹敵。</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">我使用的是我想先嘗試的基本版本，但製作非常精良。打開信封解鎖卡片的想法很棒，故事部分也很好，語法似乎做得很好，可以連接到n5級等。如果有任何優惠，我肯定會切換到高級版本，但強烈推薦！</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">2026年7月23日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="18/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
-            <p>這是一款真正與眾不同的學習 App。卡牌是核心，測驗和學習方式也設計得很扎實。團隊也一直很樂意回答問題。</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">太棒了！</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">2026年7月18日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="19/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-18">I Love KanjiDon</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">2026年7月16日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="20/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-19">我剛剛安裝了該應用程序，但乍一看，它的結構非常簡單且製作精良，與我嘗試過的許多其他應用程式不同。您可以透過許多不同的練習進行訓練，以提高寫作、理解、記憶等能力。此外，拆包的想法確實很棒，可以讓你立即將圖像與漢字本身聯繫起來。恭喜開發者，繼續走這條路，因為你已經真正創建了一個 gem。</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">2026年6月25日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="21/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-20">漂亮的應用程序，完整並鼓勵您繼續學習，是迄今為止我嘗試過的最好的應用程式。請問，有沒有辦法在練習時不使用圖像作為漢字的背景？否則我會專注於圖像而不是筆畫，謝謝</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">2026年6月21日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="22/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-21">閉上眼睛下載一次應用程序，它既瘋狂又有趣。事實上，您每天都會在裡面一邊玩耍一邊學習。</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">2026年6月21日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="23/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-22">fantastic app that makes a boring thing like learning kanji fun and stimulating, also fantastic is the fact that there is the grammar of all the levels of the jlpt, and lots of dialogues divided by levels, Ivelope that foralogues divided by levels would be the definitive app</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">2026年6月20日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="24/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-23">經過多次嘗試，我終於找到了完美且有趣的應用程式！免費並且已經可以了，但是透過訂閱，它變得無與倫比！</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">2026年6月16日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="25/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-24">該應用程式不只是播放短語，它還會教您</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">2026年6月11日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="26/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-25">俏皮有趣的方法。與友好的團隊社區不和諧，該社區易於訪問並願意接受改進建議。偉大的。</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">2026年5月30日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="27/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-26">學習漢字的好應用程式。它有多種練習模式：寫作、閃存卡、聽力、選擇和我最喜歡的：圖像/表情符號模式。 Kanjidon 快閃記憶體卡採用神奇寶貝/數碼寶貝撲克牌的風格。它們並不像其他閃存卡應用程式那樣無聊。</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">2026年5月28日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="28/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-27">不只精彩</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">2026年3月19日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="29/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-28">自從我發現 KanjiDon 以來，我對漢字的態度已經完全改變了。我對此非常滿意：該應用程式使學習變得流暢、有趣並且最終有效。這是我一直在尋找的可以輕鬆記住漢字的工具。如果您想認真學習日語，這個應用程式將改變遊戲規則。強烈推薦！也因為不久之後你就會意識到你可以克服漢字牆這個學習困難...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">2026年3月18日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="30/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-29">An app different from the others for learning.除了測驗和學習方法結構良好之外，卡片因素也發揮著重要作用。該團隊隨時可以回答任何問題。</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">2026年3月17日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="31/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ 我嘗試過的學習漢字最有趣的應用程式之一。可收集的卡牌概念讓學習變得更有吸引力，PvP 挑戰也增添了很好的競爭元素。這些故事也寫得很好，有助於讓漢字更容易記住。間隔重複效果很好，JLPT 的進展也很清楚。與 Satori Reader 和 Anki 等工具整合會讓它變得更好。總的來說，這是一個製作非常精良的應用程式。</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">2026年3月14日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="32/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-31">我嘗試過很多應用程序，這個應用程式在各個方面都擊敗了它們。
+當您打開另一包包含可以學習的新鮮漢字時，總是令人興奮的。
+各種類型的測驗驗證您對漢字的了解，並且您可以即時回饋您學習新單字的情況。
+對於那些喜歡競爭性學習的人來說，可以在「戰鬥競技場」中看看誰識別漢字的速度更快、更好。
+最重要但並非最後，開發人員非常積極回應並願意接受改進應用程式的建議。
+如果您有任何問題，我們提供快速且有幫助的支援。
+因此，如果您正在尋找一款可以真正學習漢字的應用程序，我想您已經找到了。</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">2026年3月5日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="33/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-32">更新：在最新的更新中，卡片的翻譯得到了糾正，它並不完美，但好多了。更新：該應用程式得到了開發人員的積極支持。支援人員快速回應請求</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">2026年3月5日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="34/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-33">我真的很喜歡這個應用程序，它擁有我需要的應用程式的一切，看起來開發人員確實盡力了。順便說一句，他們在我提出要求的同一天就幫我解決了我的兩個問題，非常感謝你們！</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">2026年3月4日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="35/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-34">這讓我非常驚訝。</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">2026年2月19日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="36/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-35">難以置信，真的</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">2026年2月15日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="37/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-36">漂亮的应用程序！背後真的有很多熱情！幹得好！</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">2026年2月12日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="38/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-37">我認為這是一個很好的應用程序，您可以透過有趣的方式學習日語。我真的很喜歡收集卡片，而且我真的很欣賞它們的顏色和設計</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">2026年1月25日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="39/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-38">我非常喜歡這個應用程式。如果訂閱價格低一點，我會買訂閱。如果年費低一點我就可以買。或者如果終身選項的價格低於年費，我對其他一切都很滿意。</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">2026年1月25日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="40/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-39">一款精美的應用程序，具有創新和有趣的想法來刺激學習。</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">2026年1月23日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="41/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-40">我在抖音上發現了這個應用程式並立即下載了它。我已經使用它幾週了（我現在訂閱了），我喜歡它，這正是我作為日語初學者所尋找的。另外，支援非常好！我正在以一種非常適合我的方式學習漢字！強烈推薦</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">2026年1月23日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="42/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-41">精彩的應用程式！你們能為 yi、ye、wi、wu 和 we 添加假名嗎？</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">2026年1月19日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="43/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-42">有趣的應用程式。紙牌遊戲的銳化。看得出來開發商正在努力。這對於與開發團隊的快速溝通來說是一個巨大的優勢。</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">2026年1月15日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="44/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-43">目前為止非常精緻、有趣、實用！</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">2026年1月12日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="45/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-44">我喜歡這個應用程式並且每天都使用它。  這個基於貓頭鷹的應用程式已經變得非常糟糕，我不得不停止使用它，但我仍然想要一些東西來幫助我練習和學習一些日語。  Kanjidon 是一個很棒的工具，可以幫助您學習識別不同的漢字。
+
+請繼續努力，不要犯貓頭鷹的錯誤！</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">2025年12月18日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="46/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-45">任何嘗試過學習漢字的人都會知道它是多麼乏味和複雜。 Kanjidon's approach is completely different. It combines play and learning, brilliant!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">2025年12月1日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="47/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-46">我總是透過玩來學習，所以我非常欣賞該應用程式的風格！在學習結束後繼續練習日語也非常有用！ 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">2025年11月20日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="48/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-47">真的很簡單又有趣的應用程式！它有幾個有趣的部分，有些甚至有點隱藏，等待被發現，以保持自己的訓練並學習新的漢字！它只會變得更好👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">2025年11月19日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="49/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-48">終於有一款架構清楚的 App 了！用起來有趣，又能幫助記憶！5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">2025年11月17日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="50/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-49">非常棒的應用程序，適合學習/複習各個級別的日語。簡單、直覺且完整。</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">2025年11月14日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="51/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-50">非常適合想要培訓和學習日語的人的應用程序，簡單、直觀且非常有趣</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">2025年11月13日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="52/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-51">很有用</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">2025年11月10日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="53/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-52">真的很有用，我學習了很多漢字並且玩得很開心！沒有廣告，這在應用程式中很少見，現在每個人都有，真的很棒</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">2025年10月31日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="54/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-53">我喜歡這個應用程式。它非常直觀，這樣學習起來更容易（每張卡片都有圖片、發音和例句）。它還提供迷你讀物（您可以看到日語、羅馬字和西班牙語）。如果您想快速學習並且具有視覺能力，那麼這非常有用。你的練習練習非常好。我有免費版本，它對我幫助很大。值得下載。 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">2025年10月26日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="55/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-54">平台改進了，很好，簡單易學，速度快，還有很多學習平假名、片假名和漢字的方法。</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">2025年10月24日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="56/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-55">非常酷，我學日文更快</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">2025年10月17日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="57/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-56">一個非常有用的學習漢字的應用程序</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">2025年10月5日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="58/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-57">該應用程式非常好，並且更適合在享受樂趣的同時學習，最好讓玩家與玩家對抗，就像有點皇家衝突一樣，但要小心，它比其他遊戲有更高的質量，可能有負面的一面，但目前我還沒有看到，但這個遊戲非常適合玩得開心，如果你喜歡打開阿爾法包，比如一些神奇寶貝卡或我真的建議你喜歡的東西，你會發現你喜歡的東西</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">2025年9月9日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="59/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-58">好</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">2025年9月5日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="60/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-59">精彩的應用程式！這樣學習起來既簡單又有趣，收集卡片就像遊戲一樣刺激你，測驗也對你有很大幫助！</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">2025年9月4日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="61/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-60">這個應用程式的漢字學習野獸...收集卡片，粉碎測驗並像專業人士一樣升級，完成有趣的任務，沒有廢話。非常適合日本書呆子。這個應用程式是學習漢字的最佳方式，沒有其他應用程式的無聊廢話</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">2025年9月1日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="評論" aria-label="62/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-61">資訊豐富且易於使用的應用程式。好評！ 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">2025年8月31日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="評論" aria-label="63/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 星滿分 5 星</span></div>
+            <p id="review-text-62">終於有一個有趣的學習日語漢字的應用程式了...我一直覺得應用程式很無聊且令人失望，但最後這裡有一個豐富多彩且有趣的應用程式。然後測驗就非常有針對性並且真正有效。恭喜你</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">2025年7月15日</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="閱讀完整評論" data-collapse-label="折疊評論" data-expand-label="閱讀完整評論"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="上一則評價"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current}/{total}">1/18</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current}/{total}">1/63</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="下一則評價"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>返回最新評論</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon，返回頂端"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

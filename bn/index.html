@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"bn","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/bn/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"কানজিকে সংগ্রহযোগ্য কার্ডে বদলে দাও। JLPT N5 থেকে N1 পর্যন্ত কুইজ, গল্প, যুদ্ধ ও বিরতি দিয়ে পুনরাবৃত্তি। পদ্ধতি সিরিয়াস। অ্যাপটা অতটা নয়।","inLanguage":"bn","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">বিনামূল্যে ডাউনলোড করো</a>
           <p>ক্রেডিট কার্ড লাগবে না। বিজ্ঞাপন নেই।<br>শুধু তুমি আর তোমার সংগ্রহের প্রথম কানজি।</p>
         </div>
+
+        <div class="hero-proof" aria-label="সংখ্যায় Kanjidon">
+          <span><strong>৩৫,০০০</strong> ডাউনলোড</span>
+          <span><strong>৬,০০০+</strong> কার্ড</span>
+          <span><strong>১৬</strong> ধরনের কুইজ</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="স্মার্টফোনে Kanjidon">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="JLPT N5 কার্ড প্যাক" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="সংখ্যায় Kanjidon">
-        <span><strong>৩৩,০০০+</strong> ডাউনলোড</span>
-        <span><strong>৬,০০০+</strong> কার্ড</span>
-        <span><strong>১৬</strong> ধরনের কুইজ</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon পাঁচ তারকা উদ্‌যাপন করছে" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="Kanjidon ব্যবহারকারীদের পাঁচ-তারকা রিভিউ">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="ক্যারোসেল" data-review-carousel aria-label="Kanjidon ব্যবহারকারীদের পাঁচ-তারকা রিভিউ">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 1" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>অবশেষে ভালোভাবে তৈরি একটি অ্যাপ। মজার এবং মনে রাখার জন্য সত্যিই কার্যকর।</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">জাপানি ভাষায় শুরু করার জন্য চমৎকার অ্যাপ</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">১০ নভেম্বর, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 2" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>এই অ্যাপটা আমার খুব পছন্দ এবং প্রতিদিন ব্যবহার করি। কানজি চিনতে শেখার জন্য Kanjidon দারুণ একটি টুল।</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">নমস্কার! আকর্ষণীয় আবেদন. আমি অনুশীলন, গল্প এবং উপাদান উপস্থাপনা পছন্দ. সফল উন্নয়ন!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">১ নভেম্বর, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 3" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>গেমের মতো কার্ড সংগ্রহ করলে আগ্রহ থাকে, আর কুইজগুলো অনেক সাহায্য করে।</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">আবেদন বিস্ময়কর! আমি অনেকক্ষণ খোঁজাখুঁজি করেছিলাম, কিন্তু এত ভালো একটা খুঁজে পাইনি, সেখানে হয় বেতনভোগী বা অ-কাজ নেই। এখানে তারা সবকিছু চিবাবে এবং আপনার মুখের মধ্যে স্টাফ করবে। কাঞ্জি, হিরাগানা, কাতাকানা, ওনিওমি এবং কুনিওমি অনুশীলন করা হয়। ডাউনলোড করুন, আপনি এটি অনুশোচনা করবেন না!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">২৮ অক্টোবর, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 4" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>নতুনদের জন্য অ্যাপটি দারুণ। কানজি কার্ড সংগ্রহ করতে করতে শেখা যায়, অন্যদের সঙ্গে প্রতিযোগিতা করা যায়, প্রোফাইল তৈরি করা যায়, নতুন বন্ধু পাওয়া যায় এবং নিজের ডেকও সাজানো যায়। আগে হিরাগানা ও কাতাকানা শিখে নিলে ভালো। শিখতে চাইলে ইনস্টল করুন, আমার খুব ভালো লেগেছে।</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">আমি 5 তারা দিই কারণ, আমার মতে, এটি খুব ভালভাবে নির্মিত। আপনার পকেটে এমন একজন সঙ্গী থাকলে আপনি দ্রুত কাঞ্জি শিখতে পারেন!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">২২ অক্টোবর, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 5" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>Kanjidon আমার ভীষণ পছন্দ।</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">এটা শিখতে মজা. একটি খেলার মত আপনি আরো অভিজ্ঞতা পয়েন্ট পেতে.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">১০ অক্টোবর, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 6" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>অ্যাপটি ইনস্টল করেই প্রথম দেখায় মুগ্ধ হয়েছি: গঠন সহজ ও সুচিন্তিত, আর লেখা, বোঝা ও স্মৃতিশক্তি বাড়ানোর জন্য আছে নানা অনুশীলন। প্যাক খোলার ধারণাটি অসাধারণ, ছবির সঙ্গে কানজির যোগসূত্র সঙ্গে সঙ্গেই তৈরি হয়। ডেভেলপাররা সত্যিই দারুণ কিছু বানিয়েছেন।</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">আমি এই মুহূর্তে সত্যিই এটা পছন্দ করছি :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">৯ অক্টোবর, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 7" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>খেলার ছলে শেখার মজার পদ্ধতি। Discord কমিউনিটি বন্ধুসুলভ, আর দলটি সহজে যোগাযোগযোগ্য ও পরামর্শ গ্রহণে আগ্রহী। অসাধারণ।</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">আমি এইমাত্র এই অ্যাপটি ইন্সটল করেছি - কাঞ্জি মুখস্থ করা এবং ব্যাকরণ অনুশীলন করা উভয়ের জন্যই এটি দেখতে সুন্দর এবং দরকারী!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">৬ অক্টোবর, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 8" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>কানজি শেখার চমৎকার অ্যাপ। লেখা, ফ্ল্যাশকার্ড, শোনা, বহুনির্বাচনী প্রশ্ন আর আমার প্রিয় ছবি/ইমোজি মোড, সবই আছে। Kanjidon-এর কার্ডগুলো সত্যিকারের সংগ্রহযোগ্য কার্ডের মতো; একেবারেই একঘেয়ে নয়।</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">খুব সুন্দর এবং খুব দরকারী!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">২ অক্টোবর, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 9" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>Kanjidon খুঁজে পাওয়ার পর কানজি শেখার পদ্ধতি পুরোপুরি বদলে গেছে, আরও ভালো হয়েছে। শেখা এখন সাবলীল, আনন্দদায়ক এবং সত্যিই কার্যকর। আমি ঠিক এমন একটি টুলই খুঁজছিলাম। জাপানি গুরুত্ব দিয়ে শিখতে চাইলে এই অ্যাপটি সত্যিই বড় পরিবর্তন আনে। আন্তরিকভাবে সুপারিশ করছি।</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">জাপানি শেখার সেরা</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">২৯ সেপ্টেম্বর, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 10" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>অ্যাপটি আমাকে দারুণভাবে চমকে দিয়েছে।</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">কানা এবং কাঞ্জির জন্য মজার শিক্ষানবিস অ্যাপ। বিপুল পরিমাণ সম্ভাবনা রয়েছে।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">২৪ সেপ্টেম্বর, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 11" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>অসাধারণ সুন্দর অ্যাপ। এর পেছনের ভালোবাসা ও পরিশ্রম স্পষ্ট বোঝা যায়। দারুণ কাজ।</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">আশ্চর্যজনক অ্যাপ্লিকেশন এবং একেবারে অবিশ্বাস্য গ্রাহক সমর্থন! তারা আমাকে একটি আঞ্চলিক মূল্য সমস্যা অবিলম্বে সমাধান করতে সাহায্য করেছে। জাপানি ভাষা শেখার জন্য অত্যন্ত সুপারিশ!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">১৬ আগস্ট, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 12" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>মজা করে জাপানি শেখার জন্য চমৎকার অ্যাপ। কার্ড সংগ্রহ করতে খুব ভালো লাগে, আর রং ও ছবিগুলো সত্যিই সুন্দর।</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">সাপোর্ট রেটিং 1000 তারা দ্রুত সাড়া দেয়। তাদের একটি বাগ ছিল কিন্তু তারা দ্রুত এটি ঠিক করেছে, অভিনন্দন। খুব মনোযোগী দল, এটি একটি সাবস্ক্রিপশন কেনার যোগ্য❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">১২ আগস্ট, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 13" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>নতুন ও মজার ধারণার সুন্দর একটি অ্যাপ, যা সত্যিই শেখার আগ্রহ বাড়ায়।</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">খুব ভাল কাজ, সুন্দর কার্ড এবং অনুপ্রেরণামূলক.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">৩১ জুলাই, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 14" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>কার্ড গেমের আদলে বানানো আকর্ষণীয় অ্যাপ। ডেভেলপারদের পরিশ্রম চোখে পড়ে, আর দলের দ্রুত উত্তর দেওয়া বড় সুবিধা।</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">অবশেষে একটি দরকারী, মজার অ্যাপ যা আমাকে কাঞ্জি মনে রাখতে সাহায্য করে, সুন্দর!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">২৫ জুলাই, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 15" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>অ্যাপটি আমার খুব পছন্দ। এটি ভীষণ দৃশ্যনির্ভর, তাই শেখা সহজ: প্রতিটি কার্ডে ছবি, উচ্চারণ ও উদাহরণ বাক্য আছে। জাপানি, রোমাজি ও স্প্যানিশে ছোট পাঠও রয়েছে। অনুশীলনগুলো চমৎকার, আর বিনামূল্যের সংস্করণটিও আমাকে অনেক সাহায্য করছে। ডাউনলোড করা সার্থক।</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">খুব সুন্দর, উচ্চ মানের, খুব ভাল এবং চিন্তাভাবনামূলক পাঠ এবং ব্যাখ্যা করা মনে হচ্ছে, আশা করি এটি সব বিনামূল্যে ছিল কিন্তু নাহহহ কিন্তু ভাল অ্যাপগুলি আমি দেখতে পাব যে এটি শীঘ্রই বড় হবে 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">২৪ জুলাই, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 16" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>অ্যাপটি অনেক উন্নত হয়েছে। হিরাগানা, কাতাকানা ও কানজি সহজে, দ্রুত এবং নানা উপায়ে শেখা যায়।</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">অ্যাপ্লিকেশনটি নতুন শিক্ষার্থীদের জন্য খুবই ভালো। এই অ্যাপ্লিকেশনে, আমরা কাঞ্জি কার্ড সংগ্রহ করে শেখা শুরু করি। এই শিক্ষায় আমরা অন্যদের সাথে প্রতিযোগিতাও করতে পারি। আমরা একটি অ্যাকাউন্ট চয়ন করতে এবং বন্ধু করতে পারি। অবশ্যই, প্রথমে আপনাকে হিরাগানা কাতাকানার মতো বর্ণমালা মুখস্ত করতে হবে। আপনি একটি ডেক সেট আপ করতে পারেন। আপনি যদি শিখতে চান, এটি ইনস্টল করুন, এটি একটি চমৎকার অ্যাপ্লিকেশন, আমি এটি পছন্দ করেছি💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">২৩ জুলাই, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 17" data-review-tone="2" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>অনেক কিছু চেষ্টা করার পর অবশেষে নিখুঁত ও মজার অ্যাপটি পেলাম। বিনামূল্যের সংস্করণই দারুণ; সাবস্ক্রিপশন নিলে এটি অপ্রতিদ্বন্দ্বী।</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">আমি মৌলিক সংস্করণের সাথে আছি যা আমি প্রথমে চেষ্টা করতে চেয়েছিলাম, কিন্তু সত্যিই ভালভাবে তৈরি। কার্ডগুলি আনলক করার জন্য খামগুলি খোলার ধারণাটি দুর্দান্ত, গল্পের অংশটিও খুব সুন্দর এবং ব্যাকরণটি ভালভাবে সম্পন্ন বলে মনে হচ্ছে, লেভেল n5 ইত্যাদির সাথে সংযুক্ত। যদি কোনও অফার থাকে তবে আমি অবশ্যই প্রিমিয়াম সংস্করণে স্যুইচ করব তবে অত্যন্ত প্রস্তাবিত!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">২৩ জুলাই, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 18" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
-            <p>অন্য রকম একটি শেখার অ্যাপ। কার্ডগুলো গুরুত্বপূর্ণ ভূমিকা রাখে, আর কুইজ ও শেখার পদ্ধতি সুন্দরভাবে সাজানো। কোনো প্রশ্ন থাকলে দলটিও সব সময় উত্তর দেয়।</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">দারুণ!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">১৮ জুলাই, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 19" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-18">আমি কানজিডনকে ভালোবাসি</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">১৬ জুলাই, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 20" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-19">আমি এইমাত্র অ্যাপ্লিকেশনটি ইনস্টল করেছি, তবে প্রথম নজরে এটির একটি সত্যই সহজ এবং ভালভাবে তৈরি কাঠামো রয়েছে যা আমি চেষ্টা করেছি অন্য অনেকের থেকে আলাদা। লেখা, বোধগম্যতা, স্মৃতিশক্তি এবং আরও অনেক কিছু উন্নত করার জন্য আপনি বিভিন্ন ব্যায়ামের সাথে প্রশিক্ষণ দিতে পারেন। তদ্ব্যতীত, আনপ্যাক করার ধারণাটি সত্যিই উজ্জ্বল এবং আপনাকে অবিলম্বে কাঞ্জির সাথে একটি চিত্র যুক্ত করতে দেয়। ডেভেলপারদের অভিনন্দন, এই পথে চালিয়ে যান কারণ আপনি সত্যিই একটি রত্ন তৈরি করেছেন।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">২৫ জুন, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 21" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-20">সুন্দর অ্যাপ, সম্পূর্ণ এবং আপনাকে অধ্যয়ন চালিয়ে যেতে উত্সাহিত করে, এখন পর্যন্ত আমি চেষ্টা করেছি সেরা। প্রশ্ন, ব্যায়ামের সময় কাঞ্জির ব্যাকগ্রাউন্ড হিসেবে ইমেজ না থাকার উপায় আছে কি? অন্যথায় আমি চিত্রের উপর ফোকাস করি এবং স্ট্রোকের উপর নয়, ধন্যবাদ</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">২১ জুন, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 22" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-21">একবার চোখ বন্ধ করে অ্যাপটি ডাউনলোড করুন এবং এটি পাগল এবং মজার। আসলে, একই সাথে খেলতে এবং শেখার জন্য আপনাকে ছাড়া একটি দিন যায় না।</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">২১ জুন, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 23" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-22">চমত্কার অ্যাপ যা কাঞ্জি শেখার মতো বিরক্তিকর জিনিসকে মজাদার এবং উদ্দীপক করে তোলে, এটিও চমত্কার হল যে jlpt-এর সমস্ত স্তরের ব্যাকরণ রয়েছে, এবং অনেকগুলি সংলাপ স্তর দ্বারা বিভক্ত, আমি আশা করি যে স্তরগুলির জন্য N3, N2 এবং N1 আরও সংলাপ যুক্ত করা হবে, এটি হবে চূড়ান্ত অ্যাপ</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">২০ জুন, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 24" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-23">অনেক চেষ্টার পর অবশেষে আমি নিখুঁত এবং মজার অ্যাপ খুঁজে পেয়েছি!!! বিনামূল্যে এবং ইতিমধ্যে ঠিক আছে কিন্তু একটি সাবস্ক্রিপশন সঙ্গে এটি অপরাজেয় হয়ে ওঠে!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">১৬ জুন, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 25" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-24">অ্যাপটি শুধু বাক্যাংশই চালায় না, এটি আপনাকে শেখায়</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">১১ জুন, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 26" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-25">কৌতুকপূর্ণ এবং মজার পদ্ধতি। একটি বন্ধুত্বপূর্ণ এবং দলগত সম্প্রদায়ের সাথে বিরোধিতা করুন যা অ্যাক্সেসযোগ্য এবং উন্নতির জন্য পরামর্শের জন্য উন্মুক্ত। দারুণ।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">৩০ মে, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 27" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-26">কাঞ্জি শেখার জন্য দারুণ অ্যাপ। সেগুলি অনুশীলন করার জন্য এটিতে বেশ কয়েকটি মোড রয়েছে: লেখা, ফ্ল্যাশ কার্ড, শোনা, পছন্দ এবং আমার প্রিয়: চিত্র/ইমোজি মোড। কানজিডন ফ্ল্যাশ কার্ডগুলি পোকেমন/ডিজিমন প্লেয়িং কার্ডের স্টাইলে। এগুলি অন্যান্য ফ্ল্যাশ কার্ড অ্যাপগুলির মতো বিরক্তিকর নয়।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">২৮ মে, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 28" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-27">বিস্ময়কর চেয়েও বেশি</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">১৯ মার্চ, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 29" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-28">যেহেতু আমি কাঞ্জিডন আবিষ্কার করেছি, কাঞ্জির প্রতি আমার দৃষ্টিভঙ্গি সম্পূর্ণরূপে পরিবর্তিত হয়েছে। আমি এতে খুব খুশি: অ্যাপটি শেখার তরল, মজাদার এবং অবশেষে কার্যকরী করে তোলে। এটি সেই টুল যা আমি অনায়াসে কাঞ্জি মুখস্থ করার জন্য খুঁজছিলাম। আপনি যদি সিরিয়াসলি জাপানি ভাষা শিখতে চান তবে এই অ্যাপটি একটি গেম চেঞ্জার। অত্যন্ত প্রস্তাবিত! এছাড়াও কারণ অল্প সময়ের পরে আপনি বুঝতে পারবেন যে আপনি শেখার অসুবিধা হিসাবে কাঞ্জি প্রাচীরকে অতিক্রম করতে পারেন...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">১৮ মার্চ, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 30" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-29">শেখার জন্য অন্যদের থেকে আলাদা একটি অ্যাপ। কার্ড ফ্যাক্টর একটি গুরুত্বপূর্ণ ভূমিকা পালন করে, এর পাশাপাশি কুইজ এবং শেখার পদ্ধতিটি সুগঠিত। যেকোন প্রশ্নের উত্তর দেওয়ার জন্য দল সর্বদা উপলব্ধ।</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">১৭ মার্চ, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 31" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ কাঞ্জি শেখার জন্য আমি চেষ্টা করেছি সবচেয়ে আকর্ষণীয় অ্যাপগুলির মধ্যে একটি। সংগ্রহযোগ্য কার্ডের ধারণা অধ্যয়নকে আরও আকর্ষণীয় করে তোলে এবং PvP চ্যালেঞ্জগুলি একটি চমৎকার প্রতিযোগিতামূলক উপাদান যোগ করে। গল্পগুলিও ভাল লেখা এবং কাঞ্জি সহজে মনে রাখতে সাহায্য করে। ব্যবধানে পুনরাবৃত্তি ভাল কাজ করে এবং JLPT অগ্রগতি স্পষ্ট। Satori Reader এবং Anki-এর মতো টুলগুলির সাথে একীকরণ এটিকে আরও ভাল করে তুলবে। সামগ্রিকভাবে, একটি খুব ভালভাবে তৈরি অ্যাপ।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">১৪ মার্চ, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 32" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-31">আমি অনেক অ্যাপ চেষ্টা করেছি এবং এটি প্রতিটি দিক থেকে তাদের মারছে।
+আপনি যখন শিখতে পারেন এমন কাঞ্জির তাজা সেট সহ আপনি অন্য একটি প্যাক খুললে এটি সর্বদা উত্তেজনাপূর্ণ।
+কাঞ্জি সম্পর্কে আপনার জ্ঞান যাচাই করে বিভিন্ন ধরনের কুইজ এবং আপনি কতটা ভালো নতুন শব্দ শিখেছেন তা তাৎক্ষণিক প্রতিক্রিয়া আছে।
+যারা প্রতিযোগিতামূলক শিক্ষা পছন্দ করেন তাদের জন্য রয়েছে ব্যাটল এরিনা যেখানে আপনি কাঞ্জি চিনতে দ্রুত এবং ভালো কে তা পরীক্ষা করতে পারেন।
+অন্তত কিন্তু শেষ নয়, ডেভেলপাররা খুবই প্রতিক্রিয়াশীল এবং অ্যাপের উন্নতির জন্য পরামর্শের জন্য উন্মুক্ত।
+এবং যদি আপনার কোন সমস্যা থাকে, তাহলে সমর্থন দ্রুত এবং সহায়ক।
+তাই আপনি যদি এমন অ্যাপটি খুঁজছেন যেখানে আপনি সত্যিই কাঞ্জি শিখতে পারেন, আমি মনে করি আপনি এটি খুঁজে পেয়েছেন।</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">৫ মার্চ, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 33" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-32">আপডেট: সর্বশেষ আপডেটে কার্ডগুলির অনুবাদ সংশোধন করা হয়েছিল, এটি নিখুঁত ছিল না, তবে আরও ভাল। Upd: অ্যাপ্লিকেশনটি সক্রিয়ভাবে বিকাশকারীদের দ্বারা সমর্থিত। সমর্থন অনুরোধে দ্রুত সাড়া দেয়</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">৫ মার্চ, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 34" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-33">আমি সত্যিই এই অ্যাপটি পছন্দ করি, এই ধরনের একটি অ্যাপ্লিকেশন থেকে আমার যা প্রয়োজন তার সবকিছুই এতে রয়েছে, দেখে মনে হচ্ছে ডেভেলপাররা তাদের সেরাটা করেছেন। যাইহোক, তারা আমাকে আমার দুটি সমস্যা সমাধান করতে সাহায্য করেছিল যেদিন আমি এটি চেয়েছিলাম, আপনাকে অনেক ধন্যবাদ!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">৪ মার্চ, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 35" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-34">এটা আমাকে খুব ইতিবাচকভাবে অবাক করেছে।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">১৯ ফেব্রুয়ারি, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 36" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-35">অবিশ্বাস্য, সত্যিই</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">১৫ ফেব্রুয়ারি, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 37" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-36">সুন্দর অ্যাপ! এর পিছনে সত্যিই অনেক আবেগ আছে! ভালো হয়েছে!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">১২ ফেব্রুয়ারি, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 38" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-37">আমি মনে করি এটি একটি চমৎকার অ্যাপ যেখানে আপনি মজাদার উপায়ে জাপানি ভাষা শিখতে পারেন। আমি সত্যিই কার্ড সংগ্রহ করতে পছন্দ করি এবং আমি সত্যিই রঙ এবং ডিজাইনের প্রশংসা করি</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">২৫ জানুয়ারি, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 39" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-38">আমি অ্যাপ্লিকেশনটি খুব পছন্দ করেছি। সাবস্ক্রিপশনের দাম একটু কম হলে সাবস্ক্রিপশন কিনতাম। বার্ষিক ফি কম হলে কিনতে পারতাম। অথবা যদি আজীবন বিকল্পের মূল্য বার্ষিক ফি থেকে কম হয়, আমি অন্য সব কিছুতে সন্তুষ্ট।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">২৫ জানুয়ারি, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 40" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-39">শেখার জন্য উদ্দীপিত একটি উদ্ভাবনী এবং মজাদার ধারণা সহ একটি সুন্দর অ্যাপ।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">২৩ জানুয়ারি, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 41" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-40">আমি টিকটকে অ্যাপটি আবিষ্কার করেছি এবং অবিলম্বে এটি ডাউনলোড করেছি। আমি কয়েক সপ্তাহ ধরে এটি ব্যবহার করছি (আমি এখন সাবস্ক্রাইব করেছি) এবং আমি এটি পছন্দ করি, এটিই আমি একজন শিক্ষানবিস জাপানী শিক্ষার্থী হিসাবে খুঁজছিলাম। প্লাস সমর্থন সুপার চমৎকার ছিল! আমি একটি আকর্ষক উপায়ে কাঞ্জি শিখছি যা সত্যিই আমার জন্য কাজ করে! অত্যন্ত বাঞ্ছনীয়</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">২৩ জানুয়ারি, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 42" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-41">বিস্ময়কর অ্যাপ! আপনি কি yi, ye, wi, wu এবং we এর জন্য কানাস যোগ করতে পারেন?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">১৯ জানুয়ারি, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 43" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-42">আকর্ষণীয় আবেদন. একটি কার্ড খেলার জন্য শার্পনিং। এটা স্পষ্ট যে বিকাশকারীরা চেষ্টা করছে। এবং উন্নয়ন দলের সাথে দ্রুত যোগাযোগের জন্য একটি বিশাল প্লাস।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">১৫ জানুয়ারি, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 44" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-43">এখন পর্যন্ত খুব পরিমার্জিত, আকর্ষণীয় এবং ব্যবহারিক!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">১২ জানুয়ারি, ২০২৬</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 45" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-44">আমি এই অ্যাপটি পছন্দ করি এবং আমি এটি প্রতিদিন ব্যবহার করি।  পেঁচা-ভিত্তিক অ্যাপটি এতটাই ভয়ানক হয়ে গিয়েছিল যে আমাকে এটি ব্যবহার করা বন্ধ করতে হয়েছিল, কিন্তু আমি এখনও কিছু চাইছিলাম যাতে আমাকে অনুশীলন করতে এবং কিছু জাপানি শিখতে সাহায্য করে।  কানজিডন আপনাকে বিভিন্ন কাঞ্জি চিনতে শিখতে সাহায্য করার জন্য একটি চমৎকার টুল।
+
+দয়া করে ভাল কাজ চালিয়ে যান, পেঁচার ভুল করবেন না!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">১৮ ডিসেম্বর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 46" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-45">যে কেউ কাঞ্জি অধ্যয়ন করার জন্য তাদের হাত চেষ্টা করেছেন তারা জানতে পারবেন এটি কতটা ক্লান্তিকর এবং জটিল। কানজিডনের পদ্ধতি সম্পূর্ণ ভিন্ন। এটা খেলা এবং শেখার সমন্বয়, উজ্জ্বল!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">১ ডিসেম্বর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 47" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-46">আমি সবসময় খেলার মাধ্যমে শিখেছি, তাই আমি সত্যিই অ্যাপটির শৈলীর প্রশংসা করি! এছাড়াও অধ্যয়ন অধিবেশন শেষে জাপানি অনুশীলন চালিয়ে যেতে খুব দরকারী! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">২০ নভেম্বর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 48" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-47">সত্যিই সহজ এবং মজার অ্যাপ! এটিতে বেশ কয়েকটি আকর্ষণীয় বিভাগ রয়েছে, কিছু এমনকি কিছুটা লুকানো এবং আবিষ্কারের অপেক্ষায়, নিজেকে প্রশিক্ষিত রাখতে এবং নতুন কাঞ্জি শিখতে! এটা শুধুমাত্র ভাল পেতে পারেন 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">১৯ নভেম্বর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 49" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-48">অবশেষে একটি ভাল কাঠামোগত অ্যাপ্লিকেশন! মজা এবং মুখস্থ জন্য দরকারী! 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">১৭ নভেম্বর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 50" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-49">সমস্ত স্তরের জাপানি শেখার/সংশোধনের জন্য দুর্দান্ত অ্যাপ। সহজ, স্বজ্ঞাত এবং সম্পূর্ণ।</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">১৪ নভেম্বর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 51" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-50">যারা জাপানি ভাষা, সহজ, স্বজ্ঞাত এবং খুব মজার প্রশিক্ষণ ও অধ্যয়ন করতে চান তাদের জন্য চমৎকার অ্যাপ</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">১৩ নভেম্বর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 52" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-51">বেশ দরকারী</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">১০ নভেম্বর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 53" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-52">সত্যিই দরকারী, আমি অনেক কাঞ্জি শিখছি এবং অনেক মজা করছি! কোনও বিজ্ঞাপন নেই, এবং এটি অ্যাপের মধ্যে একটি বিরল জিনিস, প্রত্যেকের কাছেই এখন রয়েছে, সত্যিই দুর্দান্ত৷</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">৩১ অক্টোবর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 54" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-53">আমি অ্যাপটি ভালোবাসি। এটি খুবই চাক্ষুষ এবং এইভাবে শেখা সহজ (প্রতিটি কার্ডে ছবি, তার উচ্চারণ এবং একটি উদাহরণ বাক্য রয়েছে)। এটিতে মিনি রিডিংও রয়েছে (আপনি রোমাজি এবং স্প্যানিশ ভাষায় জাপানি লেখা দেখতে পারেন)। খুব দরকারী যদি আপনি দ্রুত শিখতে চান এবং চাক্ষুষ হয়. আপনার অনুশীলন ব্যায়াম খুব ভাল. আমার কাছে বিনামূল্যের সংস্করণ আছে এবং এটি আমাকে অনেক সাহায্য করছে। এটা ডাউনলোড করা মূল্য. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">২৬ অক্টোবর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 55" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-54">প্ল্যাটফর্মটি উন্নত, এটি ভাল, এটি শেখা সহজ, দ্রুত এবং এতে হিরাগানা, কাতাকানা এবং কাঞ্জি শেখার অনেক উপায় রয়েছে।</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">২৪ অক্টোবর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 56" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-55">এটা খুব ভালো আমি দ্রুত জাপানি শিখি</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">১৭ অক্টোবর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 57" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-56">কাঞ্জি শেখার জন্য একটি খুব দরকারী অ্যাপ্লিকেশন</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">৫ অক্টোবর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 58" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-57">অ্যাপ্লিকেশনটি খুব সুন্দর এবং মজা করার সময় শেখার জন্য অনেক ভাল এটি খেলোয়াড়দের বিরুদ্ধে খেলোয়াড়দের বিরুদ্ধে কিছুটা সংঘর্ষ রয়্যালের মতো করা ভাল তবে সতর্ক থাকুন এটির অন্যান্য গেমের তুলনায় অনেক বেশি গুণমান রয়েছে সম্ভবত নেতিবাচক দিক রয়েছে তবে এই মুহুর্তের জন্য আমি দেখতে পাচ্ছি না তবে মজা করার জন্য এই গেমটি খুব সুন্দর এবং আপনি যদি কিছুটা পোকেমন কার্ডের মতো আলফা প্যাকগুলি খুলতে চান তবে আমি আপনাকে পরামর্শ দেব যে আপনি আরও মজা পাবেন</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">৯ সেপ্টেম্বর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 59" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-58">ভাল</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">৫ সেপ্টেম্বর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 60" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-59">বিস্ময়কর অ্যাপ! এইভাবে শেখা সহজ এবং মজাদার, কার্ড সংগ্রহ করা যেন এটি একটি গেম আপনাকে উদ্দীপিত করে এবং কুইজগুলিও আপনাকে অনেক সাহায্য করে!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">৪ সেপ্টেম্বর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 61" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-60">এই অ্যাপের কাঞ্জি লার্নিং বিস্ট... কার্ড সংগ্রহ করুন, কুইজ গুলি করুন এবং একজন পেশাদারের মতো লেভেল আপ করুন, মজার মিশন এবং বিএস ছাড়াই। জাপান nerds জন্য পারফেক্ট. এই অ্যাপটি অন্যান্য অ্যাপের বিরক্তিকর বাজে কথা ছাড়া কাঞ্জি শেখার সর্বোত্তম উপায়</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">১ সেপ্টেম্বর, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 62" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-61">খুব তথ্যপূর্ণ এবং ব্যবহার করা সহজ অ্যাপ্লিকেশন. অভিনন্দন ! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">৩১ আগস্ট, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="পর্যালোচনা" aria-label="63-এর মধ্যে 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">৫-এর মধ্যে ৫ তারা</span></div>
+            <p id="review-text-62">অবশেষে জাপানি কাঞ্জি শেখার জন্য একটি মজার অ্যাপ... আমি সবসময় বিরক্তিকর এবং হতাশাজনক অ্যাপ খুঁজে পেয়েছি কিন্তু অবশেষে এখানে একটি রঙিন এবং কৌতুকপূর্ণ অ্যাপ রয়েছে। তারপর কুইজগুলি সুপার টার্গেটেড এবং সত্যিকারের কার্যকর। অভিনন্দন</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">১৫ জুলাই, ২০২৫</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="সম্পূর্ণ পর্যালোচনা পড়ুন" data-collapse-label="পর্যালোচনাটি সঙ্কুচিত করুন" data-expand-label="সম্পূর্ণ পর্যালোচনা পড়ুন"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="আগের রিভিউ"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{total}-এর মধ্যে {current}">18-এর মধ্যে 1</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{total}-এর মধ্যে {current}">63-এর মধ্যে 1</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="পরের রিভিউ"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>সর্বশেষ পর্যালোচনায় ফিরে যান</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon, ওপরে ফিরে যাও"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

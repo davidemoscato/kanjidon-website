@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"hu","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/hu/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"Változtasd a kanjikat gyűjthető kártyákká. Kvízek, történetek, csaták és ütemezett ismétlés JLPT N5-től N1-ig. A módszer komoly. Az app kevésbé.","inLanguage":"hu","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">Ingyenes letöltés</a>
           <p>Nincs bankkártya. Nincs reklám.<br>Csak te és a gyűjteményed első kanjija.</p>
         </div>
+
+        <div class="hero-proof" aria-label="A Kanjidon számokban">
+          <span><strong>35 000</strong> letöltés</span>
+          <span><strong>6 000+</strong> kártya</span>
+          <span><strong>16</strong> kvíztípus</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="A Kanjidon egy okostelefonon">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="JLPT N5 kártyacsomag" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="A Kanjidon számokban">
-        <span><strong>33 000+</strong> letöltés</span>
-        <span><strong>6 000+</strong> kártya</span>
-        <span><strong>16</strong> kvíztípus</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon öt csillagot ünnepel" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="Ötcsillagos értékelések Kanjidon-felhasználóktól">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="körhinta" data-review-carousel aria-label="Ötcsillagos értékelések Kanjidon-felhasználóktól">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="1/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Végre egy igazán jól felépített alkalmazás. Szórakoztató, és tényleg segít a memorizálásban.</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">szép alkalmazás japánul</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">2026. november 10.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="2/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Imádom ezt az appot, és mindennap használom. A Kanjidon fantasztikus eszköz a kanjik felismerésének megtanulásához.</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">Sziasztok! Érdekes alkalmazás. Tetszett a gyakorlat, a történetek és az anyag bemutatása. Sikeres fejlesztést!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">2026. november 1.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="3/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>A kártyagyűjtés játékossága hajt előre, a kvízek pedig rengeteget segítenek.</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">az alkalmazás csodálatos! Sokáig keresgéltem, de nem találtam olyan jót, volt vagy fizetős, vagy nem működő. itt mindent megrágnak és a szádba tömnek. Kanji, Hiragana, Katakana, Onyomi és Kunyomi gyakorolják. töltse le, nem fogja megbánni!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">2026. október 28.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="4/63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Nagyszerű alkalmazás kezdőknek. Kanjikártyák gyűjtésével tanulsz, versenyezhetsz másokkal, profilt készíthetsz, barátokat szerezhetsz és saját paklikat építhetsz. Előbb érdemes megtanulni a hiraganát és a katakanát. Ha tanulni szeretnél, telepítsd, nekem nagyon tetszik.</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">5 csillagot adok, mert véleményem szerint nagyon jól van felépített. Egy ilyen társsal a zsebedben gyorsan megtanulhatod a kandzsit!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">2026. október 22.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="5/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Imádom a Kanjidont.</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">Szórakoztató tanulni. Mint egy játékban, több tapasztalati pontot kapsz.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">2026. október 10.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="6/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Épp csak telepítettem, de az első benyomás kiváló volt: egyszerű és átgondolt a felépítése. Rengeteg gyakorlat segíti az írást, a szövegértést és a memóriát. A csomagnyitás zseniális ötlet, mert rögtön képet kapcsol a kanjihoz. A fejlesztők igazi gyöngyszemet készítettek.</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">Jelenleg nagyon tetszik :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">2026. október 9.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="7/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Játékos és szórakoztató megközelítés. A Discord-közösség kedves, a csapat pedig elérhető és nyitott a javaslatokra. Remek.</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">Most telepítettem ezt az alkalmazást, jól néz ki és hasznos a kandzsi memorizálásához és a nyelvtan gyakorlásához!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">2026. október 6.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="8/63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Nagyszerű alkalmazás kanjitanuláshoz: írás, kártyák, hallás utáni gyakorlatok, feleletválasztás és a kedvencem, a kép- és emojimód. A Kanjidon kártyái valódi gyűjtőkártyáknak érződnek, és egyáltalán nem unalmasak.</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">nagyon szép és nagyon hasznos!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2026. október 2.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="9/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Amióta felfedeztem a Kanjidont, teljesen megváltozott a kanjikhoz való hozzáállásom. A tanulás gördülékeny, szórakoztató és végre hatékony. Pont ilyen eszközt kerestem. Aki komolyan akar japánul tanulni, annak ez az alkalmazás mindent megváltoztat. Nagyon ajánlom.</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">a japán nyelvtanulás legjobbja</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">2026. szeptember 29.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="10/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Nagyon kellemesen meglepett.</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">szórakoztató kezdő alkalmazás kana és kandzsi számára. hatalmas potenciál van benne.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">2026. szeptember 24.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="11/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Gyönyörű alkalmazás. Érezni, mennyi szenvedély van mögötte. Gratulálok.</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">Csodálatos alkalmazás és hihetetlen ügyfélszolgálat! Segítettek egy regionális árképzési problémát azonnal megoldani. Nagyon ajánlom mindenkinek, aki japánul tanul!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">2026. augusztus 16.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="12/63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Remek alkalmazás, amellyel szórakozva tanulhatsz japánul. Imádom gyűjteni a kártyákat, a színek és az illusztrációk pedig csodásak.</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">Támogatási besorolás 1000 Gyorsan reagálnak. Volt egy hibájuk, de gyorsan kijavították, gratulálok. Nagyon figyelmes csapat, érdemes előfizetést vásárolni❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">2026. augusztus 12.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="13/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Gyönyörű alkalmazás egy újszerű, szórakoztató ötlettel, amely valóban meghozza a kedvet a tanuláshoz.</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">Nagyon jól sikerült, gyönyörű kártyák és inspirálóak.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">2026. július 31.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="14/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Érdekes, kártyajátékként felépített alkalmazás. Látszik a fejlesztők munkája, a csapat gyors válaszai pedig hatalmas pluszt jelentenek.</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">Végre egy hasznos, szórakoztató alkalmazás, ami segít megjegyezni a kandzsit, gyönyörű!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">2026. július 25.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="15/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Imádom ezt az alkalmazást. Nagyon vizuális, ezért könnyebb vele tanulni: minden kártyán van illusztráció, kiejtés és példamondat. Rövid japán, romaji és spanyol olvasmányok is vannak. A gyakorlatok kiválóak, és már az ingyenes verzió is sokat segít. Érdemes letölteni.</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">nagyon szépnek tűnik, jó minőségű, nagyon jó és átgondolt leckék és magyarázatok, bárcsak ingyenes lenne, de nahhh de jó alkalmazások, látom, hogy hamarosan nagy lesz 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">2026. július 24.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="16/63" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Az alkalmazás rengeteget fejlődött. A hiragana, a katakana és a kanji gyorsan, könnyen, sokféle módon tanulható.</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">Az alkalmazás nagyon jó az új tanulók számára. Ebben az alkalmazásban a kanji kártyák gyűjtésével kezdjük a tanulást. Ebben a tanulásban másokkal is versenyezhetünk. Választhatunk fiókot és barátkozhatunk is. Természetesen először meg kell memorizálnia az ábécét, például a hiragana katakanát. Fedélzetet is felállíthat. Ha szeretnél tanulni, telepítsd fel, szép alkalmazás, tetszett💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">2026. július 23.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="17/63" data-review-tone="2" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Sok próbálkozás után végre megtaláltam a tökéletes és szórakoztató alkalmazást. Az ingyenes verzió már önmagában kiváló, az előfizetéssel pedig verhetetlen.</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">Én az alapverzióval vagyok, amit először ki akartam próbálni, de nagyon jól sikerült. Zseniális az ötlet, hogy felnyitjuk a borítékokat a kártyák feloldásához, a sztori része is nagyon szép, és a nyelvtan is jól sikerült, n5-ös szinthez kapcsolódva stb. Ha lenne ajánlat, mindenképpen a prémium verzióra váltanék, de erősen ajánlott!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">2026. július 23.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="18/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
-            <p>Valóban más, mint a többi tanulást segítő alkalmazás. A kártyák fontos szerepet kapnak, a kvízek és a módszer pedig nagyon jól felépítettek. A csapat mindig kész válaszolni.</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">Nagyszerű!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">2026. július 18.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="19/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-18">Imádom KanjiDont</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">2026. július 16.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="20/63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-19">Nemrég telepítettem az alkalmazást, de első ránézésre nagyon egyszerű és jól átgondolt felépítésű, sok más általam kipróbálttól eltérően. Számos különböző gyakorlattal edzhet az írás, a szövegértés, a memória és még sok más fejlesztése érdekében. Ezenkívül a kicsomagolás ötlete valóban zseniális, és lehetővé teszi, hogy azonnal társítson egy képet magával a kandzsival. Gratulálunk a fejlesztőknek, folytassák ezen az úton, mert valóban gyöngyszemet alkottál.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">2026. június 25.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="21/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-20">Gyönyörű alkalmazás, teljes, és arra ösztönzi, hogy folytassa a tanulást, eddig a legjobb, amit valaha próbáltam. kérdés, van-e mód arra, hogy ne legyen a kép a kandzsi háttere a gyakorlatok során? egyébként a képre koncentrálok és nem a vonásokra, köszönöm</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">2026. június 21.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="22/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-21">Töltse le az alkalmazást egyszer csukott szemmel, és őrült és szórakoztató. Valójában nem telik el nap anélkül, hogy ne játszana és tanulna egyszerre.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">2026. június 21.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="23/63" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-22">fantasztikus alkalmazás, ami egy unalmas dolgot, például a kandzsi tanulást szórakoztatóvá és ösztönzővé teszi, az is fantasztikus, hogy a jlpt összes szintjének nyelvtana megvan, és sok párbeszéd van szintekre osztva, remélem, hogy az N3, N2 és N1 szintekhez további párbeszédek kerülnek hozzáadásra, ez lesz a végleges alkalmazás</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">2026. június 20.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="24/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-23">Sok próbálkozás után végre megtaláltam a tökéletes és szórakoztató alkalmazást!!! Ingyenes és már rendben van, de előfizetéssel verhetetlen lesz!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">2026. június 16.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="25/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-24">Az alkalmazás nem csak kifejezéseket játszik le, hanem tanít is</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">2026. június 11.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="26/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-25">Játékos és szórakoztató megközelítés. Discord egy barátságos és csapatközösséggel, amely elérhető és nyitott a fejlesztési javaslatokra. Nagy.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">2026. május 30.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="27/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-26">Nagyszerű alkalmazás kandzsi tanuláshoz. Számos módja van ezek gyakorlására: Írás, flash kártyák, hallgatás, választási lehetőségek és kedvencem: kép/emoji mód. A Kanjidon Flash kártyák pokemon/digimon játékkártyák stílusúak. Nem unalmasak, mint a többi flashkártya-alkalmazás.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">2026. május 28.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="28/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-27">Több mint csodálatos</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">2026. március 19.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="29/63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-28">Mióta felfedeztem a KanjiDont, a kanjihoz való hozzáállásom teljesen jó irányba változott. Nagyon örülök neki: az alkalmazás gördülékenyebbé, szórakoztatóvá és végül hatékonysá teszi a tanulást. Ez az az eszköz, amit kerestem a kandzsi erőfeszítés nélküli memorizálására. Ha komolyan szeretne japánul tanulni, ez az alkalmazás egy játékváltó. Erősen ajánlott! azért is, mert rövid idő után rájössz, hogy a kandzsi falat, mint tanulási nehézséget le tudod győzni...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">2026. március 18.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="30/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-29">A többitől eltérő tanulási alkalmazás. A kártyafaktor fontos szerepet játszik amellett, hogy a vetélkedők és a tanulási módszer jól felépítettek. A csapat mindig készen áll a kérdések megválaszolására.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">2026. március 17.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="31/63" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ Az egyik legérdekesebb alkalmazás, amelyet kandzsi tanuláshoz próbáltam. A gyűjthető kártya ötlet sokkal vonzóbbá teszi a tanulást, a PvP kihívások pedig egy szép versenyelemet adnak hozzá. A történetek is jól meg vannak írva, és megkönnyítik a kanji megjegyezhetőségét. A térközű ismétlés jól működik, és a JLPT előrehaladás egyértelmű. Az olyan eszközökkel való integráció, mint a Satori Reader és az Anki, még jobbá tenné. Összességében egy nagyon jól elkészített alkalmazás.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">2026. március 14.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="32/63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-31">Sok alkalmazást kipróbáltam, és ez minden szempontból felülmúlja őket.
+Mindig izgalmas, amikor kinyitsz egy újabb csomagot friss kandzsikészlettel, amelyet megtanulhatsz.
+Különféle kvízek, amelyek igazolják a kandzsi tudását, és azonnali visszajelzést kap, hogy mennyire tanult meg új szavakat.
+Azok számára, akik szeretik a versengő tanulást, ott a Battle Arena, ahol megnézheti, ki gyorsabb és jobb a kandzsi felismerésében.
+Nem utolsó sorban a fejlesztők nagyon érzékenyek és nyitottak az alkalmazás fejlesztésére vonatkozó javaslatokra.
+És ha bármilyen problémája van, a támogatás gyors és segítőkész.
+Tehát ha azt az alkalmazást keresed, ahol végre igazán megtanulhatod a kandzsit, azt hiszem, most találtad meg.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">2026. március 5.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="33/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-32">Frissítés: a legutóbbi frissítésben javították a kártyák fordítását, nem lett tökéletes, de sokkal jobb. Frissítés: az alkalmazást a fejlesztők aktívan támogatják. A támogatás gyorsan válaszol a kérésekre</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">2026. március 5.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="34/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-33">Nagyon szeretem ezt az alkalmazást, minden benne van, amire szükségem van egy ilyen alkalmazástól, nagyon úgy tűnik, hogy a fejlesztők mindent megtettek. Egyébként még aznap segítettek megoldani a két problémámat, amikor kértem, köszönöm szépen!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">2026. március 4.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="35/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-34">Nagyon pozitívan meglepett.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">2026. február 19.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="36/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-35">hihetetlen, tényleg</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">2026. február 15.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="37/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-36">Gyönyörű app! Tényleg nagy szenvedély van mögötte! Gratulálok!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">2026. február 12.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="38/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-37">Szerintem ez egy jó alkalmazás, ahol szórakoztató módon tanulhatsz japánul. Nagyon szeretek kártyákat gyűjteni, és nagyon értékelem a színeket és a mintákat</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">2026. január 25.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="39/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-38">Nagyon tetszett az alkalmazás. Ha kicsit alacsonyabb lenne az előfizetés ára, akkor előfizetést vennék. Ha alacsonyabb lenne az éves díj, megvehetném. Vagy ha az élettartam opció ára alacsonyabb volt az éves díjnál, akkor minden mással elégedett vagyok.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">2026. január 25.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="40/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-39">Egy gyönyörű alkalmazás innovatív és szórakoztató ötlettel a tanulás ösztönzésére.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">2026. január 23.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="41/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-40">Felfedeztem az alkalmazást a tiktokon, és azonnal letöltöttem. Pár hete használom (most iratkoztam fel) és imádom, kezdő japán tanulóként pont ezt kerestem. Ráadásul a támogatás szuper jó volt! Lebilincselő módon tanulok kanjit, ami igazán bevált számomra! Erősen ajánlott</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">2026. január 23.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="42/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-41">Csodálatos alkalmazás! Srácok, hozzáadhatnátok kanát a yi, ye, wi, wu és mi?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">2026. január 19.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="43/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-42">Érdekes alkalmazás. Élezés kártyajátékhoz. Egyértelmű, hogy a fejlesztők próbálkoznak. És hatalmas plusz a fejlesztőcsapattal való gyors kommunikációért.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">2026. január 15.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="44/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-43">eddig nagyon kifinomult, érdekes és praktikus!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">2026. január 12.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="45/63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-44">Imádom ezt az alkalmazást, és mindennap használom.  A bagoly-alapú alkalmazás annyira szörnyűvé vált, hogy abba kellett hagynom a használatát, de még mindig szerettem volna valamit, ami segítene gyakorolni és megtanulni japánul.  A Kanjidon egy csodálatos eszköz, amely segít megtanulni a különböző kandzsi felismerését.
+
+Kérjük, csak így tovább, ne kövesd el a bagoly hibáit!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">2025. december 18.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="46/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-45">Bárki, aki kipróbálta magát a kandzsi tanulmányozásában, tudja, milyen fárasztó és bonyolult ez. Kanjidon megközelítése teljesen más. Egyesíti a játékot és a tanulást, zseniális!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">2025. december 1.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="47/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-46">Mindig is játszva tanultam, ezért nagyon értékelem az alkalmazás stílusát! Szintén nagyon hasznos a tanulmányi ülés végén a japán nyelv gyakorlásának folytatásához! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">2025. november 20.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="48/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-47">Nagyon egyszerű és szórakoztató alkalmazás! Számos érdekes szakaszt tartalmaz, amelyek közül néhány egy kicsit rejtett is, és felfedezésre vár, hogy edzeni és új kandzsit tanulhasson! Csak jobb lehet 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">2025. november 19.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="49/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-48">Végre egy jól felépített alkalmazás! Szórakoztató és hasznos a memorizáláshoz! 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">2025. november 17.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="50/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-49">Fantasztikus alkalmazás a japán nyelv tanulásához/felülvizsgálatához minden szinten. Egyszerű, intuitív és teljes.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">2025. november 14.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="51/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-50">Kiváló alkalmazás azok számára, akik szeretnének edzeni és tanulni a japán nyelvet, egyszerű, intuitív és nagyon szórakoztató</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">2025. november 13.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="52/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-51">elég hasznos</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">2025. november 10.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="53/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-52">Nagyon hasznos, rengeteg kandzsit tanulok, és nagyon jól szórakozom! Nincsenek hirdetések, és ez ritka az alkalmazásokban, most mindenkinek vannak, igazán nagyszerű</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">2025. október 31.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="54/63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-53">Imádom az alkalmazást. NAGYON látványos és könnyebb így megtanulni (minden kártyán vannak képek, kiejtése és példamondat). Mini olvasmányok is vannak (látható japán írás, romaji és spanyol nyelven). NAGYON hasznos, ha gyorsan és vizuálisan szeretne tanulni. Nagyon jók a gyakorlataid. Megvan az ingyenes verzió, és nagyon sokat segít. Érdemes letölteni. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">2025. október 26.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="55/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-54">A platform továbbfejlesztett, jó, könnyen megtanulható, gyors, és számos módja van a hiragana, a katakana és a kandzsi elsajátítására.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">2025. október 24.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="56/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-55">nagyon klassz, hogy gyorsabban tanulok japánul</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">2025. október 17.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="57/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-56">Egy nagyon hasznos alkalmazás a kandzsi tanuláshoz</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">2025. október 5.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="58/63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-57">Az alkalmazás nagyon jó, és sokkal jobb szórakozás közbeni tanuláshoz, jó lenne a játékosokat játékosok ellen játszani, mint egy kis összecsapás royale, de vigyázz, jobb a minősége, mint a többi játéknak, talán vannak negatív oldalai is, de egyelőre nem látom, de ez a játék szuper jó szórakozáshoz, és ha szeretsz alfa-csomagokat nyitni, például egy kis Pokémon kártyát vagy valamit, amit tényleg azt tanácsolom, hogy jobban fog szórakozni.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">2025. szeptember 9.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="59/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-58">jó</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">2025. szeptember 5.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="60/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-59">Csodálatos alkalmazás! Könnyű és szórakoztató így tanulni, a kártyák gyűjtése játékként serkent, és a vetélkedők is sokat segítenek!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">2025. szeptember 4.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="61/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-60">ennek az alkalmazásnak a kanji tanulási vadállata... gyűjtsön kártyákat, összetör kvízeket és lépj fel, mint egy profi, szórakoztató küldetések és nincs BS. Tökéletes a japán nerdeknek. ez az alkalmazás a legjobb módja a kandzsi tanulásának más alkalmazások unalmas értelmetlensége nélkül</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">2025. szeptember 1.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="értékelés" aria-label="62/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-61">Nagyon informatív és könnyen használható alkalmazás. Bókok! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">2025. augusztus 31.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="értékelés" aria-label="63/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 csillag az 5-ből</span></div>
+            <p id="review-text-62">Végre egy szórakoztató alkalmazás a japán kandzsi megtanulásához... Mindig is unalmasnak és kiábrándítónak találtam az alkalmazásokat, de végre itt van egy színes és játékos. Ekkor a vetélkedők szuper célirányosak és valóban hatékonyak. Gratulálok</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">2025. július 15.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="Teljes értékelés megnyitása" data-collapse-label="Értékelés összecsukása" data-expand-label="Teljes értékelés megnyitása"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="Előző értékelés"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current}/{total}">1/18</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current}/{total}">1/63</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="Következő értékelés"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>Vissza a legújabb értékeléshez</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon, vissza az elejére"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

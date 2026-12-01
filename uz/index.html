@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"uz","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/uz/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"Kanjini kolleksiya kartalariga aylantir. JLPT N5dan N1gacha viktorinalar, hikoyalar, janglar va oraliqli takrorlash. Usul jiddiy. Ilova esa unchalik emas.","inLanguage":"uz","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">Bepul yuklab ol</a>
           <p>Bank kartasi kerak emas. Reklama yo‘q.<br>Faqat sen va kolleksiyangdagi birinchi kanji.</p>
         </div>
+
+        <div class="hero-proof" aria-label="Kanjidon raqamlarda">
+          <span><strong>35 000</strong> yuklab olish</span>
+          <span><strong>6 000+</strong> karta</span>
+          <span><strong>16</strong> turdagi viktorina</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="Smartfondagi Kanjidon">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="JLPT N5 kartalar paketi" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="Kanjidon raqamlarda">
-        <span><strong>33 000+</strong> yuklab olish</span>
-        <span><strong>6 000+</strong> karta</span>
-        <span><strong>16</strong> turdagi viktorina</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon besh yulduzni nishonlayapti" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="Kanjidon foydalanuvchilarining besh yulduzli sharhlari">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="karusel" data-review-carousel aria-label="Kanjidon foydalanuvchilarining besh yulduzli sharhlari">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 1-si" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>Nihoyat puxta ishlangan ilova. Qiziqarli va yodda saqlash uchun chindan foydali.</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">yapon tilida boshlash uchun yaxshi dastur</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">10-noyabr, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 2-si" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>Bu ilovani juda yaxshi ko‘raman va har kuni ishlataman. Kanjidon kanjini tanishni o‘rganish uchun ajoyib vosita.</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">Salom! Qiziqarli dastur. Menga amaliyot, hikoyalar va materialning taqdimoti yoqdi. Muvaffaqiyatli rivojlanish!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">1-noyabr, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 3-si" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>O‘yindagidek karta yig‘ish ishtiyoqni saqlaydi, viktorinalar esa juda yordam beradi.</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">dastur ajoyib! Men uzoq vaqt qidirdim, lekin bunday yaxshisini topa olmadim, pulliklari yoki ishlamaydiganlari bor edi. Bu yerda ular hamma narsani chaynab, og'zingizga solib qo'yishadi. Kanji, Xiragana, Katakana, Onyomi va Kunyomi mashq qilinadi. yuklab oling, pushaymon bo'lmaysiz!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">28-oktabr, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 4-si" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>Endi o‘rganayotganlar uchun juda yaxshi ilova. Kanji kartalarini yig‘ib o‘rganish, boshqalar bilan bellashish, profil yaratish, do‘st orttirish va o‘z kolodangizni tuzish mumkin. Avval hiragana va katakanani o‘rganib olgan ma’qul. O‘rganmoqchi bo‘lsangiz, yuklab oling, menga juda yoqdi.</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">Men 5 yulduzni beraman, chunki mening fikrimcha, u juda yaxshi qurilgan. Cho'ntagingizda shunday hamroh bo'lsa kanji tilini tez o'rganishingiz mumkin!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">22-oktabr, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 5-si" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>Kanjidon menga juda yoqadi.</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">O'rganish qiziqarli. O'yin kabi, siz ko'proq tajriba ball olasiz.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">10-oktabr, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 6-si" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>Ilovani o‘rnatishim bilanoq ilk taassurotim a’lo bo‘ldi: tuzilishi sodda va puxta o‘ylangan, yozish, tushunish va xotirani mustahkamlash uchun mashqlar juda ko‘p. Paket ochish g‘oyasi zo‘r, rasm bilan kanji darhol bog‘lanadi. Dasturchilar haqiqatan ham noyob ilova yaratishgan.</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">Menga hozir juda yoqadi :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">9-oktabr, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 7-si" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>O‘yin orqali o‘rgatadigan qiziqarli yondashuv. Discord hamjamiyati samimiy, jamoa bilan bog‘lanish oson va ular takliflarga ochiq. Zo‘r.</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">Men bu ilovani hozirgina oʻrnatdim, u kanjini yodlash va grammatika bilan shugʻullanish uchun yaxshi va foydali koʻrinadi!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">6-oktabr, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 8-si" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>Kanji o‘rganish uchun ajoyib ilova. Unda yozish, flesh-kartalar, tinglash, variant tanlash va men eng yaxshi ko‘radigan rasm/emoji rejimi bor. Kanjidon kartalari haqiqiy kolleksiya kartalaridek tuyuladi, aslo zerikarli emas.</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">juda chiroyli va juda foydali!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2-oktabr, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 9-si" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>Kanjidonni topganimdan beri kanji o‘rganish usulim butunlay o‘zgardi va ancha yaxshilandi. O‘rganish ravon, zavqli va nihoyat samarali bo‘ldi. Men izlagan vosita aynan shu edi. Yapon tilini jiddiy o‘rganmoqchi bo‘lganlar uchun bu ilova katta o‘zgarish qiladi. Chin dildan tavsiya qilaman.</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">yapon tilini o'rganishning eng yaxshisi</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">29-sentabr, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 10-si" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>Meni juda yoqimli tarzda hayratda qoldirdi.</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">kana va kanji uchun qiziqarli boshlang'ich ilova. katta salohiyatga ega.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">24-sentabr, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 11-si" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>Juda chiroyli ilova! Uning ortidagi ishtiyoq va mehnat yaqqol seziladi. Barakalla.</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">Ajoyib ilova va mutlaqo aql bovar qilmaydigan mijozlarni qo'llab-quvvatlash! Ular menga mintaqaviy narx masalasini darhol hal qilishda yordam berishdi. Yapon tilini o'rganayotgan har bir kishiga tavsiya qilaman!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">16-avgust, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 12-si" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>Yapon tilini zavq bilan o‘rganish uchun yaxshi ilova. Kartalarni yig‘ish menga juda yoqadi, ranglari va rasmlari ham juda chiroyli.</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">Qo'llab-quvvatlash reytingi 1000 Ular tezda javob berishadi. Ularda xatolik bor edi, lekin ular buni tezda tuzatdilar, tabriklaymiz. Juda ehtiyotkor jamoa, obuna sotib olishga arziydi❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">12-avgust, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 13-si" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>Yangicha va qiziqarli g‘oyaga ega chiroyli ilova; u chindan ham o‘rganish istagini uyg‘otadi.</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">Juda yaxshi bajarilgan, chiroyli kartalar va ilhomlantiruvchi.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">31-iyul, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 14-si" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>Karta o‘yini uslubida yaratilgan qiziqarli ilova. Dasturchilarning mehnati ko‘rinib turadi, jamoaning tez javob berishi esa katta ustunlik.</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">Nihoyat, kanjini yodlashga yordam beradigan foydali, qiziqarli dastur, chiroyli!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">25-iyul, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 15-si" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>Bu ilova menga juda yoqadi. U juda ko‘rgazmali, shuning uchun o‘rganish oson: har bir kartada rasm, talaffuz va misol jumla bor. Yaponcha, romaji va ispancha qisqa matnlar ham mavjud. Mashqlar ajoyib, hatto bepul versiyasi ham menga ko‘p yordam bermoqda. Yuklab olishga arziydi.</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">juda zo'r, sifatli, juda yaxshi va o'ylangan darslar va tushuntirishlar ko'rinadi, hammasi bepul bo'lishini xohlardim, lekin yaxshi ilovalar, tez orada katta bo'lishini ko'raman 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">24-iyul, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 16-si" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>Ilova ancha yaxshilangan. Hiragana, katakana va kanjini oson, tez va turli usullarda o‘rganish mumkin.</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">Ilova yangi o'quvchilar uchun juda yaxshi. Ushbu ilovada biz kanji kartalarini yig'ish orqali o'rganishni boshlaymiz. Biz ham bu o'rganishda boshqalar bilan raqobatlasha olamiz. Shuningdek, biz hisob tanlashimiz va do'stlar orttirishimiz mumkin. Albatta, birinchi navbatda siz Hiragana katakana kabi alifbolarni yodlashingiz kerak. Bundan tashqari, pastki qavatni o'rnatishingiz mumkin. O'rganmoqchi bo'lsangiz o'rnating, yaxshi dastur ekan, menga yoqdi💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">23-iyul, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 17-si" data-review-tone="2" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>Ko‘p urinishlardan so‘ng nihoyat mukammal va zavqli ilovani topdim. Bepul versiyasining o‘zi a’lo, obuna bilan esa unga teng keladigani yo‘q.</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">Men birinchi bo'lib sinab ko'rmoqchi bo'lgan, lekin juda yaxshi tayyorlangan asosiy versiya bilanman. Kartalarni ochish uchun konvertlarni ochish g'oyasi ajoyib, hikoyaning bir qismi ham juda chiroyli va grammatika yaxshi bajarilgan ko'rinadi, n5 darajasiga ulangan va hokazo. Agar biron bir taklif bo'lsa, men albatta premium versiyaga o'tgan bo'lardim, lekin juda tavsiya qilaman!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">23-iyul, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 18-si" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
-            <p>O‘rganish uchun chindan ham boshqacha ilova. Kartalar muhim o‘rin tutadi, testlar va o‘rganish usuli puxta tuzilgan. Jamoa ham har qanday savolga javob berishga doim tayyor.</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">Ajoyib!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">18-iyul, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 19-si" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-18">Men KanjiDonni yaxshi ko'raman</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">16-iyul, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 20-si" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-19">Men dasturni hozirgina o'rnatdim, lekin birinchi qarashda men sinab ko'rgan ko'plab boshqalardan farqli o'laroq, u juda sodda va yaxshi tuzilgan tuzilishga ega. Yozishni, tushunishni, xotirani va boshqa ko'p narsalarni yaxshilash uchun turli xil mashqlar bilan mashq qilishingiz mumkin. Bundan tashqari, o'ramni ochish g'oyasi haqiqatan ham ajoyib va ​​sizga rasmni kanjining o'zi bilan darhol bog'lash imkonini beradi. Ishlab chiquvchilarni tabriklaymiz, bu yo'lda davom eting, chunki siz haqiqatan ham marvarid yaratdingiz.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">25-iyun, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 21-si" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-20">Chiroyli ilova, to'liq va sizni o'qishni davom ettirishga undaydi, hozirgacha men sinab ko'rgan eng yaxshi dastur. Savol: mashqlar paytida kanji fonida tasvir bo'lmaslikning yo'li bormi? aks holda men zarbalarga emas, balki tasvirga e'tibor qarataman, rahmat</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">21-iyun, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 22-si" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-21">Ilovani bir marta ko'zingizni yumgan holda yuklab oling va bu aqldan ozgan va qiziqarli. Darhaqiqat, siz bir vaqtning o'zida o'ynash va o'rganish uchun sizsiz kun o'tmaydi.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">21-iyun, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 23-si" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-22">Kanjini o'rganish kabi zerikarli narsani qiziqarli va rag'batlantiradigan fantastik dastur, shuningdek, ajoyib narsa shundaki, jlptning barcha darajalari grammatikasi va darajalarga bo'lingan ko'plab dialoglar mavjud, umid qilamanki, N3, N2 va N1 darajalari uchun yana dialoglar qo'shilsa, bu aniq ilova bo'ladi.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">20-iyun, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 24-si" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-23">Ko'p urinishlardan so'ng nihoyat mukammal va qiziqarli dasturni topdim!!! Bepul va allaqachon yaxshi, lekin obuna bilan u engib bo'lmas bo'ladi!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">16-iyun, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 25-si" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-24">Ilova shunchaki iboralarni o'ynatibgina qolmay, sizni o'rgatadi</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">11-iyun, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 26-si" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-25">Qiziqarli va qiziqarli yondashuv. Do'stona va jamoaviy hamjamiyat bilan kelisha olmaydigan va yaxshilash bo'yicha takliflarga ochiq. Ajoyib.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">30-may, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 27-si" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-26">Kanji o'rganish uchun ajoyib dastur. Ularni mashq qilish uchun bir nechta rejimlar mavjud: Yozish, flesh-kartalar, tinglash, tanlovlar va mening sevimli: rasm/emoji rejimi. Kanjidon Flash kartalari pokemon/digimon o'yin kartalari uslubida. Ular boshqa flesh-karta ilovalari kabi zerikarli emas.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">28-may, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 28-si" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-27">Ajoyibdan ham ko'proq</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">19-mart, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 29-si" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-28">Men KanjiDonni kashf qilganimdan beri kanjiga bo'lgan munosabatim butunlay yaxshi tomonga o'zgardi. Men bundan juda mamnunman: ilova o‘rganishni sodda, qiziqarli va nihoyat samarali qiladi. Bu kanjini oson yodlash uchun men izlayotgan vosita edi. Agar siz yapon tilini jiddiy o'rganmoqchi bo'lsangiz, bu ilova o'yinni o'zgartiruvchi vositadir. Juda tavsiya etiladi! Bundan tashqari, qisqa vaqtdan keyin siz kanji devorini o'rganish qiyinligi sifatida engishingiz mumkinligini tushunasiz ...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">18-mart, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 30-si" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-29">O'rganish uchun boshqalardan farq qiladigan ilova. Viktorinalar va o'rganish usuli yaxshi tuzilganligidan tashqari, karta omili muhim rol o'ynaydi. Jamoa har doim har qanday savollarga javob berishga tayyor.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">17-mart, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 31-si" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ Kanji tilini oʻrganish uchun sinab koʻrgan eng qiziqarli ilovalardan biri. To'plangan karta g'oyasi o'rganishni yanada qiziqarli qiladi va PvP muammolari yaxshi raqobat elementini qo'shadi. Hikoyalar ham yaxshi yozilgan va kanjini eslab qolishni osonlashtiradi. Intervalli takrorlash yaxshi ishlaydi va JLPT rivojlanishi aniq. Satori Reader va Anki kabi vositalar bilan integratsiya uni yanada yaxshilaydi. Umuman olganda, juda yaxshi yaratilgan dastur.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">14-mart, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 32-si" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-31">Men ko'plab ilovalarni sinab ko'rdim va bu ularni har jihatdan engib chiqadi.
+O'rganishingiz mumkin bo'lgan yangi kanji to'plami bilan boshqa paketni ochsangiz, har doim hayajonli bo'ladi.
+Kanji haqidagi bilimingizni tasdiqlovchi turli xil viktorinalar va siz yangi so'zlarni qanchalik yaxshi o'rganganingiz haqida tezkor fikr bildirasiz.
+Raqobatbardosh o'rganishni yaxshi ko'radiganlar uchun Battle Arena mavjud bo'lib, u erda kanjini kim tezroq va yaxshiroq tan olishini tekshirishingiz mumkin.
+Eng kam, lekin oxirgi emas, ishlab chiquvchilar juda sezgir va ilovani yaxshilash bo'yicha takliflarga ochiq.
+Va agar sizda biron bir muammo bo'lsa, qo'llab-quvvatlash tez va foydalidir.
+Shunday qilib, agar siz haqiqatan ham kanjini o'rganishingiz mumkin bo'lgan ilovani qidirayotgan bo'lsangiz, men uni hozirgina topdingiz deb o'ylayman.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5-mart, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 33-si" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-32">Yangilash: so'nggi yangilanishda kartalarning tarjimasi tuzatildi, u mukammal emas, lekin ancha yaxshi edi. Yangilash: dastur ishlab chiquvchilar tomonidan faol qo'llab-quvvatlanadi. Qo'llab-quvvatlash so'rovlarga tezda javob beradi</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5-mart, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 34-si" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-33">Menga bu ilova juda yoqadi, unda bunday ilovadan menga kerak bo'lgan hamma narsa bor, ishlab chiquvchilar qo'llaridan kelganini qilganga o'xshaydi. Aytgancha, ular menga so'ragan kunning o'zidayoq ikkita muammomni hal qilishda yordam berishdi, sizga katta rahmat!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">4-mart, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 35-si" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-34">Bu meni juda ijobiy hayratda qoldirdi.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">19-fevral, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 36-si" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-35">aql bovar qilmaydigan, haqiqatan ham</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">15-fevral, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 37-si" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-36">Chiroyli ilova! Buning ortida haqiqatan ham katta ishtiyoq bor! Juda qoyil!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">12-fevral, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 38-si" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-37">Menimcha, bu yapon tilini qiziqarli tarzda o‘rganishingiz mumkin bo‘lgan yaxshi dastur. Men kartalarni yig'ishni juda yaxshi ko'raman va ranglar va dizaynlarni juda qadrlayman</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25-yanvar, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 39-si" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-38">Menga ilova juda yoqdi. Agar obuna narxi biroz pastroq bo'lsa, men obuna sotib olgan bo'lardim. Agar yillik to'lov kamroq bo'lsa, men uni sotib olishim mumkin edi. Yoki umr bo'yi opsiyaning narxi yillik to'lovdan past bo'lsa, men hamma narsadan mamnunman.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25-yanvar, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 40-si" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-39">O'rganishni rag'batlantirish uchun innovatsion va qiziqarli g'oyaga ega chiroyli ilova.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">23-yanvar, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 41-si" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-40">Men tiktokda ilovani topdim va darhol yuklab oldim. Men uni bir necha haftadan beri ishlatib kelmoqdaman (hozir obuna bo'ldim) va men buni yaxshi ko'raman, bu men boshlang'ich yapon tilini o'rganuvchi sifatida qidirgan narsam. Bundan tashqari, qo'llab-quvvatlash juda yaxshi edi! Men kanji tilini qiziqarli tarzda o'rganyapman, bu menga juda mos keladi! Tavsiya etilgan</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">23-yanvar, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 42-si" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-41">Ajoyib ilova! Yi, ye, wi, wu va biz uchun kanas qo'sha olasizmi?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">19-yanvar, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 43-si" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-42">Qiziqarli dastur. Karta o'yini uchun charxlash. Ishlab chiquvchilar harakat qilishlari aniq. Va ishlab chiqish guruhi bilan tezkor aloqa uchun katta ortiqcha.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">15-yanvar, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 44-si" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-43">hozirgacha juda nozik, qiziqarli va amaliy!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">12-yanvar, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 45-si" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-44">Men bu ilovani yaxshi ko'raman va uni har kuni ishlataman.  Boyqushga asoslangan dastur shu qadar dahshatli bo'lib qoldiki, men undan foydalanishni to'xtatishga majbur bo'ldim, lekin men hali ham yapon tilini mashq qilishim va o'rganishimga yordam berishni xohlardim.  Kanjidon turli kanjilarni tan olishni o'rganishga yordam beradigan ajoyib vositadir.
+
+Iltimos, davom eting, boyqushning xatolariga yo'l qo'ymang!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">18-dekabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 46-si" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-45">Kanji tilini o'rganishda o'zini sinab ko'rgan har bir kishi bu qanchalik zerikarli va murakkab ekanligini biladi. Kanjidonning yondashuvi butunlay boshqacha. Bu o'yin va o'rganishni birlashtiradi, ajoyib!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">1-dekabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 47-si" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-46">Men har doim o'ynash orqali o'rganganman, shuning uchun ilovaning uslubini juda qadrlayman! Shuningdek, o'quv sessiyasi oxirida yapon tilini mashq qilishni davom ettirish uchun juda foydali! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">20-noyabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 48-si" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-47">Haqiqatan ham oson va qiziqarli dastur! Unda bir nechta qiziqarli bo'limlar mavjud, ba'zilari hatto biroz yashiringan va o'zingizni mashq qilish va yangi kanji o'rganish uchun kashf etilishini kutmoqda! Bu faqat yaxshilanishi mumkin 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">19-noyabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 49-si" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-48">Nihoyat, yaxshi tuzilgan dastur! Yodlash uchun qiziqarli va foydali! 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">17-noyabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 50-si" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-49">Barcha darajadagi yapon tilini o'rganish/qayta ko'rib chiqish uchun ajoyib dastur. Oson, intuitiv va to'liq.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">14-noyabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 51-si" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-50">Yapon tilini o'rgatmoqchi va o'rganmoqchi bo'lganlar uchun ajoyib dastur, sodda, intuitiv va juda qiziqarli</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">13-noyabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 52-si" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-51">ancha foydali</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">10-noyabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 53-si" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-52">Haqiqatan ham foydali, men juda ko'p kanji o'rganyapman va juda xursandman! Hech qanday reklama yo'q va bu ilovalarda kamdan-kam uchraydigan narsa, hozir ular hammada bor, juda zo'r</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">31-oktabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 54-si" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-53">Menga ilova yoqadi. Bu JUDA ingl va shu tarzda o'rganish osonroq (har bir kartada rasmlar, uning talaffuzi va misol jumlalari mavjud). Bundan tashqari, mini o'qishlar mavjud (siz yapon yozuvini, romaji va ispan tillarida ko'rishingiz mumkin). Agar siz tez o'rganishni istasangiz va ingl. Amaliyot mashqlaringiz juda yaxshi. Menda bepul versiya bor va u menga juda yordam beradi. Yuklab olishga arziydi. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">26-oktabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 55-si" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-54">Platforma takomillashtirilgan, u yaxshi, o'rganish oson, tez va hiragana, katakana va kanji tillarini o'rganishning ko'plab usullari mavjud.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">24-oktabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 56-si" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-55">bu juda ajoyib, men yapon tilini tezroq o'rganaman</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">17-oktabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 57-si" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-56">Kanji o'rganish uchun juda foydali dastur</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">5-oktabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 58-si" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-57">Ilova juda zo'r va o'yin-kulgini o'rganish uchun juda yaxshi, o'yinchilarni o'yinchilarga qarshi o'yinchilarga qarshi qilish yaxshi bo'lardi, lekin ehtiyot bo'ling, boshqa o'yinlardan ko'ra ko'proq salbiy tomonlari bor, lekin hozircha men ko'rmayapman, lekin bu o'yin zavqlanish uchun juda yoqimli va agar siz bir oz Pokémon kartalari kabi alfa to'plamlarini ochishni yoqtirsangiz yoki sizga yoqadigan narsa sizga ko'proq qiziqarli bo'ladi.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">9-sentabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 59-si" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-58">yaxshi</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">5-sentabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 60-si" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-59">Ajoyib ilova! Bu kabi o'rganish oson va qiziqarli, xuddi o'yin kabi kartalarni yig'ish sizni rag'batlantiradi va viktorinalar ham sizga katta yordam beradi!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">4-sentabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 61-si" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-60">bu ilovaning kanji oʻrganish hayvoni... kartalar toʻplang, viktorinalarni oʻtkazing va professional kabi darajani oshiring, qiziqarli topshiriqlar va BSsiz. Yaponiyalik ahmoqlar uchun juda mos. bu ilova boshqa ilovalarning zerikarli bema'niligisiz kanji tilini o'rganishning eng yaxshi usuli hisoblanadi</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">1-sentabr, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="sharh" aria-label="63 tadan 62-si" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-61">Juda ma'lumotli va ishlatish uchun qulay dastur. Maqtovlar! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">31-avgust, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="sharh" aria-label="63 tadan 63-si" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 yulduzdan 5 tasi</span></div>
+            <p id="review-text-62">Nihoyat, yapon kanjisini o‘rganish uchun qiziqarli dastur... Men har doim zerikarli va ko‘ngli qoldiradigan ilovalarni topdim, lekin nihoyat, rang-barang va o‘ynoqi ilova. Keyin viktorinalar juda maqsadli va haqiqatan ham samarali bo'ladi. Tabriklaymiz</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">15-iyul, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="To'liq sharhni o'qing" data-collapse-label="Sharhni yopish" data-expand-label="To'liq sharhni o'qing"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="Oldingi sharh"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{total} tadan {current}-si">18 tadan 1-si</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{total} tadan {current}-si">63 tadan 1-si</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="Keyingi sharh"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>Oxirgi sharhga qaytish</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon, tepaga qaytish"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

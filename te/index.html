@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"te","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/te/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"kanji ని సేకరించగల కార్డులుగా మార్చు. JLPT N5 నుంచి N1 వరకూ క్విజ్‌లు, కథలు, battles, spaced repetition. పద్ధతి serious. App మాత్రం కాదు.","inLanguage":"te","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">ఉచితంగా డౌన్‌లోడ్ చేయి</a>
           <p>క్రెడిట్ కార్డ్ అక్కర్లేదు. ప్రకటనలు లేవు.<br>నువ్వు, నీ సేకరణలోని మొదటి kanji మాత్రమే.</p>
         </div>
+
+        <div class="hero-proof" aria-label="సంఖ్యల్లో Kanjidon">
+          <span><strong>35,000</strong> డౌన్‌లోడ్‌లు</span>
+          <span><strong>6,000+</strong> కార్డులు</span>
+          <span><strong>16</strong> క్విజ్ రకాలు</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="స్మార్ట్‌ఫోన్‌లో నడుస్తున్న Kanjidon">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="JLPT N5 కార్డ్ ప్యాక్" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="సంఖ్యల్లో Kanjidon">
-        <span><strong>33,000+</strong> డౌన్‌లోడ్‌లు</span>
-        <span><strong>6,000+</strong> కార్డులు</span>
-        <span><strong>16</strong> క్విజ్ రకాలు</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="ఐదు stars జరుపుకుంటున్న DoDon" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="Kanjidon వినియోగదారుల ఐదు నక్షత్రాల సమీక్షలు">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="రంగులరాట్నం" data-review-carousel aria-label="Kanjidon వినియోగదారుల ఐదు నక్షత్రాల సమీక్షలు">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 1" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>చివరకు సరిగ్గా రూపొందించిన app. సరదాగా ఉంది, గుర్తుంచుకోవడానికి నిజంగా ఉపయోగపడుతుంది.</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">జపనీస్‌లో ప్రారంభించడానికి మంచి యాప్</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">10 నవంబర్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 2" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>నాకు ఈ app చాలా ఇష్టం, ప్రతిరోజూ వాడతాను. kanji గుర్తించడం నేర్చుకోవడానికి Kanjidon అద్భుతమైన tool.</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">హలో! ఆసక్తికరమైన అప్లికేషన్. మెటీరియల్ యొక్క అభ్యాసం, కథలు మరియు ప్రదర్శన నాకు నచ్చింది. విజయవంతమైన అభివృద్ధి!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">1 నవంబర్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 3" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>game లా కార్డులు సేకరించడం ఉత్సాహం ఇస్తుంది, క్విజ్‌లు చాలా సహాయపడతాయి.</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">అప్లికేషన్ అద్భుతమైనది! నేను చాలా సేపు వెతికాను, కానీ అంత మంచివి దొరకలేదు, డబ్బు చెల్లించినవి లేదా పని చేయనివి ఉన్నాయి. ఇక్కడ వారు ప్రతిదీ నమిలి మీ నోటిలో నింపుతారు. కంజి, హిరగానా, కటకానా, ఒనియోమి మరియు కున్యోమి సాధన చేస్తారు. డౌన్‌లోడ్ చేయండి, మీరు చింతించరు!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">28 అక్టోబర్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 4" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>కొత్తగా నేర్చుకునేవారికి ఈ యాప్ చాలా బాగుంది. కాంజీ కార్డులను సేకరిస్తూ నేర్చుకోవచ్చు, ఇతరులతో పోటీ పడవచ్చు, ప్రొఫైల్ సృష్టించుకోవచ్చు, స్నేహితులను చేసుకోవచ్చు, సొంత డెక్‌ను కూడా రూపొందించుకోవచ్చు. ముందుగా హిరగానా, కటకానా నేర్చుకుంటే మంచిది. నేర్చుకోవాలనుకుంటే డౌన్‌లోడ్ చేయండి, నాకు చాలా నచ్చింది.</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">నేను 5 నక్షత్రాలను ఇస్తాను ఎందుకంటే, నా అభిప్రాయం ప్రకారం, ఇది చాలా బాగా నిర్మించబడింది. మీ జేబులో అలాంటి సహచరుడితో మీరు త్వరగా కంజీని నేర్చుకోవచ్చు !!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">22 అక్టోబర్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 5" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>నాకు Kanjidon అంటే చాలా ఇష్టం.</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">నేర్చుకోవడం సరదాగా ఉంటుంది. గేమ్ లాగా మీరు మరిన్ని అనుభవ పాయింట్లను పొందుతారు.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">10 అక్టోబర్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 6" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>యాప్‌ను ఇన్‌స్టాల్ చేసిన వెంటనే తొలి అనుభవం అద్భుతంగా అనిపించింది: నిర్మాణం సరళంగా, ఆలోచించి రూపొందించబడింది; రాయడం, అర్థం చేసుకోవడం, జ్ఞాపకశక్తి కోసం ఎన్నో వ్యాయామాలు ఉన్నాయి. ప్యాక్‌లు తెరవాలనే ఆలోచన అద్భుతం, చిత్రానికీ కాంజీకీ వెంటనే అనుబంధం ఏర్పడుతుంది. డెవలపర్లు నిజంగా ఓ గొప్ప యాప్‌ను సృష్టించారు.</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">ఈ సమయంలో నేను దీన్ని నిజంగా ఇష్టపడుతున్నాను :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">9 అక్టోబర్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 7" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>ఆటలా నేర్పే సరదా విధానం. Discord కమ్యూనిటీ స్నేహపూర్వకంగా ఉంటుంది; బృందాన్ని సులభంగా సంప్రదించవచ్చు, సూచనలను కూడా స్వాగతిస్తారు. అద్భుతం.</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">నేను ఇప్పుడే ఈ యాప్‌ను ఇన్‌స్టాల్ చేసాను - ఇది కంజీని గుర్తుంచుకోవడం మరియు వ్యాకరణాన్ని అభ్యసించడం రెండింటికీ చక్కగా మరియు ఉపయోగకరంగా ఉంది!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">6 అక్టోబర్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 8" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>కాంజీ నేర్చుకోవడానికి అద్భుతమైన యాప్. రాయడం, ఫ్లాష్ కార్డులు, వినడం, బహుళ ఎంపిక ప్రశ్నలు, నాకు ఇష్టమైన చిత్రం/ఎమోజీ మోడ్, అన్నీ ఉన్నాయి. Kanjidon కార్డులు నిజమైన సేకరణ కార్డుల్లా అనిపిస్తాయి; అస్సలు బోర్ కొట్టవు.</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">చాలా అందమైన మరియు చాలా ఉపయోగకరంగా!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2 అక్టోబర్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 9" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>Kanjidon దొరికిన తర్వాత కాంజీ నేర్చుకునే నా విధానమే పూర్తిగా మారిపోయింది. నేర్చుకోవడం ఇప్పుడు సాఫీగా, సరదాగా, నిజంగా ప్రభావవంతంగా ఉంది. నేను వెతికిన సాధనం ఇదే. జపనీస్‌ను సీరియస్‌గా నేర్చుకోవాలనుకునేవారికి ఈ యాప్ నిజంగా పెద్ద మార్పు తీసుకొస్తుంది. తప్పకుండా సిఫారసు చేస్తాను.</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">జపనీస్ నేర్చుకోవడంలో ఉత్తమమైనది</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">29 సెప్టెంబర్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 10" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>ఈ యాప్ నా అంచనాలను మించి నిజంగా ఆశ్చర్యపరిచింది.</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">కానా మరియు కంజీ కోసం సరదా ప్రారంభ అనువర్తనం. భారీ మొత్తంలో సంభావ్యతను కలిగి ఉంది.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">24 సెప్టెంబర్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 11" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>చాలా అందమైన యాప్! దీని వెనుక ఉన్న శ్రద్ధ, కష్టం స్పష్టంగా కనిపిస్తాయి. అభినందనలు.</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">అద్భుతమైన అనువర్తనం మరియు ఖచ్చితంగా నమ్మశక్యం కాని కస్టమర్ మద్దతు! ప్రాంతీయ ధరల సమస్యను తక్షణమే పరిష్కరించడంలో వారు నాకు సహాయం చేసారు. జపనీస్ నేర్చుకునే ఎవరికైనా బాగా సిఫార్సు చేయండి!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">16 ఆగస్టు, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 12" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>సరదాగా జపనీస్ నేర్చుకోవడానికి మంచి యాప్. కార్డులు సేకరించడం నాకు చాలా ఇష్టం; రంగులు, బొమ్మలు కూడా అద్భుతంగా ఉన్నాయి.</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">మద్దతు రేటింగ్ 1000 వారు త్వరగా స్పందిస్తారు. వారికి బగ్ ఉంది కానీ వారు దానిని త్వరగా పరిష్కరించారు, అభినందనలు. చాలా శ్రద్ధగల బృందం, చందాను కొనుగోలు చేయడం విలువైనది❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">12 ఆగస్టు, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 13" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>కొత్తదనం, సరదా కలిగిన ఆలోచనతో రూపొందించిన అందమైన యాప్; నిజంగా నేర్చుకోవాలనే ఆసక్తిని పెంచుతుంది.</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">చాలా బాగా చేసారు, అందమైన కార్డ్‌లు మరియు స్ఫూర్తిదాయకమైనవి.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">31 జులై, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 14" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>కార్డ్ గేమ్‌లా రూపొందించిన ఆసక్తికరమైన యాప్. డెవలపర్ల శ్రమ కనిపిస్తుంది; బృందం వేగంగా స్పందించడం పెద్ద ప్లస్.</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">చివరగా నాకు కంజీని గుర్తుంచుకోవడంలో సహాయపడే ఉపయోగకరమైన, ఆహ్లాదకరమైన యాప్, అందమైనది!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">25 జులై, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 15" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>నాకు ఈ యాప్ చాలా ఇష్టం. ఇది ఎంతో దృశ్యాత్మకంగా ఉండటంతో నేర్చుకోవడం సులభం: ప్రతి కార్డులో చిత్రం, ఉచ్చారణ, ఉదాహరణ వాక్యం ఉంటాయి. జపనీస్, రోమాజీ, స్పానిష్ భాషల్లో చిన్న పాఠాలు కూడా ఉన్నాయి. వ్యాయామాలు అద్భుతం; ఉచిత వెర్షన్ కూడా నాకు చాలా ఉపయోగపడుతోంది. డౌన్‌లోడ్ చేయదగ్గది.</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">చాలా బాగుంది, నాణ్యమైనది, చాలా బాగుంది మరియు ఆలోచనాత్మకంగా పాఠాలు మరియు వివరిస్తున్నాను, అన్నీ ఉచితంగా ఉండాలని కోరుకుంటున్నాను కానీ మంచి యాప్‌లు అయితే నేను త్వరలో పెద్దదిగా చూడగలను 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">24 జులై, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 16" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>యాప్ చాలా మెరుగైంది. హిరగానా, కటకానా, కాంజీలను సులభంగా, త్వరగా, అనేక రకాలుగా నేర్చుకోవచ్చు.</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">కొత్త అభ్యాసకులకు అప్లికేషన్ చాలా మంచిది. ఈ అప్లికేషన్‌లో, మేము కంజి కార్డులను సేకరించడం ద్వారా నేర్చుకోవడం ప్రారంభిస్తాము. ఈ అభ్యాసంలో మనం ఇతరులతో కూడా పోటీపడవచ్చు. మేము ఖాతాను కూడా ఎంచుకోవచ్చు మరియు స్నేహితులను చేసుకోవచ్చు. అయితే, ముందుగా మీరు హిరాగానా కటకానా వంటి వర్ణమాలలను గుర్తుంచుకోవాలి. మీరు డెక్‌ను కూడా ఏర్పాటు చేసుకోవచ్చు. మీరు నేర్చుకోవాలనుకుంటే, దీన్ని ఇన్‌స్టాల్ చేయండి, ఇది మంచి అప్లికేషన్, నేను దీన్ని ఇష్టపడ్డాను💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">23 జులై, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 17" data-review-tone="2" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>ఎన్నో యాప్‌లు ప్రయత్నించిన తర్వాత చివరకు సరైన, సరదా యాప్ దొరికింది. ఉచిత వెర్షన్‌నే అద్భుతం; సభ్యత్వంతో దీనికి పోటీ లేదు.</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">నేను మొదట ప్రయత్నించాలనుకున్న ప్రాథమిక సంస్కరణతో ఉన్నాను, కానీ నిజంగా బాగా తయారు చేయబడింది. కార్డ్‌లను అన్‌లాక్ చేయడానికి ఎన్వలప్‌లను తెరవాలనే ఆలోచన చాలా అద్భుతంగా ఉంది, కథలోని భాగం కూడా చాలా బాగుంది మరియు వ్యాకరణం బాగా చేసినట్లు అనిపిస్తుంది, లెవల్ n5 మొదలైన వాటికి కనెక్ట్ చేయబడింది. ఏదైనా ఆఫర్ ఉంటే నేను ఖచ్చితంగా ప్రీమియం వెర్షన్‌కి మారతాను కానీ బాగా సిఫార్సు చేస్తున్నాను!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">23 జులై, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 18" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
-            <p>నేర్చుకోవడానికి నిజంగా భిన్నమైన యాప్. కార్డులకు ముఖ్యమైన పాత్ర ఉంది; క్విజ్‌లు, నేర్చుకునే పద్ధతి చక్కగా రూపొందించబడ్డాయి. ప్రతి ప్రశ్నకు సమాధానం చెప్పడానికి బృందం ఎప్పుడూ అందుబాటులో ఉంటుంది.</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">గొప్ప!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">18 జులై, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 19" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-18">నేను కంజిడాన్‌ని ప్రేమిస్తున్నాను</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">16 జులై, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 20" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-19">నేను ఇప్పుడే అప్లికేషన్‌ను ఇన్‌స్టాల్ చేసాను, కానీ మొదటి చూపులో నేను ప్రయత్నించిన అనేక ఇతర వాటిలా కాకుండా ఇది చాలా సరళమైన మరియు చక్కగా తయారు చేయబడిన నిర్మాణాన్ని కలిగి ఉంది. మీరు రాయడం, గ్రహణశక్తి, జ్ఞాపకశక్తి మరియు మరెన్నో మెరుగుపరచడానికి అనేక విభిన్న వ్యాయామాలతో శిక్షణ పొందవచ్చు. ఇంకా, అన్‌ప్యాకింగ్ ఆలోచన నిజంగా అద్భుతమైనది మరియు కాంజీతో ఒక చిత్రాన్ని వెంటనే అనుబంధించడానికి మిమ్మల్ని అనుమతిస్తుంది. డెవలపర్‌లకు అభినందనలు, మీరు నిజంగా రత్నాన్ని సృష్టించినందున ఈ మార్గంలో కొనసాగండి.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">25 జూన్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 21" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-20">అందమైన యాప్, పూర్తి చేసి, చదువును కొనసాగించమని మిమ్మల్ని ప్రోత్సహిస్తుంది, ఇప్పటివరకు నేను ప్రయత్నించిన వాటిలో అత్యుత్తమమైనది. ప్రశ్న, వ్యాయామాల సమయంలో కంజి నేపథ్యంగా ఇమేజ్‌ని కలిగి ఉండకుండా ఉండటానికి మార్గం ఉందా? లేకపోతే నేను చిత్రంపై దృష్టి పెడతాను మరియు స్ట్రోక్స్‌పై కాదు, ధన్యవాదాలు</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">21 జూన్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 22" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-21">ఒక్కసారి కళ్ళు మూసుకుని యాప్‌ని డౌన్‌లోడ్ చేసుకోండి మరియు ఇది చాలా సరదాగా ఉంటుంది. నిజానికి, ఒకే సమయంలో ఆడుకోవడానికి మరియు నేర్చుకోవడానికి మీరు లేకుండా ఒక్క రోజు కూడా గడవదు.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">21 జూన్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 23" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-22">కంజీని సరదాగా మరియు ఉత్తేజపరిచేలా చేసే అద్భుతమైన యాప్, jlpt యొక్క అన్ని స్థాయిల వ్యాకరణం మరియు చాలా డైలాగ్‌లను లెవెల్‌ల వారీగా విభజించడం కూడా అద్భుతమైనది, N3, N2 మరియు N1 స్థాయిలకు మరిన్ని డైలాగ్‌లు జోడించబడతాయని నేను ఆశిస్తున్నాను, ఇది ఖచ్చితమైన యాప్ అవుతుంది.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">20 జూన్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 24" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-23">అనేక ప్రయత్నాల తర్వాత నేను చివరకు పరిపూర్ణమైన మరియు ఆహ్లాదకరమైన అనువర్తనాన్ని కనుగొన్నాను!!! ఉచితం మరియు ఇప్పటికే సరే కానీ చందాతో అది అజేయంగా మారుతుంది!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">16 జూన్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 25" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-24">యాప్ కేవలం పదబంధాలను ప్లే చేయదు, ఇది మీకు బోధిస్తుంది</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">11 జూన్, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 26" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-25">ఉల్లాసభరితమైన మరియు ఆహ్లాదకరమైన విధానం. స్నేహపూర్వక మరియు బృంద కమ్యూనిటీతో విభేదించండి, అది యాక్సెస్ చేయగల మరియు మెరుగుదల కోసం సూచనలకు తెరవబడుతుంది. గొప్ప.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">30 మే, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 27" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-26">కంజి నేర్చుకోవడానికి గొప్ప యాప్. వాటిని సాధన చేయడానికి ఇది అనేక మోడ్‌లను కలిగి ఉంది: రాయడం, ఫ్లాష్ కార్డ్‌లు, వినడం, ఎంపికలు మరియు నాకు ఇష్టమైనవి: ఇమేజ్/ఎమోజి మోడ్. కంజిడాన్ ఫ్లాష్ కార్డ్‌లు పోకీమాన్/డిజిమోన్ ప్లేయింగ్ కార్డ్‌ల శైలిలో ఉంటాయి. ఇతర ఫ్లాష్ కార్డ్‌ల యాప్‌ల వలె అవి విసుగు చెందవు.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">28 మే, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 28" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-27">అద్భుతమైన కంటే ఎక్కువ</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">19 మార్చి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 29" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-28">నేను కంజిడాన్‌ని కనుగొన్నప్పటి నుండి, కంజీ పట్ల నా విధానం పూర్తిగా మెరుగుపడింది. నేను దానితో చాలా సంతోషంగా ఉన్నాను: యాప్ నేర్చుకునేలా చేస్తుంది, సరదాగా మరియు చివరకు ప్రభావవంతంగా ఉంటుంది. కంజీని అప్రయత్నంగా గుర్తుంచుకోవడానికి నేను వెతుకుతున్న సాధనం ఇది. మీరు జపనీస్‌ని తీవ్రంగా నేర్చుకోవాలనుకుంటే, ఈ యాప్ గేమ్ ఛేంజర్. అత్యంత సిఫార్సు! ఎందుకంటే కొంచెం సమయం తర్వాత మీరు కంజి గోడను నేర్చుకోవడంలో ఇబ్బందిగా అధిగమించవచ్చని మీరు గ్రహిస్తారు...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">18 మార్చి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 30" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-29">నేర్చుకోవడం కోసం ఇతరులకు భిన్నమైన యాప్. క్విజ్‌లు మరియు నేర్చుకునే పద్ధతి చక్కగా నిర్మాణాత్మకంగా ఉండటంతో పాటు కార్డ్ కారకం ముఖ్యమైన పాత్ర పోషిస్తుంది. ఏదైనా ప్రశ్నకు సమాధానం ఇవ్వడానికి బృందం ఎల్లప్పుడూ అందుబాటులో ఉంటుంది.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">17 మార్చి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 31" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ కంజీ నేర్చుకోవడం కోసం నేను ప్రయత్నించిన అత్యంత ఆసక్తికరమైన యాప్‌లలో ఒకటి. సేకరించదగిన కార్డ్ ఆలోచన అధ్యయనాన్ని మరింత ఆకర్షణీయంగా చేస్తుంది మరియు PvP సవాళ్లు మంచి పోటీ మూలకాన్ని జోడిస్తాయి. కథలు కూడా బాగా వ్రాయబడ్డాయి మరియు కంజీని సులభంగా గుర్తుంచుకోవడానికి సహాయపడతాయి. ఖాళీ పునరావృతం బాగా పనిచేస్తుంది మరియు JLPT పురోగతి స్పష్టంగా ఉంది. సటోరి రీడర్ మరియు అంకీ వంటి సాధనాలతో అనుసంధానం చేయడం వల్ల దీన్ని మరింత మెరుగుపరుస్తుంది. మొత్తంమీద, చాలా బాగా తయారు చేయబడిన యాప్.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">14 మార్చి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 32" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-31">నేను చాలా యాప్‌లను ప్రయత్నించాను మరియు ఇది ప్రతి అంశంలో వాటిని బీట్ చేస్తోంది.
+మీరు నేర్చుకోగలిగే తాజా కంజీ సెట్‌తో మీరు మరొక ప్యాక్‌ని తెరిచినప్పుడు ఇది ఎల్లప్పుడూ ఉత్సాహంగా ఉంటుంది.
+కంజీ గురించి మీకున్న జ్ఞానాన్ని ధృవీకరించే వివిధ రకాల క్విజ్‌లు మరియు మీరు కొత్త పదాలను ఎంత బాగా నేర్చుకున్నారో మీకు తక్షణ ఫీడ్‌బ్యాక్ ఉంటుంది.
+కాంపిటీటివ్ లెర్నింగ్‌ను ఇష్టపడే వారి కోసం బ్యాటిల్ అరేనా ఉంది, ఇక్కడ కంజీని ఎవరు వేగంగా మరియు మెరుగ్గా గుర్తించారో మీరు తనిఖీ చేయవచ్చు.
+కనీసం కానీ చివరిది కాదు, డెవలపర్‌లు చాలా ప్రతిస్పందిస్తారు మరియు యాప్‌ను మెరుగుపరచడం కోసం సూచనలకు సిద్ధంగా ఉన్నారు.
+మరియు మీకు ఏవైనా సమస్యలు ఉంటే, మద్దతు త్వరగా మరియు సహాయకరంగా ఉంటుంది.
+కాబట్టి మీరు చివరకు కంజీని నేర్చుకునే యాప్ కోసం చూస్తున్నట్లయితే, మీరు ఇప్పుడే దాన్ని కనుగొన్నారని నేను భావిస్తున్నాను.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 మార్చి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 33" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-32">అప్‌డ్: తాజా అప్‌డేట్‌లో కార్డ్‌ల అనువాదం సరిదిద్దబడింది, ఇది ఖచ్చితమైనది కాదు, కానీ మెరుగ్గా ఉంది. నవీకరణ: అప్లికేషన్ డెవలపర్‌లచే చురుకుగా మద్దతు ఇస్తుంది. అభ్యర్థనలకు మద్దతు త్వరగా స్పందిస్తుంది</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 మార్చి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 34" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-33">నేను ఈ యాప్‌ను నిజంగా ఇష్టపడుతున్నాను, అటువంటి అప్లికేషన్ నుండి నాకు కావాల్సినవన్నీ ఇందులో ఉన్నాయి, డెవలపర్‌లు తమ వంతు కృషి చేసినట్లు కనిపిస్తోంది. చెప్పాలంటే, నేను అడిగిన అదే రోజు నా రెండు సమస్యలను పరిష్కరించడంలో వారు నాకు సహాయం చేసారు, చాలా ధన్యవాదాలు అబ్బాయిలు!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">4 మార్చి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 35" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-34">ఇది నన్ను చాలా సానుకూలంగా ఆశ్చర్యపరిచింది.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">19 ఫిబ్రవరి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 36" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-35">నమ్మశక్యం కాని, నిజంగా</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">15 ఫిబ్రవరి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 37" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-36">అందమైన యాప్! నిజంగా దీని వెనుక చాలా అభిరుచి ఉంది! బాగా చేసారు!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">12 ఫిబ్రవరి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 38" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-37">మీరు జపనీస్‌ని సరదాగా నేర్చుకునే చక్కని యాప్ అని నేను భావిస్తున్నాను. నాకు కార్డ్‌లను సేకరించడం చాలా ఇష్టం మరియు రంగులు మరియు డిజైన్‌లను నేను నిజంగా అభినందిస్తున్నాను</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 జనవరి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 39" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-38">అప్లికేషన్ నాకు చాలా నచ్చింది. చందా ధర కొంచెం తక్కువగా ఉంటే, నేను సభ్యత్వాన్ని కొనుగోలు చేస్తాను. వార్షిక రుసుము తక్కువగా ఉంటే, నేను దానిని కొనుగోలు చేయగలను. లేదా జీవితకాల ఎంపిక ధర వార్షిక రుసుము కంటే తక్కువగా ఉంటే, నేను మిగతా వాటితో సంతృప్తి చెందాను.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 జనవరి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 40" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-39">నేర్చుకోవడాన్ని ఉత్తేజపరిచేందుకు వినూత్నమైన మరియు ఆహ్లాదకరమైన ఆలోచనతో కూడిన అందమైన యాప్.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">23 జనవరి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 41" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-40">నేను టిక్‌టాక్‌లో యాప్‌ని కనుగొన్నాను మరియు వెంటనే డౌన్‌లోడ్ చేసాను. నేను దీన్ని రెండు వారాలుగా ఉపయోగిస్తున్నాను (నేను ఇప్పుడు సభ్యత్వాన్ని పొందాను) మరియు నేను దీన్ని ఇష్టపడుతున్నాను, నేను ఒక అనుభవశూన్యుడు జపనీస్ అభ్యాసకునిగా వెతుకుతున్నాను. ప్లస్ మద్దతు చాలా బాగుంది! నేను కంజీని ఆకర్షణీయంగా నేర్చుకుంటున్నాను, అది నాకు బాగా ఉపయోగపడుతుంది! అత్యంత సిఫార్సు చేయబడింది</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">23 జనవరి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 42" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-41">అద్భుతమైన యాప్! మీరు yi, ye, wi, wu మరియు we కోసం కనాస్‌ని జోడించగలరా?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">19 జనవరి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 43" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-42">ఆసక్తికరమైన అప్లికేషన్. కార్డ్ గేమ్ కోసం పదును పెట్టడం. డెవలపర్లు ప్రయత్నిస్తున్నారని స్పష్టమైంది. మరియు డెవలప్‌మెంట్ టీమ్‌తో శీఘ్ర కమ్యూనికేషన్ కోసం భారీ ప్లస్.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">15 జనవరి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 44" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-43">ఇప్పటివరకు చాలా శుద్ధి, ఆసక్తికరమైన మరియు ఆచరణాత్మకమైనది!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">12 జనవరి, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 45" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-44">నేను ఈ అనువర్తనాన్ని ఇష్టపడుతున్నాను మరియు నేను దీన్ని ప్రతిరోజూ ఉపయోగిస్తాను.  గుడ్లగూబ ఆధారిత యాప్ చాలా భయంకరంగా తయారైంది, నేను దానిని ఉపయోగించడం మానేయాల్సి వచ్చింది, అయితే నేను ఇంకా కొంత జపనీస్ అభ్యాసం చేయడంలో మరియు నేర్చుకోవడంలో నాకు సహాయం చేయాలనుకుంటున్నాను.  విభిన్న కంజీలను గుర్తించడం నేర్చుకోవడంలో మీకు సహాయపడటానికి కంజిడాన్ ఒక అద్భుతమైన సాధనం.
+
+దయచేసి మంచి పనిని కొనసాగించండి, గుడ్లగూబ తప్పులు చేయవద్దు!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">18 డిసెంబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 46" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-45">కంజీని అధ్యయనం చేయడానికి ప్రయత్నించిన ఎవరికైనా అది ఎంత దుర్భరమైన మరియు సంక్లిష్టమైనదో తెలుస్తుంది. కంజిడాన్ విధానం పూర్తిగా భిన్నమైనది. ఇది ఆట మరియు అభ్యాసాన్ని మిళితం చేస్తుంది, తెలివైనది!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">1 డిసెంబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 47" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-46">నేను ఎల్లప్పుడూ ప్లే చేయడం ద్వారా నేర్చుకున్నాను, కాబట్టి నేను యాప్ శైలిని నిజంగా అభినందిస్తున్నాను! జపనీస్ అభ్యాసాన్ని కొనసాగించడానికి అధ్యయన సెషన్ ముగింపులో కూడా చాలా ఉపయోగకరంగా ఉంటుంది! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">20 నవంబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 48" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-47">నిజంగా సులభమైన మరియు ఆహ్లాదకరమైన అనువర్తనం! ఇది అనేక ఆసక్తికరమైన విభాగాలను కలిగి ఉంది, కొన్ని కొద్దిగా దాచబడ్డాయి మరియు కనుగొనబడటానికి వేచి ఉన్నాయి, మిమ్మల్ని మీరు శిక్షణ పొందేందుకు మరియు కొత్త కంజీని నేర్చుకోవడానికి! ఇది మెరుగుపడుతుంది 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">19 నవంబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 49" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-48">చివరగా బాగా నిర్మాణాత్మక అప్లికేషన్! గుర్తుంచుకోవడానికి సరదాగా మరియు ఉపయోగకరంగా ఉంటుంది! 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">17 నవంబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 50" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-49">అన్ని స్థాయిల జపనీస్ నేర్చుకోవడం/సవరించడం కోసం అద్భుతమైన యాప్. సులభమైన, సహజమైన మరియు పూర్తి.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">14 నవంబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 51" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-50">జపనీస్ భాషలో శిక్షణ మరియు అధ్యయనం చేయాలనుకునే వారి కోసం అద్భుతమైన అనువర్తనం, సరళమైనది, సహజమైనది మరియు చాలా సరదాగా ఉంటుంది</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">13 నవంబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 52" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-51">చాలా ఉపయోగకరంగా</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">10 నవంబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 53" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-52">నిజంగా ఉపయోగకరంగా ఉంది, నేను చాలా కంజీని నేర్చుకుంటున్నాను మరియు చాలా సరదాగా ఉన్నాను! ప్రకటనలు లేవు మరియు యాప్‌లలో ఇది చాలా అరుదైన విషయం, ఇప్పుడు ప్రతి ఒక్కరూ వాటిని కలిగి ఉన్నారు, నిజంగా గొప్పది</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">31 అక్టోబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 54" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-53">నేను యాప్‌ను ప్రేమిస్తున్నాను. ఇది చాలా దృశ్యమానంగా ఉంది మరియు ఈ విధంగా నేర్చుకోవడం సులభం (ప్రతి కార్డ్‌లో చిత్రాలు, దాని ఉచ్చారణ మరియు ఉదాహరణ వాక్యం ఉంటాయి). దీనికి మినీ రీడింగ్‌లు కూడా ఉన్నాయి (మీరు జపనీస్ రచనలను రోమాజీ మరియు స్పానిష్‌లో చూడవచ్చు). మీరు త్వరగా నేర్చుకోవాలనుకుంటే మరియు దృశ్యమానంగా ఉండాలనుకుంటే చాలా ఉపయోగకరంగా ఉంటుంది. మీ అభ్యాస వ్యాయామాలు చాలా బాగున్నాయి. నా దగ్గర ఉచిత వెర్షన్ ఉంది మరియు ఇది నాకు చాలా సహాయం చేస్తోంది. ఇది డౌన్‌లోడ్ చేయడం విలువైనది. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">26 అక్టోబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 55" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-54">ప్లాట్‌ఫారమ్ మెరుగుపరచబడింది, ఇది మంచిది, నేర్చుకోవడం సులభం, వేగంగా ఉంటుంది మరియు ఇది హిరాగానా, కటకానా మరియు కంజీలను నేర్చుకోవడానికి అనేక మార్గాలను కూడా కలిగి ఉంది.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">24 అక్టోబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 56" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-55">ఇది చాలా బాగుంది నేను జపనీస్ వేగంగా నేర్చుకుంటాను</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">17 అక్టోబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 57" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-56">కంజీ నేర్చుకోవడానికి చాలా ఉపయోగకరమైన అప్లికేషన్</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">5 అక్టోబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 58" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-57">అప్లికేషన్ చాలా బాగుంది మరియు సరదాగా ఉన్నప్పుడు నేర్చుకోవడానికి చాలా మంచిది, అయితే కొంచెం క్లాష్ రాయల్ వంటి ప్లేయర్‌లకు వ్యతిరేకంగా ప్లేయర్‌లను చేయడం మంచిది, కానీ జాగ్రత్తగా ఉండండి ఇతర గేమ్‌ల కంటే ఎక్కువ నాణ్యత ఉంటుంది, బహుశా ప్రతికూల వైపులా ఉండవచ్చు, కానీ ప్రస్తుతానికి నేను చూడలేను, కానీ ఈ గేమ్ ఆనందించడానికి చాలా బాగుంది మరియు మీరు ఇష్టపడితే పోకీమాన్ కార్డ్‌లు లేదా మీకు నచ్చినవి మీకు నచ్చుతాయని నేను మీకు సలహా ఇస్తున్నాను.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">9 సెప్టెంబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 59" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-58">మంచి</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">5 సెప్టెంబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 60" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-59">అద్భుతమైన యాప్! ఇలా నేర్చుకోవడం చాలా సులభం మరియు సరదాగా ఉంటుంది, గేమ్ లాగా కార్డ్‌లను సేకరించడం మిమ్మల్ని ఉత్తేజపరుస్తుంది మరియు క్విజ్‌లు కూడా మీకు చాలా సహాయపడతాయి!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">4 సెప్టెంబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 61" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-60">ఈ యాప్ యొక్క కంజి లెర్నింగ్ బీస్ట్... కార్డ్‌లను సేకరించండి, క్విజ్‌లను స్మాష్ చేయండి మరియు ప్రో, ఫన్ మిషన్‌ల వంటి స్థాయిని పెంచండి మరియు BS లేదు. జపాన్ మేధావులకు పర్ఫెక్ట్. ఈ యాప్ ఇతర యాప్‌ల బోరింగ్ నాన్సెన్స్ లేకుండా కంజీని నేర్చుకోవడానికి ఉత్తమ మార్గం</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">1 సెప్టెంబర్, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 62" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-61">చాలా సమాచారం మరియు ఉపయోగించడానికి సులభమైన అనువర్తనం. అభినందనలు! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">31 ఆగస్టు, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="సమీక్ష" aria-label="63లో 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5లో 5 నక్షత్రాలు</span></div>
+            <p id="review-text-62">చివరగా జపనీస్ కంజీని నేర్చుకోవడానికి ఒక ఆహ్లాదకరమైన యాప్... నేను ఎప్పుడూ యాప్‌లను బోరింగ్ మరియు నిరుత్సాహపరిచేవిగా గుర్తించాను కానీ చివరగా ఇక్కడ ఒక రంగురంగుల మరియు ఉల్లాసభరితమైన ఒకటి. అప్పుడు క్విజ్‌లు సూపర్ లక్ష్యంగా మరియు నిజంగా ప్రభావవంతంగా ఉంటాయి. అభినందనలు</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">15 జులై, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="పూర్తి సమీక్షను చదవండి" data-collapse-label="సమీక్షను కుదించు" data-expand-label="పూర్తి సమీక్షను చదవండి"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="మునుపటి సమీక్ష"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{total}లో {current}">18లో 1</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{total}లో {current}">63లో 1</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="తదుపరి సమీక్ష"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>తాజా సమీక్షకు తిరిగి వెళ్ళు</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon, మొదటికి తిరిగి వెళ్లు"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

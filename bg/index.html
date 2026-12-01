@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"bg","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/bg/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"Превърни канджи в колекционерски карти с куизове, истории, битки и разпределено повторение от JLPT N5 до N1.","inLanguage":"bg","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">Изтегли безплатно</a>
           <p>Без банкова карта. Без реклами.<br>Само ти и първото канджи в колекцията ти.</p>
         </div>
+
+        <div class="hero-proof" aria-label="Kanjidon в числа">
+          <span><strong>35 000</strong> изтегляния</span>
+          <span><strong>6 000+</strong> карти</span>
+          <span><strong>16</strong> вида куизове</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="Kanjidon на смартфон">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="Пакет карти JLPT N5" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="Kanjidon в числа">
-        <span><strong>33 000+</strong> изтегляния</span>
-        <span><strong>6 000+</strong> карти</span>
-        <span><strong>16</strong> вида куизове</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon празнува пет звезди" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="Петзвездни отзиви от потребители на Kanjidon">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="въртележка" data-review-carousel aria-label="Петзвездни отзиви от потребители на Kanjidon">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="1 от 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Най-после добре направено приложение. Забавно и наистина полезно за запомняне.</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">хубаво приложение за стартиране на японски</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">10 ноември 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="2 от 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Обожавам това приложение и го използвам всеки ден. Kanjidon е чудесен инструмент за разпознаване на канджи.</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">здравей Интересно приложение. Харесах практиката, разказите и поднасянето на материала. Успешно развитие!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">1 ноември 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="3 от 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Събирането на карти като в игра поддържа мотивацията, а куизовете помагат много.</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">приложението е прекрасно! Търсих дълго време, но не можах да намеря толкова добър, имаше или платени, или неработещи. тук ще сдъвчат всичко и ще ти го напъхат в устата. Практикуват се канджи, хирагана, катакана, ониоми и куньоми. изтеглете, няма да съжалявате!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">28 октомври 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="4 от 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Страхотно приложение за начинаещи. Учиш, като събираш канджи карти, можеш да се състезаваш с други, да създадеш профил, да намериш приятели и да правиш свои тестета. Добре е първо да научиш хирагана и катакана. Ако искаш да учиш, инсталирай го, на мен много ми хареса.</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">Давам 5 звезди, защото според мен е много добре изграден. С такъв спътник в джоба си можете бързо да научите канджи!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">22 октомври 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="5 от 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Обожавам Kanjidon.</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">Забавно е да се учи. Като игра, в която получавате повече точки опит.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">10 октомври 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="6 от 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Тъкмо инсталирах приложението и първото ми впечатление е отлично: структурата е проста и добре направена. Има много упражнения за писане, разбиране и памет. Отварянето на пакети е гениална идея и помага веднага да свържеш образ с канджито. Разработчиците са създали истинско бижу.</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">В момента много ми харесва :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">9 октомври 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="7 от 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Игрив и забавен подход. Discord общността е приятна, а екипът е достъпен и отворен към предложения. Страхотно.</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">Току-що инсталирах това приложение - изглежда хубаво и полезно както за запомняне на канджи, така и за упражняване на граматика!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">6 октомври 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="8 от 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Чудесно приложение за канджи с писане, карти, слушане, тестове и любимия ми режим с изображения и емоджита. Картите на Kanjidon се усещат като истински колекционерски карти и изобщо не са скучни.</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">много красиво и много полезно!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2 октомври 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="9 от 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Откакто открих Kanjidon, начинът ми да уча канджи се промени изцяло към по-добро. Ученето е плавно, забавно и най-сетне ефективно. Точно такъв инструмент търсех. За сериозно учене на японски това приложение променя всичко. Горещо го препоръчвам.</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">най-доброто от изучаването на японски</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">29 септември 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="10 от 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Приложението ме изненада много приятно.</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">забавно приложение за начинаещи за кана и канджи. има огромен потенциал.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">24 септември 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="11 от 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Прекрасно приложение. Усеща се колко страст стои зад него. Браво.</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">Невероятно приложение и абсолютно невероятна поддръжка на клиенти! Те ми помогнаха незабавно да разреша проблем с регионалните цени. Горещо препоръчвам на всеки, който изучава японски!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">16 август 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="12 от 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Чудесно приложение за забавно изучаване на японски. Обичам да събирам картите, а цветовете и илюстрациите са страхотни.</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">Рейтинг на поддръжка 1000 Те реагират бързо. Имаха грешка, но бързо я поправиха, поздравления. Много внимателен екип, струва си да закупите абонамент❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">12 август 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="13 от 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Красиво приложение с новаторска и забавна идея, която наистина те кара да учиш.</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">Много добре направени, красиви картички и вдъхновяващи.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">31 юли 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="14 от 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Интересно приложение, изградено като игра с карти. Вижда се усилието на разработчиците, а бързите отговори на екипа са огромен плюс.</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">Най-накрая полезно, забавно приложение, което ми помага да запомня канджи, красиво!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">25 юли 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="15 от 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Обожавам приложението. Дизайнът разчита много на изображения, затова ученето е по-лесно: всяка карта има илюстрация, произношение и примерно изречение. Има и кратки текстове на японски, ромаджи и испански. Упражненията са отлични, а дори безплатната версия ми помага много. Заслужава си.</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">изглежда много хубаво, с високо качество, много добри и обмислени уроци и обяснения, иска ми се всичко да е безплатно, но наха, но добри приложения, виждам, че скоро ще стане голямо 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">24 юли 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="16 от 63" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Приложението се подобри много. Хирагана, катакана и канджи се учат бързо, лесно и по много начини.</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">Приложението е много добро за нови учащи. В това приложение започваме да учим, като събираме карти с канджи. Можем също да се състезаваме с другите в това обучение. Можем също да изберем акаунт и да се сприятелим. Разбира се, първо трябва да запомните азбуките като хирагана катакана. Можете също така да настроите тесте. Ако искате да научите, инсталирайте го, това е хубаво приложение, хареса ми💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">23 юли 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="17 от 63" data-review-tone="2" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>След много опити най-сетне намерих идеалното и забавно приложение. Безплатната версия вече е отлична, а абонаментът го прави ненадминато.</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">Аз съм с основната версия, която исках да пробвам първо, но наистина добре направена. Идеята за отваряне на пликовете за отключване на картите е брилянтна, частта от историята също е много хубава и граматиката изглежда добре направена, свързана с ниво n5 и т.н. Ако имаше някаква оферта, определено бих преминал към премиум версията, но силно препоръчително!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">23 юли 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="18 от 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
-            <p>Наистина различно приложение за учене. Картите имат важна роля, а тестовете и методът са много добре структурирани. Екипът винаги отговаря на въпроси.</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">Страхотно!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">18 юли 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="19 от 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-18">Обичам Канджидон</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">16 юли 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="20 от 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-19">Току-що инсталирах приложението, но на пръв поглед има наистина проста и добре направена структура, за разлика от много други, които съм пробвал. Можете да тренирате с много различни упражнения, за да подобрите писането, разбирането, паметта и много повече. Освен това идеята за разопаковане е наистина брилянтна и ви позволява незабавно да свържете изображение със самия канджи. Поздравления за разработчиците, продължете по този път, защото наистина създадохте скъпоценен камък.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">25 юни 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="21 от 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-20">Красиво приложение, пълно и ви насърчава да продължите да учите, досега най-доброто, което съм опитвал. въпрос, има ли начин изображението да не е фон на канджито по време на упражненията? иначе се фокусирам върху изображението, а не върху щрихите, благодаря</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">21 юни 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="22 от 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-21">Изтеглете приложението със затворени очи веднъж и е лудо и забавно. Всъщност не минава ден без да сте вътре в него, за да играете и да учите едновременно.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">21 юни 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="23 от 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-22">фантастично приложение, което прави скучно нещо като ученето на канджи забавно и стимулиращо, също така фантастичен е фактът, че има граматиката на всички нива на jlpt и много диалози, разделени по нива, надявам се, че за нива N3, N2 и N1 се добавят още диалози, това ще бъде окончателното приложение</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">20 юни 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="24 от 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-23">След много опити най-накрая намерих перфектното и забавно приложение!!! Безплатно и вече е добре, но с абонамент става непобедим!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">16 юни 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="25 от 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-24">Приложението не просто възпроизвежда фрази, то ви учи</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">11 юни 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="26 от 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-25">Игрив и забавен подход. Discord с приятелска и екипна общност, която е достъпна и отворена за предложения за подобрение. страхотно</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">30 май 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="27 от 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-26">Страхотно приложение за изучаване на канджи. Има няколко режима за практикуване: писане, флаш карти, слушане, избор и моят любим: режим на изображение/емоджи. Флаш картите Kanjidon са в стила на картите за игра на pokemon/digimon. Те не са скучни като другите приложения за флаш карти.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">28 май 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="28 от 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-27">Повече от прекрасно</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">19 март 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="29 от 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-28">Откакто открих KanjiDon, моят подход към kanji се промени напълно към по-добро. Много съм доволен от него: приложението прави ученето плавно, забавно и накрая ефективно. Това е инструментът, който търсех, за да запомня канджи без усилие. Ако искате да научите японски сериозно, това приложение променя играта. Горещо препоръчително! също защото след кратко време ще разберете, че можете да преодолеете стената на канджи като трудност при ученето...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">18 март 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="30 от 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-29">Приложение, различно от другите за учене. Факторът на картите играе важна роля, в допълнение към факта, че викторините и методът на обучение са добре структурирани. Екипът е винаги на разположение да отговори на всякакви въпроси.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">17 март 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="31 от 63" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ Едно от най-интересните приложения, които съм пробвал за изучаване на канджи. Идеята за колекционерска карта прави ученето много по-ангажиращо, а PvP предизвикателствата добавят приятен състезателен елемент. Историите също са добре написани и спомагат за по-лесното запомняне на канджи. Разпределеното повторение работи добре и прогресията на JLPT е ясна. Интегрирането с инструменти като Satori Reader и Anki би го направило още по-добро. Като цяло, много добре направено приложение.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">14 март 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="32 от 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-31">Пробвах много приложения и това ги побеждава във всеки аспект.
+Винаги е вълнуващо, когато отворите друг пакет с нов набор от канджи, които можете да научите.
+Различни видове тестове, които проверяват знанията ви за канджи и получавате незабавна обратна връзка колко добре сте научили нови думи.
+За тези, които обичат състезателното обучение, има Battle Arena, където можете да проверите кой е по-бърз и по-добър в разпознаването на канджи.
+Не на последно място, разработчиците са много отзивчиви и отворени към предложения за подобряване на приложението.
+И ако имате проблеми, поддръжката е бърза и полезна.
+Така че, ако търсите приложението, където най-накрая наистина можете да научите канджи, мисля, че току-що го намерихте.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 март 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="33 от 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-32">Upd: в последната актуализация преводът на картите беше коригиран, не беше перфектен, но много по-добър. Upd: приложението се поддържа активно от разработчиците. Поддръжката отговаря бързо на заявките</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 март 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="34 от 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-33">Наистина харесвам това приложение, има всичко, от което се нуждая от такова приложение, наистина изглежда, че разработчиците са направили всичко възможно. Между другото, те ми помогнаха да реша двата си проблема в същия ден, когато го поисках, благодаря ви много!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">4 март 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="35 от 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-34">Изненада ме много положително.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">19 февруари 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="36 от 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-35">невероятно, наистина</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">15 февруари 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="37 от 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-36">Красиво приложение! Има наистина много страст зад това! браво!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">12 февруари 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="38 от 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-37">Мисля, че това е хубаво приложение, където можете да научите японски по забавен начин. Много обичам да колекционирам картички и наистина оценявам цветовете и дизайна</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 януари 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="39 от 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-38">Приложението много ми хареса. Ако цената на абонамента беше малко по-ниска, бих купил абонамент. Ако годишната такса беше по-ниска, можех да го купя. Или ако цената на опцията за цял живот е била по-ниска от годишната такса, аз съм доволен от всичко останало.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 януари 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="40 от 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-39">Красиво приложение с иновативна и забавна идея за стимулиране на ученето.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">23 януари 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="41 от 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-40">Открих приложението в tiktok и веднага го изтеглих. Използвам го от няколко седмици (сега се абонирах) и ми харесва, това е точно това, което търсех като начинаещ изучаващ японски. Освен това подкрепата беше супер добра! Уча канджи по увлекателен начин, който наистина работи за мен! Силно препоръчително</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">23 януари 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="42 от 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-41">Прекрасно приложение! Можете ли да добавите kanas за yi, ye, wi, wu и we?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">19 януари 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="43 от 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-42">Интересно приложение. Заточване за игра на карти. Ясно е, че разработчиците се опитват. И огромен плюс за бърза комуникация с екипа за разработка.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">15 януари 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="44 от 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-43">засега много изпипано, интересно и практично!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">12 януари 2026 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="45 от 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-44">Обичам това приложение и го използвам всеки ден.  Базираното на бухал приложение беше станало толкова ужасно, че трябваше да спра да го използвам, но все пак исках нещо, което да ми помогне да практикувам и да науча малко японски.  Kanjidon е прекрасен инструмент, който ви помага да се научите да разпознавате различни канджи.
+
+Моля, продължавайте в същия дух, не правете грешките на совата!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">18 декември 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="46 от 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-45">Всеки, който се е опитвал да изучава канджи, ще разбере колко досадно и сложно е това. Подходът на Kanjidon е съвсем различен. Комбинира игра и учене, брилянтно!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">1 декември 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="47 от 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-46">Винаги съм се учил, като съм играл, така че наистина оценявам стила на приложението! Също много полезно в края на учебната сесия, за да продължите да практикувате японски! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">20 ноември 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="48 от 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-47">Наистина лесно и забавно приложение! Има няколко интересни секции, някои дори малко скрити и чакащи да бъдат открити, за да се обучавате и да научите нови канджи! Може само да става по-добре 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">19 ноември 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="49 от 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-48">Най-накрая едно добре структурирано приложение! Забавно и полезно за запомняне! 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">17 ноември 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="50 от 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-49">Фантастично приложение за изучаване/преговор на японски на всички нива. Лесно, интуитивно и пълно.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">14 ноември 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="51 от 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-50">Отлично приложение за тези, които искат да тренират и изучават японски език, просто, интуитивно и много забавно</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">13 ноември 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="52 от 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-51">доста полезно</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">10 ноември 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="53 от 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-52">Наистина полезно, уча много канджи и се забавлявам много! Без реклами, а това е рядкост в приложенията, сега всеки ги има, наистина страхотно</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">31 октомври 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="54 от 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-53">Обичам приложението. Това е МНОГО визуално и е по-лесно за научаване по този начин (всяка карта има снимки, нейното произношение и примерно изречение). Има и мини четения (можете да видите японско писане, на ромаджи и испански). МНОГО полезно, ако искате да научите бързо и сте визуални. Практическите ви упражнения са много добри. Имам безплатната версия и ми помага много. Струва си да се изтегли. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">26 октомври 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="55 от 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-54">Платформата е подобрена, добра е, лесна за научаване, бърза и също има много начини за изучаване на хирагана, катакана и канджи.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">24 октомври 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="56 от 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-55">много е готино, научавам японски по-бързо</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">17 октомври 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="57 от 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-56">Много полезно приложение за изучаване на канджи</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">5 октомври 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="58 от 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-57">Приложението е много хубаво и много по-добро за учене, докато се забавлявате, би било добре да правите играчи срещу играчи като малко clash royale, но внимавайте, има по-добро качество от другите игри, може би има отрицателни страни, но за момента не виждам, но тази игра е супер хубава за забавление и ако обичате да отваряте алфа пакети като малко Pokémon карти или нещо, което наистина ви съветвам, ще видите, че ще се забавлявате повече</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">9 септември 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="59 от 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-58">добре</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">5 септември 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="60 от 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-59">Прекрасно приложение! Лесно и забавно е да учиш по този начин, събирането на карти сякаш е игра те стимулира, а викторините също ти помагат много!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">4 септември 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="61 от 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-60">звяр за учене на канджи на това приложение... събирайте карти, разбивайте викторини и покачвайте ниво като професионалист, забавни мисии и без BS. Идеален за маниаци на Япония. това приложение е най-добрият начин да научите канджи без скучните глупости на други приложения</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">1 септември 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="отзив" aria-label="62 от 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-61">Много информативно и лесно за използване приложение. Комплименти! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">31 август 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="отзив" aria-label="63 от 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 от 5 звезди</span></div>
+            <p id="review-text-62">Най-накрая едно забавно приложение за изучаване на японски канджи... Винаги съм намирал приложенията за скучни и разочароващи, но най-накрая ето едно цветно и игриво. Тогава тестовете са супер насочени и наистина ефективни. честито</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">15 юли 2025 г.</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="Прочетете пълния преглед" data-collapse-label="Свиване на прегледа" data-expand-label="Прочетете пълния преглед"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="Предишен отзив"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} от {total}">1 от 18</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} от {total}">1 от 63</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="Следващ отзив"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>Назад към последния преглед</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon, обратно в началото"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

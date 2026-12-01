@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"he","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/he/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"הופכים קאנג׳י לקלפים שאי אפשר להפסיק לאסוף. חידונים, סיפורים, קרבות וחזרה מרווחת מ-JLPT N5 עד N1. השיטה רצינית. האפליקציה פחות.","inLanguage":"he","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">הורדה בחינם</a>
           <p>בלי כרטיס אשראי. בלי פרסומות.<br>רק אתה והקאנג׳י הראשון באוסף שלך.</p>
         </div>
+
+        <div class="hero-proof" aria-label="Kanjidon במספרים">
+          <span><strong>35,000</strong> הורדות</span>
+          <span><strong>6,000+</strong> קלפים</span>
+          <span><strong>16</strong> סוגי חידונים</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="Kanjidon פועלת בטלפון חכם">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="חבילת קלפים JLPT N5" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="Kanjidon במספרים">
-        <span><strong>33,000+</strong> הורדות</span>
-        <span><strong>6,000+</strong> קלפים</span>
-        <span><strong>16</strong> סוגי חידונים</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon חוגג חמישה כוכבים" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="ביקורות חמישה כוכבים ממשתמשי Kanjidon">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="קרוסלה" data-review-carousel aria-label="ביקורות חמישה כוכבים ממשתמשי Kanjidon">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="1 מתוך 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>סוף סוף אפליקציה שבנויה כמו שצריך. מהנה ושימושית לשינון.</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">אפליקציה נחמדה להתחיל ביפנית</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">10 בנובמבר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="2 מתוך 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>אני מת על האפליקציה הזאת ומשתמש בה כל יום. Kanjidon היא כלי נהדר ללמוד לזהות קאנג׳י.</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">שלום! אפליקציה מעניינת. אהבתי את התרגול, את הסיפורים ואת הצגת החומר. פיתוח מוצלח!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">1 בנובמבר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="3 מתוך 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>לאסוף קלפים כמו במשחק מדרבן אותך, והחידונים עוזרים מאוד.</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">האפליקציה נפלאה! חיפשתי הרבה זמן, אבל לא מצאתי כזה טוב, היו או בתשלום או לא עובדים. כאן הם ילעסו הכל ויכניסו לך את זה לתוך הפה. מתרגלים קאנג'י, היראגנה, קטקנה, אונומי וקוניומי. הורד, לא תצטער על זה!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">28 באוקטובר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="4 מתוך 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>אפליקציה מעולה למתחילים. לומדים תוך איסוף קלפי קאנג׳י, מתחרים באחרים, יוצרים פרופיל, מכירים חברים ובונים חפיסות. כדאי ללמוד קודם היראגנה וקטקאנה. אם רוצים ללמוד, פשוט מתקינים, אני אהבתי מאוד.</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">אני נותן 5 כוכבים כי לדעתי הוא בנוי טוב מאוד. עם בן לוויה כזה בכיס אתה יכול ללמוד קאנג'י במהירות!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">22 באוקטובר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="5 מתוך 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>אני אוהב את Kanjidon.</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">זה כיף ללמוד. כמו משחק שבו אתה מקבל יותר נקודות ניסיון.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">10 באוקטובר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="6 מתוך 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>רק התקנתי וכבר הרושם הראשון היה מצוין: מבנה פשוט ומתוכנן היטב, עם המון תרגילים לכתיבה, הבנה וזיכרון. הרעיון של פתיחת חבילות גאוני ועוזר לקשר מיד תמונה לקאנג׳י. המפתחים יצרו פנינה אמיתית.</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">אני ממש אוהב את זה כרגע :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">9 באוקטובר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="7 מתוך 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>גישה משחקית ומהנה. קהילת Discord נעימה והצוות נגיש ופתוח להצעות. מעולה.</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">זה עתה התקנתי את האפליקציה הזו - היא נראית נחמדה ושימושית גם לשינון קאנג'י וגם לתרגול דקדוק!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">6 באוקטובר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="8 מתוך 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>אפליקציה נהדרת ללימוד קאנג׳י עם כתיבה, כרטיסיות, האזנה, שאלות בחירה ומצב התמונות והאימוג׳י האהוב עליי. הקלפים מרגישים כמו קלפי אספנות אמיתיים ואינם משעממים בכלל.</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">מאוד יפה ומאוד שימושי!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2 באוקטובר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="9 מתוך 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>מאז שגיליתי את Kanjidon, הגישה שלי לקאנג׳י השתנתה לגמרי לטובה. הלימוד זורם, מהנה וסוף סוף גם יעיל. זה בדיוק הכלי שחיפשתי. למי שרוצה ללמוד יפנית ברצינות, האפליקציה משנה את המשחק. מומלץ מאוד.</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">הטוב ביותר בלימוד יפנית</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">29 בספטמבר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="10 מתוך 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>היא הפתיעה אותי לטובה.</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">אפליקציה מהנה למתחילים עבור קאנה וקאנג'י. יש כמות עצומה של פוטנציאל.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">24 בספטמבר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="11 מתוך 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>אפליקציה יפהפייה. מרגישים כמה תשוקה הושקעה בה. כל הכבוד.</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">אפליקציה מדהימה ותמיכת לקוחות מדהימה לחלוטין! הם עזרו לי לפתור בעיית תמחור אזורית באופן מיידי. ממליץ בחום לכל מי שלומד יפנית!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">16 באוגוסט 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="12 מתוך 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>אפליקציה נהדרת ללימוד יפנית בכיף. אני אוהבת לאסוף את הקלפים, והצבעים והאיורים נפלאים.</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">תמיכה בדירוג 1000 הם מגיבים במהירות. היה להם באג אבל הם תיקנו אותו במהירות, מזל טוב. צוות מאוד קשוב, שווה לקנות מנוי❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">12 באוגוסט 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="13 מתוך 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>אפליקציה יפה עם רעיון חדשני ומהנה שבאמת גורם לרצות ללמוד.</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">כל הכבוד, כרטיסים יפים ומעוררי השראה.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">31 ביולי 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="14 מתוך 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>אפליקציה מעניינת שבנויה כמו משחק קלפים. רואים שהמפתחים משקיעים, והתגובה המהירה של הצוות היא יתרון ענק.</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">סוף סוף אפליקציה שימושית ומהנה שעוזרת לי לשנן קאנג'י, יפה!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">25 ביולי 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="15 מתוך 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>אני אוהבת את האפליקציה. היא חזותית מאוד ולכן קל יותר ללמוד: לכל קלף איור, הגייה ומשפט לדוגמה. יש גם קטעים קצרים ביפנית, רומאג׳י וספרדית. התרגילים מצוינים ואפילו הגרסה החינמית עוזרת מאוד. שווה להוריד.</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">נראה מאוד נחמד, איכותי, טוב מאוד ומחושב שיעורים ומסביר, הלוואי שהכל היה בחינם אבל נההה אבל אפליקציות טובות אני יכול לראות שזה יהיה גדול בקרוב 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">24 ביולי 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="16 מתוך 63" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>האפליקציה השתפרה מאוד. אפשר ללמוד היראגנה, קטקאנה וקאנג׳י במהירות, בקלות ובדרכים רבות.</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">האפליקציה טובה מאוד ללומדים חדשים. ביישום זה, אנו מתחילים ללמוד על ידי איסוף קלפי קאנג'י. אנחנו יכולים גם להתחרות עם אחרים בלמידה זו. אנחנו יכולים גם לבחור חשבון ולהכיר חברים. כמובן, ראשית עליך לשנן את האלפביתים כגון Hiragana katakana. אתה יכול גם להקים סיפון. אם אתה רוצה ללמוד, התקן אותה, זו אפליקציה נחמדה, אהבתי אותה💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">23 ביולי 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="17 מתוך 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>אחרי ניסיונות רבים מצאתי סוף סוף את האפליקציה המושלמת והמהנה. הגרסה החינמית כבר מצוינת, ועם המנוי היא בלתי מנוצחת.</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">אני עם הגרסה הבסיסית שרציתי לנסות קודם, אבל באמת עשויה היטב. הרעיון של פתיחת המעטפות כדי לפתוח את הקלפים הוא מבריק, החלק בסיפור גם מאוד נחמד והדקדוק נראה מוצלח, מחובר לרמה n5 וכו'. אם הייתה הצעה כלשהי בהחלט הייתי עובר לגרסת הפרימיום אבל מומלץ בחום!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">23 ביולי 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="18 מתוך 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
-            <p>אפליקציית לימוד שונה באמת. לקלפים תפקיד חשוב, והחידונים והשיטה בנויים היטב. הצוות תמיד זמין לשאלות.</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">נהדר!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">18 ביולי 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="19 מתוך 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-18">אני אוהב את קנג'ידון</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">16 ביולי 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="20 מתוך 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-19">זה עתה התקנתי את האפליקציה, אבל במבט ראשון יש לה מבנה ממש פשוט ועשוי היטב שלא כמו רבים אחרים שניסיתי. אתה יכול להתאמן עם תרגילים רבים ושונים לשיפור הכתיבה, ההבנה, הזיכרון ועוד. יתר על כן, הרעיון של פירוק הוא באמת מבריק ומאפשר לך לשייך מיד תמונה לקאנג'י עצמו. ברכות למפתחים, המשיכו בדרך הזו כי באמת יצרתם פנינה.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">25 ביוני 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="21 מתוך 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-20">אפליקציה יפה, מלאה ומעודדת אותך להמשיך ללמוד, עד כה הכי טוב שניסיתי אי פעם. שאלה, האם יש דרך לא לקבל את התמונה כרקע של הקאנג'י במהלך התרגילים? אחרת אני מתמקד בתמונה ולא במשיכות, תודה</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">21 ביוני 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="22 מתוך 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-21">הורידו את האפליקציה בעיניים עצומות פעם אחת וזה מטורף ומהנה. למעשה, לא עובר יום בלי שאתה בתוכו כדי לשחק וללמוד בו זמנית.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">21 ביוני 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="23 מתוך 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-22">אפליקציה פנטסטית שהופכת דבר משעמם כמו לימוד קאנג'י למהנה ומגרה, גם פנטסטית היא העובדה שיש את הדקדוק של כל הרמות של ה-jlpt, והמון דיאלוגים מחולקים לפי רמות, אני מקווה שעבור רמות N3, N2 ו-N1 יתווספו עוד דיאלוגים, זו תהיה האפליקציה הסופית</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">20 ביוני 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="24 מתוך 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-23">אחרי הרבה ניסיונות סוף סוף מצאתי את האפליקציה המושלמת והכיפית!!! חינם וכבר בסדר אבל עם מנוי זה הופך ללא תחרות!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">16 ביוני 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="25 מתוך 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-24">האפליקציה לא רק מנגנת ביטויים, היא מלמדת אותך</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">11 ביוני 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="26 מתוך 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-25">גישה שובבה ומהנה. מחלוקת עם קהילה ידידותית וצוותית, נגישה ופתוחה להצעות לשיפור. גָדוֹל.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">30 במאי 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="27 מתוך 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-26">אפליקציה נהדרת ללמוד קאנג'י. יש לו מספר מצבים לתרגל אותם: כתיבה, כרטיסי פלאש, האזנה, בחירות והאהוב עלי: מצב תמונה/אימוג'י. קלפי קנג'ידון פלאש הם בסגנון קלפי משחק של פוקימון/דיג'ימון. הם לא משעממים כמו אפליקציות כרטיסי פלאש אחרות.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">28 במאי 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="28 מתוך 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-27">יותר מנפלא</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">19 במרץ 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="29 מתוך 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-28">מאז שגיליתי את קנג'ידון, הגישה שלי לקאנג'י השתנתה לחלוטין לטובה. אני מאוד מרוצה ממנו: האפליקציה הופכת את הלמידה לזורמת, מהנה ולבסוף יעילה. זה הכלי שחיפשתי לשנן קאנג'י ללא מאמץ. אם אתה רוצה ללמוד יפנית ברצינות, האפליקציה הזו היא מחליפה משחק. מומלץ מאוד! גם בגלל שאחרי זמן קצר תבין שאתה יכול להתגבר על קיר הקאנג'י כקושי למידה...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">18 במרץ 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="30 מתוך 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-29">אפליקציה שונה מהאחרות ללמידה. לגורם הקלפים תפקיד חשוב, בנוסף לכך שהחידונים ושיטת הלמידה בנויים היטב. הצוות תמיד זמין לענות על כל שאלה.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">17 במרץ 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="31 מתוך 63" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ אחת האפליקציות המעניינות ביותר שניסיתי ללימוד קאנג'י. רעיון כרטיס האספנות הופך את הלימוד להרבה יותר מרתק, ואתגרי ה-PvP מוסיפים אלמנט תחרותי נחמד. הסיפורים גם כתובים היטב ועוזרים להפוך את הקאנג'י לקל יותר לזכור. החזרה המרווחת עובדת היטב והתקדמות ה-JLPT ברורה. אינטגרציה עם כלים כמו Satori Reader ו-Anki תעשה את זה אפילו טוב יותר. בסך הכל, אפליקציה עשויה היטב.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">14 במרץ 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="32 מתוך 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-31">ניסיתי אפליקציות רבות וזו מנצחת אותן בכל היבט.
+זה תמיד מרגש כשאתה פותח עוד חבילה עם סט טרי של קאנג'י שאתה יכול ללמוד.
+סוגים שונים של חידונים המאמתים את הידע שלך בקאנג'י ויש לך משוב מיידי עד כמה למדת מילים חדשות.
+למי שאוהב למידה תחרותית יש את Battle Arena בו תוכלו לבדוק מי מהיר וטוב יותר בזיהוי קאנג'י.
+לפחות אבל לא אחרון, המפתחים מגיבים מאוד ופתוחים להצעות לשיפור האפליקציה.
+ואם יש לך בעיות כלשהן, התמיכה מהירה ומועילה.
+אז אם אתם מחפשים את האפליקציה שבה תוכלו סוף סוף ללמוד קאנג'י באמת, אני חושב שרק מצאת אותה.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 במרץ 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="33 מתוך 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-32">עדכון: בעדכון האחרון תוקן תרגום הקלפים, הוא לא היה מושלם, אבל הרבה יותר טוב. עדכון: האפליקציה נתמכת באופן פעיל על ידי מפתחים. התמיכה מגיבה במהירות לבקשות</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 במרץ 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="34 מתוך 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-33">אני מאוד אוהב את האפליקציה הזו, יש בה כל מה שאני צריך מאפליקציה כזו, זה באמת נראה שהמפתחים עשו כמיטב יכולתם. אגב, הם עזרו לי לפתור את שתי הבעיות שלי באותו יום שביקשתי, תודה רבה לכם!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">4 במרץ 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="35 מתוך 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-34">זה הפתיע אותי מאוד לחיוב.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">19 בפברואר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="36 מתוך 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-35">מדהים, באמת</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">15 בפברואר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="37 מתוך 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-36">אפליקציה יפה! יש באמת הרבה תשוקה מאחורי זה! כל הכבוד!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">12 בפברואר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="38 מתוך 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-37">אני חושב שזו אפליקציה נחמדה שבה אתה יכול ללמוד יפנית בצורה מהנה. אני מאוד אוהב לאסוף כרטיסים ואני מאוד מעריך את הצבעים והעיצובים</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 בינואר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="39 מתוך 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-38">אהבתי מאוד את האפליקציה. אם מחיר המנוי היה קצת יותר נמוך, הייתי קונה מנוי. אם התשלום השנתי היה נמוך יותר, הייתי יכול לקנות אותו. או אם המחיר של האופציה לכל החיים היה נמוך מהתשלום השנתי, אני מרוצה מכל השאר.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 בינואר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="40 מתוך 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-39">אפליקציה יפהפייה עם רעיון חדשני ומהנה לעורר למידה.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">23 בינואר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="41 מתוך 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-40">גיליתי את האפליקציה בטיקטוק ומיד הורדתי אותה. אני משתמש בו כבר כמה שבועות (נרשמתי עכשיו) ואני אוהב את זה, זה בדיוק מה שחיפשתי בתור לומד יפנית מתחיל. בנוסף התמיכה הייתה סופר נחמדה! אני לומד קאנג'י בצורה מרתקת שבאמת עובדת בשבילי! מומלץ מאוד</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">23 בינואר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="42 מתוך 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-41">אפליקציה נפלאה! האם אתם יכולים להוסיף קאנאס עבור yi, ye, wi, wu ו-we?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">19 בינואר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="43 מתוך 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-42">אפליקציה מעניינת. חידוד למשחק קלפים. ברור שהמפתחים מנסים. פלוס ענק לתקשורת מהירה עם צוות הפיתוח.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">15 בינואר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="44 מתוך 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-43">עד כה מאוד מעודן, מעניין ומעשי!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">12 בינואר 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="45 מתוך 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-44">אני אוהב את האפליקציה הזו ואני משתמש בה כל יום.  האפליקציה המבוססת על ינשוף נעשתה כל כך נוראית שנאלצתי להפסיק להשתמש בה, אבל עדיין רציתי משהו שיעזור לי להתאמן וללמוד קצת יפנית.  קנג'ידון הוא כלי נפלא שעוזר לך ללמוד לזהות קנג'י שונים.
+
+אנא המשיכו בעבודה הטובה, אל תעשו את הטעויות של הינשוף!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">18 בדצמבר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="46 מתוך 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-45">כל מי שניסה את כוחו בלימוד קאנג'י יידע כמה זה מייגע ומורכב. הגישה של קנג'ידון שונה לחלוטין. הוא משלב משחק ולמידה, מבריק!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">1 בדצמבר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="47 מתוך 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-46">תמיד למדתי על ידי משחק, אז אני מאוד מעריך את הסגנון של האפליקציה! שימושי מאוד גם בסוף מפגש הלימוד להמשך תרגול יפנית! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">20 בנובמבר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="48 מתוך 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-47">אפליקציה ממש קלה ומהנה! יש בו כמה קטעים מעניינים, חלקם אפילו קצת מוסתרים ומחכים להתגלות, כדי להתאמן וללמוד קאנג'י חדש! זה רק יכול להשתפר 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">19 בנובמבר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="49 מתוך 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-48">סוף סוף יישום מובנה היטב! כיף ושימושי לשינון! 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">17 בנובמבר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="50 מתוך 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-49">אפליקציה פנטסטית ללימוד/תיקון יפנית בכל הרמות. קל, אינטואיטיבי ומלא.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">14 בנובמבר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="51 מתוך 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-50">אפליקציה מעולה למי שרוצה להתאמן וללמוד את השפה היפנית, פשוטה, אינטואיטיבית ומהנה מאוד</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">13 בנובמבר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="52 מתוך 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-51">שימושי למדי</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">10 בנובמבר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="53 מתוך 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-52">ממש שימושי, אני לומד המון קאנג'י ונהנה מאוד! אין פרסומות, וזה דבר נדיר באפליקציות, לכולם יש אותן עכשיו, ממש נהדר</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">31 באוקטובר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="54 מתוך 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-53">אני אוהב את האפליקציה. זה מאוד ויזואלי וקל יותר ללמוד כך (בכל קלף יש תמונות, ההגייה שלו ומשפט לדוגמה). יש לו גם מיני קריאות (תוכלו לראות כתיבה יפנית, ברומאג'י ובספרדית). מאוד שימושי אם אתה רוצה ללמוד מהר ולהיות חזותי. תרגילי התרגול שלך טובים מאוד. יש לי את הגרסה החינמית והיא עוזרת לי מאוד. שווה להוריד. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">26 באוקטובר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="55 מתוך 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-54">הפלטפורמה משופרת, היא טובה, היא קלה ללמידה, מהירה ויש לה גם דרכים רבות ללמוד Hiragana, Katakana וקאנג'י.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">24 באוקטובר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="56 מתוך 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-55">זה מאוד מגניב אני לומד יפנית מהר יותר</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">17 באוקטובר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="57 מתוך 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-56">אפליקציה שימושית מאוד ללימוד קאנג'י</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">5 באוקטובר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="58 מתוך 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-57">האפליקציה מאוד נחמדה והרבה יותר טובה ללמידה תוך כדי כיף זה יהיה טוב לעשות שחקנים נגד שחקנים כמו קצת קלאש רויאל אבל תיזהר שיש לו יותר איכות מהמשחקים האחרים אולי יש צדדים שליליים אבל כרגע אני לא רואה אבל המשחק הזה הוא סופר נחמד בשביל ליהנות ואם אתה אוהב לפתוח חבילות אלפא כמו קצת קלפי פוקימון או משהו אני באמת אראה לך שיהיה לך יותר כיף</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">9 בספטמבר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="59 מתוך 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-58">טוב</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">5 בספטמבר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="60 מתוך 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-59">אפליקציה נפלאה! קל וכיף ללמוד ככה, איסוף קלפים כאילו זה משחק מגרה אותך וגם החידונים עוזרים לך מאוד!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">4 בספטמבר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="61 מתוך 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-60">חיית לימוד הקאנג'י של האפליקציה הזו... אסוף קלפים, נפץ חידונים והעלה רמה כמו מקצוען, משימות מהנות וללא BS. מושלם עבור חנונים יפנים. האפליקציה הזו היא הדרך הטובה ביותר ללמוד קאנג'י בלי השטויות המשעממות של אפליקציות אחרות</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">1 בספטמבר 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="ביקורת" aria-label="62 מתוך 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-61">אפליקציה מאוד אינפורמטיבית וקלה לשימוש. מחמאות! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">31 באוגוסט 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="ביקורת" aria-label="63 מתוך 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 מתוך 5 כוכבים</span></div>
+            <p id="review-text-62">סוף סוף אפליקציה שכיף ללמוד קאנג'י יפני... תמיד מצאתי אפליקציות משעממות ומאכזבות אבל סוף סוף הנה אפליקציה צבעונית ושובבה. אז החידונים הם סופר ממוקדים ויעילים באמת. מזל טוב</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">15 ביולי 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="קרא את הסקירה המלאה" data-collapse-label="כווץ את הביקורת" data-expand-label="קרא את הסקירה המלאה"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="הביקורת הקודמת"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} מתוך {total}">1 מתוך 18</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} מתוך {total}">1 מתוך 63</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="הביקורת הבאה"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>חזרה לסקירה האחרונה</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon, חזרה להתחלה"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"pl","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/pl/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"Zamień kanji w kolekcjonerskie karty. Quizy, historie, bitwy i powtórki rozłożone w czasie od JLPT N5 do N1. Metoda jest poważna. Aplikacja trochę mniej.","inLanguage":"pl","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">Pobierz za darmo</a>
           <p>Bez karty płatniczej. Bez reklam.<br>Tylko ty i pierwsze kanji w twojej kolekcji.</p>
         </div>
+
+        <div class="hero-proof" aria-label="Najważniejsze liczby Kanjidon">
+          <span><strong>35 000</strong> pobrań</span>
+          <span><strong>6 000+</strong> kart</span>
+          <span><strong>16</strong> rodzajów quizów</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="Kanjidon na smartfonie">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="Paczka kart JLPT N5" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="Najważniejsze liczby Kanjidon">
-        <span><strong>33 000+</strong> pobrań</span>
-        <span><strong>6 000+</strong> kart</span>
-        <span><strong>16</strong> rodzajów quizów</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon świętuje pięć gwiazdek" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="Pięciogwiazdkowe opinie użytkowników Kanjidon">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="karuzela" data-review-carousel aria-label="Pięciogwiazdkowe opinie użytkowników Kanjidon">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="1 z 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Wreszcie dobrze zaprojektowana aplikacja. Zabawna i naprawdę pomocna w zapamiętywaniu.</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">fajna aplikacja do rozpoczęcia w języku japońskim</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">10 listopada 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="2 z 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Uwielbiam tę aplikację i korzystam z niej codziennie. Kanjidon to świetne narzędzie do nauki rozpoznawania kanji.</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">Witam! Ciekawa aplikacja. Podobała mi się praktyka, historie i prezentacja materiału. Pomyślny rozwój!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">1 listopada 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="3 z 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Zbieranie kart jak w grze podtrzymuje motywację, a quizy naprawdę pomagają.</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">aplikacja jest cudowna! Szukałem długo, ale nie mogłem znaleźć tak dobrego, były albo płatne, albo niedziałające. tutaj wszystko przeżują i wepchną do ust. Praktykowane są Kanji, Hiragana, Katakana, Onyomi i Kunyomi. pobierz, nie pożałujesz!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">28 października 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="4 z 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Świetna aplikacja dla początkujących. Uczysz się, kolekcjonując karty kanji, możesz rywalizować z innymi, stworzyć profil, poznawać nowych ludzi i budować własne talie. Najpierw warto opanować hiraganę i katakanę. Jeśli chcesz się uczyć, zainstaluj ją, mnie bardzo się spodobała.</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">Daję 5 gwiazdek, bo moim zdaniem jest bardzo dobrze zbudowany. Z takim towarzyszem w kieszeni możesz szybko nauczyć się kanji!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">22 października 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="5 z 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Uwielbiam Kanjidon.</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">Nauka jest przyjemna. Podobnie jak w grze, w której zdobywasz więcej punktów doświadczenia.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">10 października 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="6 z 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Dopiero zainstalowałem aplikację, a pierwsze wrażenie jest znakomite: wszystko jest proste i dobrze zaprojektowane, inaczej niż w wielu innych aplikacjach. Jest mnóstwo ćwiczeń z pisania, rozumienia i pamięci. Pomysł otwierania paczek jest genialny i od razu pomaga połączyć obraz z kanji. Twórcy stworzyli prawdziwą perełkę.</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">Bardzo mi się to w tej chwili podoba :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">9 października 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="7 z 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Lekka, zabawna forma nauki. Na Discordzie działa sympatyczna społeczność, a zespół jest dostępny i otwarty na sugestie. Super.</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">Właśnie zainstalowałem tę aplikację - wygląda ładnie i jest przydatna zarówno do zapamiętywania kanji, jak i ćwiczenia gramatyki!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">6 października 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="8 z 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Świetna aplikacja do kanji: pisanie, fiszki, słuchanie, testy i mój ulubiony tryb obrazów oraz emoji. Fiszki Kanjidon przypominają prawdziwe karty kolekcjonerskie i wcale nie są nudne.</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">bardzo piękne i bardzo przydatne!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2 października 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="9 z 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Odkąd odkryłem Kanjidon, moje podejście do kanji całkowicie zmieniło się na lepsze. Nauka jest płynna, przyjemna i wreszcie skuteczna. To dokładnie takie narzędzie, jakiego szukałem. Jeśli poważnie myślisz o japońskim, ta aplikacja zmienia wszystko. Zdecydowanie polecam.</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">najlepiej uczyć się japońskiego</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">29 września 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="10 z 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Aplikacja bardzo pozytywnie mnie zaskoczyła.</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">zabawna aplikacja dla początkujących dla kana i kanji. ma ogromny potencjał.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">24 września 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="11 z 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Piękna aplikacja. Naprawdę czuć, ile włożono w nią pasji. Brawo.</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">Niesamowita aplikacja i absolutnie niesamowita obsługa klienta! Pomogli mi natychmiast rozwiązać regionalny problem z cenami. Gorąco polecam każdemu, kto uczy się japońskiego!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">16 sierpnia 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="12 z 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Świetna aplikacja do nauki japońskiego przez zabawę. Uwielbiam kolekcjonować karty, a kolory i ilustracje są fantastyczne.</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">Ocena wsparcia 1000 Szybko reagują. Mieli błąd, ale szybko go naprawili, gratulacje. Bardzo uprzejmy zespół, warto kupić subskrypcję❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">12 sierpnia 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="13 z 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Piękna aplikacja z nowatorskim i zabawnym pomysłem, który naprawdę zachęca do nauki.</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">Bardzo dobrze zrobione, piękne kartki i inspirujące.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">31 lipca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="14 z 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Ciekawa aplikacja zbudowana jak gra karciana. Widać zaangażowanie twórców, a szybki kontakt z zespołem to ogromny plus.</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">Wreszcie przydatna, zabawna aplikacja, która pomaga mi zapamiętać kanji, pięknie!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">25 lipca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="15 z 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Uwielbiam tę aplikację. Mocno stawia na obrazy, więc nauka staje się łatwiejsza: każda karta ma ilustrację, wymowę i przykładowe zdanie. Są też krótkie teksty po japońsku, w romaji i po hiszpańsku. Ćwiczenia są świetne, a nawet darmowa wersja bardzo mi pomaga. Warto pobrać.</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">wydaje się bardzo fajny, wysokiej jakości, bardzo dobre i przemyślane lekcje i wyjaśnienia, szkoda, że to wszystko nie było darmowe, ale nieee, ale dobre aplikacje Widzę, że wkrótce będą duże 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">24 lipca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="16 z 63" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Aplikacja znacznie się poprawiła. Hiragany, katakany i kanji można uczyć się szybko, łatwo i na wiele sposobów.</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">Aplikacja jest bardzo dobra dla nowych uczniów. W tej aplikacji naukę zaczynamy od zbierania kart kanji. W tej nauce możemy także konkurować z innymi. Możemy także wybrać konto i zaprzyjaźnić się. Oczywiście najpierw trzeba zapamiętać alfabety takie jak Hiragana katakana. Można także ustawić talię. Jeśli chcesz się nauczyć to zainstaluj, fajna aplikacja, spodobała mi się💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">23 lipca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="17 z 63" data-review-tone="2" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Po wielu próbach wreszcie znalazłem idealną, a przy tym zabawną aplikację. Darmowa wersja jest już świetna, ale subskrypcja czyni ją bezkonkurencyjną.</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">Jestem z wersją podstawową, którą chciałem wypróbować jako pierwszą, ale jest naprawdę dobrze wykonana. Pomysł otwierania kopert w celu odblokowania kart jest genialny, część historii jest również bardzo przyjemna, a gramatyka wydaje się dobrze zrobiona, połączenie z poziomem n5 itp. Gdyby była jakakolwiek oferta, zdecydowanie przerzuciłbym się na wersję premium, ale gorąco polecam!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">23 lipca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="18 z 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
-            <p>Naprawdę inna aplikacja do nauki. Karty odgrywają ważną rolę, a quizy i metoda są bardzo dobrze przemyślane. Zespół zawsze chętnie odpowiada na pytania.</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">Świetnie!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">18 lipca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="19 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-18">Kocham KanjiDon</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">16 lipca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="20 z 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-19">Właśnie zainstalowałem aplikację, ale na pierwszy rzut oka ma naprawdę prostą i dobrze wykonaną strukturę, w przeciwieństwie do wielu innych, które próbowałem. Możesz ćwiczyć za pomocą wielu różnych ćwiczeń, aby poprawić pisanie, rozumienie, pamięć i wiele więcej. Co więcej, pomysł rozpakowywania jest naprawdę genialny i pozwala od razu skojarzyć obraz z samym kanji. Gratulacje dla programistów, kontynuujcie tę ścieżkę, ponieważ naprawdę stworzyliście perełkę.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">25 czerwca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="21 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-20">Piękna aplikacja, kompletna i zachęcająca do kontynuowania nauki, najlepsza, jaką kiedykolwiek próbowałem. pytanie, czy istnieje sposób, aby obraz nie był tłem kanji podczas ćwiczeń? w przeciwnym razie skupiam się na obrazie, a nie na obrysach, dziękuję</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">21 czerwca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="22 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-21">Pobierz aplikację z zamkniętymi oczami, a będzie szalona i zabawna. Właściwie nie ma dnia, w którym nie będziesz mógł się bawić i jednocześnie uczyć.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">21 czerwca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="23 z 63" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-22">fantastyczna aplikacja, która sprawia, że nudne rzeczy, takie jak nauka kanji, są zabawne i stymulujące, fantastyczny jest także fakt, że zawiera gramatykę wszystkich poziomów jlpt i wiele dialogów podzielonych według poziomów. Mam nadzieję, że dla poziomów N3, N2 i N1 dodanych zostanie więcej dialogów, byłaby to ostateczna aplikacja</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">20 czerwca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="24 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-23">Po wielu próbach w końcu znalazłem idealną i zabawną aplikację!!! Darmowe i już ok, ale z abonamentem staje się nie do pobicia!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">16 czerwca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="25 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-24">Aplikacja nie tylko odtwarza frazy, ona Cię uczy</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">11 czerwca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="26 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-25">Zabawne i zabawne podejście. Discord z przyjazną i zespołową społecznością, która jest dostępna i otwarta na sugestie dotyczące ulepszeń. Świetnie.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">30 maja 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="27 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-26">Świetna aplikacja do nauki kanji. Ma kilka trybów do ćwiczenia: pisanie, fiszki, słuchanie, dokonywanie wyborów i mój ulubiony: tryb obrazu/emoji. Karty Kanjidon Flash są w stylu kart do gry Pokemon/Digimon. Nie są nudne jak inne aplikacje z fiszkami.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">28 maja 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="28 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-27">Więcej niż cudowne</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">19 marca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="29 z 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-28">Odkąd odkryłem KanjiDon, moje podejście do kanji całkowicie się zmieniło na lepsze. Jestem z tego bardzo zadowolony: dzięki aplikacji nauka jest płynna, przyjemna i wreszcie skuteczna. To narzędzie, którego szukałem, aby bez wysiłku zapamiętywać kanji. Jeśli chcesz poważnie nauczyć się japońskiego, ta aplikacja zmieni zasady gry. Gorąco polecam! także dlatego, że po krótkim czasie zdasz sobie sprawę, że możesz pokonać ścianę kanji jako trudność w nauce...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">18 marca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="30 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-29">Aplikacja inna niż wszystkie do nauki. Oprócz tego, że quizy i metoda uczenia się są dobrze zorganizowane, ważną rolę odgrywa czynnik kartowy. Zespół jest zawsze dostępny, aby odpowiedzieć na wszelkie pytania.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">17 marca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="31 z 63" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ Jedna z najciekawszych aplikacji, jakie wypróbowałem do nauki kanji. Pomysł na kolekcjonerską kartę sprawia, że ​​nauka jest znacznie bardziej wciągająca, a wyzwania PvP dodają fajny element rywalizacji. Historie są również dobrze napisane i ułatwiają zapamiętanie znaków kanji. Powtarzanie w odstępach działa dobrze, a progresja JLPT jest wyraźna. Integracja z narzędziami takimi jak Satori Reader i Anki sprawi, że będzie jeszcze lepiej. Ogólnie bardzo dobrze wykonana aplikacja.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">14 marca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="32 z 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-31">Wypróbowałem wiele aplikacji i ta pobija je pod każdym względem.
+Zawsze jest ekscytujące, gdy otwierasz kolejne opakowanie ze świeżym zestawem znaków kanji, których możesz się nauczyć.
+Różne rodzaje quizów weryfikujących Twoją znajomość kanji i masz natychmiastową informację zwrotną, jak dobrze nauczyłeś się nowych słów.
+Dla tych, którzy lubią rywalizację, jest Battle Arena, gdzie możesz sprawdzić, kto jest szybszy i lepszy w rozpoznawaniu znaków kanji.
+Co najmniej, programiści są bardzo responsywni i otwarci na sugestie dotyczące ulepszenia aplikacji.
+A jeśli masz jakiekolwiek problemy, wsparcie jest szybkie i pomocne.
+Jeśli więc szukasz aplikacji, w której w końcu możesz naprawdę nauczyć się kanji, myślę, że właśnie ją znalazłeś.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 marca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="33 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-32">Aktualizacja: w najnowszej aktualizacji poprawiono tłumaczenie kart, nie było idealnie, ale znacznie lepiej. Aktualizacja: aplikacja jest aktywnie wspierana przez programistów. Wsparcie szybko reaguje na prośby</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 marca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="34 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-33">Bardzo podoba mi się ta aplikacja, ma wszystko, czego potrzebuję od takiej aplikacji, naprawdę wygląda na to, że programiści dali z siebie wszystko. Nawiasem mówiąc, pomogli mi rozwiązać moje dwa problemy tego samego dnia, w którym o to poprosiłem, wielkie dzięki!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">4 marca 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="35 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-34">Zaskoczyło mnie to bardzo pozytywnie.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">19 lutego 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="36 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-35">niesamowite, naprawdę</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">15 lutego 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="37 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-36">Piękna aplikacja! Kryje się za tym naprawdę wielka pasja! Dobrze zrobiony!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">12 lutego 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="38 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-37">Myślę, że to fajna aplikacja, dzięki której możesz nauczyć się japońskiego w zabawny sposób. Bardzo lubię kolekcjonować karty i naprawdę doceniam kolory i wzory</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 stycznia 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="39 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-38">Aplikacja bardzo mi się spodobała. Gdyby cena abonamentu była nieco niższa, kupiłbym abonament. Gdyby opłata roczna była niższa, mógłbym kupić. Albo jeśli cena opcji dożywotniej była niższa od opłaty rocznej, wszystko inne mnie zadowala.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 stycznia 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="40 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-39">Piękna aplikacja z innowacyjnym i zabawnym pomysłem stymulującym naukę.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">23 stycznia 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="41 z 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-40">Aplikację odkryłem na tiktoku i od razu ją pobrałem. Używam go od kilku tygodni (teraz subskrybowałem) i bardzo mi się podoba. Właśnie tego szukałem jako początkujący uczeń japońskiego. Poza tym wsparcie było bardzo miłe! Uczę się kanji w angażujący sposób, który naprawdę mi odpowiada! Gorąco polecam</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">23 stycznia 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="42 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-41">Wspaniała aplikacja! Czy możecie dodać kanas dla yi, ye, wi, wu i my?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">19 stycznia 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="43 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-42">Ciekawa aplikacja. Ostrzenie do gry karcianej. Widać, że twórcy się starają. I ogromny plus za szybką komunikację z zespołem deweloperskim.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">15 stycznia 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="44 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-43">jak dotąd bardzo wyrafinowane, ciekawe i praktyczne!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">12 stycznia 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="45 z 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-44">Uwielbiam tę aplikację i używam jej codziennie.  Aplikacja oparta na sowach stała się tak okropna, że ​​musiałam przestać jej używać, ale nadal chciałam czegoś, co pomogłoby mi ćwiczyć i uczyć się japońskiego.  Kanjidon to wspaniałe narzędzie pomagające nauczyć się rozpoznawać różne znaki kanji.
+
+Kontynuuj dobrą pracę, nie popełniaj błędów sowy!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">18 grudnia 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="46 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-45">Każdy, kto próbował swoich sił w nauce kanji, będzie wiedział, jakie to żmudne i skomplikowane. Podejście Kanjidon jest zupełnie inne. Łączy w sobie zabawę i naukę, genialne!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">1 grudnia 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="47 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-46">Zawsze uczyłem się, grając, więc naprawdę doceniam styl aplikacji! Bardzo przydatne również na koniec sesji nauki, aby kontynuować praktykę japońskiego! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">20 listopada 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="48 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-47">Naprawdę łatwa i przyjemna aplikacja! Zawiera kilka interesujących sekcji, niektóre nawet trochę ukryte i czekają na odkrycie, abyś mógł się szkolić i uczyć się nowego kanji! Może być już tylko lepiej 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">19 listopada 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="49 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-48">Wreszcie dobrze zorganizowana aplikacja! Zabawne i przydatne do zapamiętywania! 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">17 listopada 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="50 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-49">Fantastyczna aplikacja do nauki/powtórzenia języka japońskiego na wszystkich poziomach. Łatwe, intuicyjne i kompletne.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">14 listopada 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="51 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-50">Doskonała aplikacja dla tych, którzy chcą trenować i uczyć się języka japońskiego, prosta, intuicyjna i bardzo przyjemna</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">13 listopada 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="52 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-51">całkiem przydatne</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">10 listopada 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="53 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-52">Naprawdę przydatne, uczę się dużo kanji i świetnie się bawię! Żadnych reklam, a to rzadkość w aplikacjach, teraz każdy je ma, naprawdę świetnie</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">31 października 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="54 z 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-53">Uwielbiam tę aplikację. Jest BARDZO wizualna i łatwiej się jej nauczyć (na każdej karcie znajdują się obrazki, jej wymowa i przykładowe zdanie). Zawiera także miniodczyty (można zobaczyć pisma japońskie, w języku romaji i hiszpańskim). BARDZO przydatne, jeśli chcesz się szybko uczyć i jesteś wzrokowcem. Twoje ćwiczenia praktyczne są bardzo dobre. Mam wersję darmową i bardzo mi pomaga. Warto pobrać. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">26 października 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="55 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-54">Platforma jest ulepszona, jest dobra, łatwa do nauczenia, szybka i ma także wiele sposobów na naukę hiragany, katakany i kanji.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">24 października 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="56 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-55">to bardzo fajne. Szybciej uczę się japońskiego</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">17 października 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="57 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-56">Bardzo przydatna aplikacja do nauki kanji</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">5 października 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="58 z 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-57">Aplikacja jest bardzo fajna i znacznie lepsza do nauki podczas zabawy. Dobrze byłoby walczyć z graczami, jakby to było trochę clash royale, ale uważaj, ma lepszą jakość niż inne gry, być może mają negatywne strony, ale na razie nie widzę, ale ta gra jest super fajna do zabawy i jeśli lubisz otwierać pakiety alfa, takie jak karty Pokémon lub coś takiego, naprawdę radzę ci, zobaczysz, że będziesz się dobrze bawić</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">9 września 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="59 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-58">dobrze</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">5 września 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="60 z 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-59">Wspaniała aplikacja! Nauka w ten sposób jest łatwa i przyjemna, zbieranie kart jak gra stymuluje, a quizy również bardzo ci pomagają!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">4 września 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="61 z 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-60">Bestia ucząca się kanji w tej aplikacji... zbieraj karty, rozwiązuj quizy i zdobywaj kolejne poziomy jak profesjonalista, zabawne misje i żadnych problemów. Idealny dla japońskich nerdów. ta aplikacja to najlepszy sposób na naukę kanji bez nudnych bzdur innych aplikacji</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">1 września 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="opinia" aria-label="62 z 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-61">Bardzo pouczająca i łatwa w użyciu aplikacja. Gratulacje! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">31 sierpnia 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="opinia" aria-label="63 z 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 z 5 gwiazdek</span></div>
+            <p id="review-text-62">Wreszcie fajna aplikacja do nauki japońskiego kanji... Zawsze uważałem aplikacje za nudne i rozczarowujące, ale w końcu mamy kolorową i zabawną aplikację. Wtedy quizy są super ukierunkowane i naprawdę skuteczne. Gratulacje</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">15 lipca 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="Przeczytaj pełną recenzję" data-collapse-label="Zwiń recenzję" data-expand-label="Przeczytaj pełną recenzję"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="Poprzednia opinia"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} z {total}">1 z 18</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} z {total}">1 z 63</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="Następna opinia"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>Powrót do najnowszej recenzji</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon, wróć na górę"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

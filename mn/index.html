@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"mn","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/mn/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"Ханзыг цуглуулгын карт болго. JLPT N5-аас N1 хүртэл сорил, түүх, тулаан, зайтай давтлага. Арга нь нухацтай. Апп нь арай хөнгөн.","inLanguage":"mn","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">Үнэгүй татах</a>
           <p>Банкны карт хэрэггүй. Зар сурталчилгаа байхгүй.<br>Зөвхөн чи болон цуглуулгын чинь анхны ханз.</p>
         </div>
+
+        <div class="hero-proof" aria-label="Kanjidon-ы гол тоонууд">
+          <span><strong>35,000</strong> таталт</span>
+          <span><strong>6,000+</strong> карт</span>
+          <span><strong>16</strong> төрлийн сорил</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="Ухаалаг утсан дээрх Kanjidon">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="JLPT N5 картын багц" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="Kanjidon-ы гол тоонууд">
-        <span><strong>33,000+</strong> таталт</span>
-        <span><strong>6,000+</strong> карт</span>
-        <span><strong>16</strong> төрлийн сорил</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon таван одыг тэмдэглэж байна" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="Kanjidon хэрэглэгчдийн таван одтой үнэлгээ">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="тойруулга" data-review-carousel aria-label="Kanjidon хэрэглэгчдийн таван одтой үнэлгээ">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 1" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Эцэст нь нэг зөв бүтэцтэй апп. Хөгжилтэй, тогтооход үнэхээр хэрэгтэй.</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">Япон хэлээр эхлэх сайхан програм</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">2026 оны арван нэгдүгээр сарын 10</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 2" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Би энэ апп-д дуртай, өдөр бүр ашигладаг. Kanjidon бол ханзыг таньж сурах гайхалтай хэрэгсэл.</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">Сайн уу! Сонирхолтой програм. Дадлага, түүх, материалын танилцуулга надад таалагдсан. Амжилттай хөгжил!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">2026 оны арван нэгдүгээр сарын 1</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 3" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Тоглоом шиг карт цуглуулах нь урам өгч, сорилууд нь их тусалдаг.</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">програм нь гайхалтай юм! Удаан хайсан ч тийм сайн олдсонгүй, цалинтай ч юм уу, ажил хийдэггүй ч юм уу. Энд тэд бүгдийг зажилж, аманд чинь чихэх болно. Канжи, Хирагана, Катакана, Онёми, Кунёми зэрэг дасгалуудыг хийдэг. татаж ав, та харамсахгүй!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">2026 оны аравдугаар сарын 28</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 4" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Анхлан суралцагчдад маш сайн апп. Ханзны карт цуглуулангаа сурч, бусадтай өрсөлдөж, профайл үүсгэн, найз нөхөдтэй болж, өөрийн багцаа бүрдүүлж болно. Эхлээд хирагана, катаканагаа сурсан байвал илүү тохиромжтой. Сурахыг хүсвэл татаж аваарай, надад маш их таалагдсан.</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">Миний бодлоор маш сайн баригдсан тул би 5 од өгдөг. Халаасандаа ийм хамтрагч байвал ханзыг хурдан сурах боломжтой!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">2026 оны аравдугаар сарын 22</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 5" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Kanjidon надад үнэхээр таалагддаг.</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">Сурахад хөгжилтэй байдаг. Тоглоом шиг та илүү их туршлага оноо авах болно.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">2026 оны аравдугаар сарын 10</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 6" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Аппыг суулгаад л анхны сэтгэгдэл гайхалтай байлаа: бүтэц нь энгийн, сайтар бодож хийсэн бөгөөд бичих, ойлгох, тогтоох чадварт зориулсан олон дасгалтай. Багц нээх санаа үнэхээр ухаалаг, зураг болон ханзны холбоо шууд тогтдог. Хөгжүүлэгчид жинхэнэ эрдэнэ бүтээжээ.</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">Яг одоо надад үнэхээр таалагдаж байна :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">2026 оны аравдугаар сарын 9</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 7" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Тоглоомоор сурах хөгжилтэй арга. Discord нийгэмлэг найрсаг, багтай холбогдоход амархан бөгөөд санал хүсэлтэд нээлттэй. Маш сайн.</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">Би энэ аппликейшнийг саяхан суулгасан. Энэ нь ханз цээжлэх, дүрмийн дадлага хийхэд тохиромжтой бөгөөд ашигтай харагдаж байна!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">2026 оны аравдугаар сарын 6</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 8" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Ханз сурахад зориулсан гайхалтай апп. Бичих, флаш карт, сонсох, сонгох асуулт, мөн миний дуртай зураг/эможи горим гээд бүгд бий. Kanjidon-ы картууд жинхэнэ цуглуулгын карт шиг санагддаг, огт уйтгартай биш.</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">маш үзэсгэлэнтэй, маш хэрэгтэй!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2026 оны аравдугаар сарын 2</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 9" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Kanjidon-ыг олсноос хойш ханз сурах арга маань бүрэн өөрчлөгдөж, илүү сайжирсан. Сурах үйл явц одоо жигд, хөгжилтэй, хамгийн гол нь үр дүнтэй. Миний хайж байсан хэрэгсэл яг энэ байжээ. Япон хэлийг нухацтай сурахыг хүссэн хүнд энэ апп үнэхээр том өөрчлөлт авчирна. Чин сэтгэлээсээ санал болгож байна.</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">Япон хэл сурах хамгийн шилдэг нь</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">2026 оны есдүгээр сарын 29</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 10" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Намайг үнэхээр сайхан гайхшруулсан.</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">Кана болон ханзуудад зориулсан хөгжилтэй анхан шатны програм. асар их нөөц бололцоотой.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">2026 оны есдүгээр сарын 24</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 11" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Үнэхээр гоё апп! Ард нь хичнээн их сэтгэл, хөдөлмөр байгааг мэдэрч болно. Мундаг.</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">Гайхалтай програм, үнэхээр гайхалтай хэрэглэгчийн дэмжлэг! Тэд надад бүс нутгийн үнийн асуудлыг нэн даруй шийдвэрлэхэд тусалсан. Япон хэл сурч байгаа хэн бүхэнд зөвлөж байна!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">2026 оны наймдугаар сарын 16</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 12" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Япон хэлийг хөгжилтэйгээр сурахад тохиромжтой апп. Карт цуглуулах их дуртай, өнгө болон зургууд нь ч үнэхээр гоё.</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">Дэмжлэгийн үнэлгээ 1000 Тэд хурдан хариу үйлдэл үзүүлдэг. Тэдэнд алдаа гарсан ч хурдан зассан, баяр хүргэе. Маш анхааралтай хамт олон, захиалга худалдаж авах нь зүйтэй❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">2026 оны наймдугаар сарын 12</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 13" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Шинэлэг, хөгжилтэй санаатай сайхан апп; үнэхээр сурах хүсэл төрүүлдэг.</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">Маш сайн хийсэн, сайхан картууд, урам зориг.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">2026 оны долоодугаар сарын 31</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 14" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Картын тоглоом шиг бүтээсэн сонирхолтой апп. Хөгжүүлэгчдийн хичээл зүтгэл харагддаг бөгөөд баг хурдан хариулдаг нь том давуу тал.</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">Эцэст нь ханз цээжлэхэд тус болох хэрэгтэй, хөгжилтэй програм байна, хөөрхөн!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">2026 оны долоодугаар сарын 25</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 15" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Энэ апп надад маш их таалагддаг. Зурагт тулгуурласан загвартай тул сурахад хялбар: карт бүр зураг, дуудлага, жишээ өгүүлбэртэй. Япон, ромажи, испани хэл дээрх богино уншлагууд ч бий. Дасгалууд нь маш сайн, үнэгүй хувилбар хүртэл надад их тус болж байна. Татаж авахад бүрэн үнэ цэнтэй.</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">маш сайхан, чанартай, маш сайн, бодож тунгаасан хичээлүүд, тайлбарласан юм шиг санагдаж байна, энэ бүхэн үнэ төлбөргүй байгаасай гэж хүсч байна, гэхдээ сайн програмууд удахгүй том болохыг харж байна 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">2026 оны долоодугаар сарын 24</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 16" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Апп их сайжирсан. Хирагана, катакана, ханзыг олон янзаар, хялбар бөгөөд хурдан сурч болно.</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">Энэхүү програм нь шинэ суралцагчдад маш тохиромжтой. Энэ програмд ​​​​бид ханз карт цуглуулж сурч эхэлдэг. Бид ч гэсэн энэ сургалтаараа бусадтай өрсөлдөж чадна. Мөн бид данс сонгож, найз нөхөдтэй болох боломжтой. Мэдээж эхлээд Хирагана катакана гэх мэт цагаан толгойн үсгийг цээжлэх хэрэгтэй. Та мөн тавцан тавьж болно. Сурахыг хүсвэл суулгаарай, гоё програм байна, таалагдлаа💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">2026 оны долоодугаар сарын 23</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 17" data-review-tone="2" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Олон апп туршсаны эцэст төгс, хөгжилтэй аппыг оллоо. Үнэгүй хувилбар нь ч маш сайн, харин захиалгатай бол өрсөлдөгчгүй.</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">Би эхлээд туршиж үзэхийг хүссэн үндсэн хувилбартай, гэхдээ үнэхээр сайн хийгдсэн. Картуудыг нээхийн тулд дугтуйг нээх санаа нь гайхалтай, түүхийн хэсэг нь бас маш сайхан бөгөөд дүрэм нь n5 түвшинтэй холбогдсон гэх мэт сайн хийгдсэн юм шиг байна. Хэрэв ямар нэгэн санал ирвэл би дээд зэрэглэлийн хувилбар руу шилжих байсан ч маш их санал болгож байна!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">2026 оны долоодугаар сарын 23</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 18" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
-            <p>Сурахад зориулсан үнэхээр өөр апп. Картууд чухал үүрэгтэй, сорил болон сурах арга нь сайн зохион байгуулагдсан. Баг нь асуулт бүрд үргэлж хариулдаг.</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">Гайхалтай!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">2026 оны долоодугаар сарын 18</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 19" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-18">Би КанжиДонд дуртай</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">2026 оны долоодугаар сарын 16</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 20" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-19">Би уг программыг саяхан суулгасан боловч эхлээд харахад энэ нь миний туршиж үзсэн бусад олон зүйлээс ялгаатай нь үнэхээр энгийн бөгөөд сайн хийгдсэн бүтэцтэй юм. Та бичих, ойлгох, санах ой болон бусад олон зүйлийг сайжруулахын тулд олон төрлийн дасгал хийж болно. Цаашилбал, задлах санаа нь үнэхээр гайхалтай бөгөөд зургийг ханзтай шууд холбох боломжийг танд олгоно. Хөгжүүлэгчиддээ баяр хүргэе, та үнэхээр эрдэнийн чулууг бүтээсэн тул энэ замаар үргэлжлүүлээрэй.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">2026 оны зургаадугаар сарын 25</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 21" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-20">Таныг үргэлжлүүлэн суралцахад уриалсан, бүрэн гүйцэд бүтээсэн сайхан програм нь миний туршиж үзсэн хамгийн шилдэг програм юм. Асуулт, дасгал хийх явцад ханз үсгийн арын дэвсгэрийг дүрслэхгүй байх арга бий юу? Үгүй бол би зурган дээр биш харин зураг дээр анхаарлаа хандуулдаг, баярлалаа</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">2026 оны зургаадугаар сарын 21</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 22" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-21">Аппликейшнийг нэг удаа нүдээ аниад татаж авбал галзуу бөгөөд хөгжилтэй. Яг үнэндээ та нартай зэрэгцэн тоглож, сурч мэдэхгүйгээр нэг ч өдөр өнгөрөхгүй.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">2026 оны зургаадугаар сарын 21</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 23" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-22">Ханз үсэг сурах гэх мэт уйтгартай зүйлсийг хөгжилтэй, сэтгэл хөдөлгөм болгодог гайхалтай програм нь jlpt-ийн бүх түвшний дүрэм, олон тооны харилцан яриануудыг түвшингээр нь хуваасан нь гайхалтай бөгөөд N3, N2, N1 түвшний хувьд илүү олон харилцан яриа нэмэгдэнэ гэж найдаж байна.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">2026 оны зургаадугаар сарын 20</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 24" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-23">Олон оролдлого хийсний эцэст би төгс, хөгжилтэй програмыг олсон!!! Үнэгүй бөгөөд аль хэдийн зүгээр, гэхдээ захиалгатай бол энэ нь ялагдашгүй болно!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">2026 оны зургаадугаар сарын 16</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 25" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-24">Энэхүү програм нь зөвхөн үг хэллэг тоглуулахгүй, танд зааж өгдөг</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">2026 оны зургаадугаар сарын 11</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 26" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-25">Хөгжилтэй, хөгжилтэй арга. Сайжруулах саналд нээлттэй, нөхөрсөг, багийн хамт олонтой зөрчилд. Гайхалтай.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">2026 оны тавдугаар сарын 30</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 27" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-26">Ханз сурахад тохиромжтой програм. Энэ нь тэдгээрийг дасгалжуулах хэд хэдэн горимтой: Бичих, флаш карт, сонсох, сонголт, миний дуртай: зураг/эможи горим. Канжидон флаш картууд нь покемон/дигимон тоглоомын хөзрийн хэв маягтай. Тэд бусад флаш картын програмууд шиг уйтгартай биш юм.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">2026 оны тавдугаар сарын 28</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 28" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-27">Гайхалтай гэхээсээ илүү</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">2026 оны гуравдугаар сарын 19</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 29" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-28">Би КанжиДоныг нээснээс хойш ханз үсэгт хандах хандлага маань бүрэн өөрчлөгдсөн. Би үүнд маш их баяртай байна: энэ програм нь сурахад хялбар, хөгжилтэй, эцэст нь үр дүнтэй болгодог. Энэ бол ханз үсгийг төвөггүй цээжлэхийн тулд хайж байсан хэрэгсэл юм. Хэрэв та япон хэлийг нухацтай сурахыг хүсч байвал энэ програм нь тоглоомыг өөрчлөх болно. Маш их зөвлөж байна! Мөн түүнчлэн богино хугацааны дараа та ханзны ханыг сурахад бэрхшээлтэй гэдгээ ойлгох болно...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">2026 оны гуравдугаар сарын 18</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 30" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-29">Сурахад зориулсан бусдаас ялгаатай програм. Асуулт, сурах арга барил нь сайн зохион байгуулалттай байхаас гадна картын хүчин зүйл чухал үүрэг гүйцэтгэдэг. Баг нь ямар ч асуултад хариулахад үргэлж бэлэн байдаг.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">2026 оны гуравдугаар сарын 17</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 31" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ Ханз сурах гэж оролдсон хамгийн сонирхолтой програмуудын нэг. Цуглуулгын картын санаа нь хичээлийг илүү сонирхолтой болгож, PvP сорилтууд нь өрсөлдөөний сайхан элементийг нэмдэг. Өгүүллэгүүд нь бас сайн бичигдсэн бөгөөд ханзыг санахад хялбар болгоход тусалдаг. Зайтай давталт нь сайн ажилладаг бөгөөд JLPT явц тодорхой байна. Satori Reader, Anki зэрэг хэрэгслүүдтэй нэгтгэх нь үүнийг илүү сайн болгоно. Ерөнхийдөө маш сайн хийгдсэн програм.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">2026 оны гуравдугаар сарын 14</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 32" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-31">Би олон програмыг туршиж үзсэн бөгөөд энэ нь тэдгээрийг бүх талаараа ялж байна.
+Та сурах боломжтой шинэ ханз бүхий өөр багцыг нээхэд үргэлж сэтгэл хөдөлдөг.
+Таны ханзны мэдлэгийг баталгаажуулах янз бүрийн сорилтууд бөгөөд та шинэ үгсийг хэр сайн сурсанаа шууд хариулах болно.
+Өрсөлдөөнт суралцах дуртай хүмүүсийн хувьд Battle Arena байдаг бөгөөд та ханз үсгийг хэн хурдан, илүү сайн таньж байгааг шалгах боломжтой.
+Хамгийн багаар бодоход хамгийн сүүлд биш, хөгжүүлэгчид нь маш мэдрэмжтэй бөгөөд програмыг сайжруулах саналд нээлттэй байдаг.
+Хэрэв танд ямар нэгэн асуудал байгаа бол тусламж нь хурдан бөгөөд тустай.
+Тиймээс хэрэв та ханзыг үнэхээр сурах боломжтой програм хайж байгаа бол та үүнийг саяхан олсон гэж бодож байна.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">2026 оны гуравдугаар сарын 5</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 33" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-32">Шинэчлэгдсэн: хамгийн сүүлийн үеийн шинэчлэлтээр картуудын орчуулгыг зассан, энэ нь төгс биш байсан ч хамаагүй дээр юм. Upd: програмыг хөгжүүлэгчид идэвхтэй дэмждэг. Тусламж нь хүсэлтэд хурдан хариу өгдөг</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">2026 оны гуравдугаар сарын 5</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 34" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-33">Би энэ програмд үнэхээр дуртай, надад ийм програмаас хэрэгтэй бүх зүйл байгаа, хөгжүүлэгчид чадах бүхнээ хийсэн бололтой. Дашрамд хэлэхэд, тэд намайг асуусан тэр өдөртөө л миний хоёр асуудлыг шийдвэрлэхэд тусалсан, та нарт маш их баярлалаа!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">2026 оны гуравдугаар сарын 4</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 35" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-34">Энэ нь намайг маш эерэгээр гайхшруулсан.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">2026 оны хоёрдугаар сарын 19</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 36" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-35">гайхалтай, үнэхээр</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">2026 оны хоёрдугаар сарын 15</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 37" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-36">Сайхан програм! Үүний цаана үнэхээр их хүсэл тэмүүлэл бий! Сайн байна!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">2026 оны хоёрдугаар сарын 12</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 38" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-37">Япон хэлийг хөгжилтэй байдлаар сурах боломжтой сайхан програм гэж бодож байна. Би карт цуглуулах дуртай, өнгө, загварт нь үнэхээр их талархдаг</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">2026 оны нэгдүгээр сарын 25</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 39" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-38">Надад програм маш их таалагдсан. Хэрэв захиалгын үнэ арай бага байсан бол би захиалга авах байсан. Хэрэв жилийн төлбөр бага байсан бол би үүнийг худалдаж авах боломжтой. Эсвэл насан туршийн сонголтын үнэ жилийн хураамжаас доогуур байсан бол би бусад бүх зүйлд сэтгэл хангалуун байна.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">2026 оны нэгдүгээр сарын 25</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 40" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-39">Сургалтыг идэвхжүүлэх шинэлэг, хөгжилтэй санаа бүхий сайхан програм.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">2026 оны нэгдүгээр сарын 23</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 41" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-40">Би тикток дээрх програмыг олж мэдээд шууд татаж авсан. Би үүнийг хэдэн долоо хоногийн турш ашиглаж байна (би одоо бүртгүүлсэн) надад таалагдаж байна, энэ бол анхлан Япон суралцагчийн хувьд миний хайж байсан зүйл юм. Дээрээс нь дэмжлэг үнэхээр сайхан байсан! Би ханз хэлийг сонирхолтой аргаар сурч байгаа нь надад үнэхээр тохиромжтой! Маш их зөвлөж байна</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">2026 оны нэгдүгээр сарын 23</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 42" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-41">Гайхалтай апп! Залуус та нар yi, ye, wi, wu, we-д канас нэмж болох уу?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">2026 оны нэгдүгээр сарын 19</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 43" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-42">Сонирхолтой програм. Хөзрийн тоглоомонд зориулж хурцалж байна. Хөгжүүлэгчид хичээж байгаа нь тодорхой байна. Мөн хөгжүүлэлтийн багтай хурдан харилцах нь маш том давуу тал юм.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">2026 оны нэгдүгээр сарын 15</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 44" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-43">өнөөг хүртэл маш нарийн, сонирхолтой, практик!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">2026 оны нэгдүгээр сарын 12</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 45" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-44">Би энэ програмд ​​дуртай бөгөөд үүнийг өдөр бүр ашигладаг.  Шар шувуунд суурилсан програм үнэхээр аймшигтай болсон тул би үүнийг ашиглахаа больсон ч Япон хэл сурах, дадлага хийхэд туслах ямар нэг зүйл хүссэн хэвээр байна.  Канжидон бол янз бүрийн ханзыг таньж сурахад туслах гайхалтай хэрэгсэл юм.
+
+Амжилтаа үргэлжлүүлээрэй, шар шувууны алдаа бүү хий!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">2025 оны арван хоёрдугаар сарын 18</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 46" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-45">Ханз сурах гэж оролдсон хэн бүхэн энэ нь ямар уйтгартай, төвөгтэй болохыг мэдэх болно. Канжидонгийн арга барил огт өөр. Энэ нь тоглох, суралцах хоёрыг хослуулсан, гайхалтай!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">2025 оны арван хоёрдугаар сарын 1</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 47" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-46">Би үргэлж тоглож сурдаг байсан тул програмын хэв маягт үнэхээр талархаж байна! Мөн сургалтын төгсгөлд Япон хэлээр үргэлжлүүлэн дадлага хийхэд маш их хэрэгтэй! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">2025 оны арван нэгдүгээр сарын 20</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 48" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-47">Үнэхээр хялбар бөгөөд хөгжилтэй програм! Энэ нь хэд хэдэн сонирхолтой хэсгүүдтэй, зарим нь бүр бага зэрэг нуугдаж, нээгдэхийг хүлээж байгаа тул өөрийгөө сургаж, шинэ ханз сурах болно! Энэ нь зөвхөн сайжирч чадна 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">2025 оны арван нэгдүгээр сарын 19</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 49" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-48">Эцэст нь сайн бүтэцтэй програм! Хөгжилтэй бөгөөд цээжлэхэд хэрэгтэй! 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">2025 оны арван нэгдүгээр сарын 17</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 50" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-49">Бүх түвшний япон хэл сурах/шинэлэх гайхалтай програм. Хялбар, ойлгомжтой, бүрэн гүйцэд.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">2025 оны арван нэгдүгээр сарын 14</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 51" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-50">Япон хэл сургах, сурах хүсэлтэй хүмүүст зориулсан маш сайн програм, энгийн, ойлгомжтой, маш хөгжилтэй</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">2025 оны арван нэгдүгээр сарын 13</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 52" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-51">нэлээд ашигтай</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">2025 оны арван нэгдүгээр сарын 10</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 53" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-52">Үнэхээр хэрэгтэй, би маш олон ханз сурч, маш их хөгжилтэй байна! Зар сурталчилгаа байхгүй, энэ нь апп-д ховор тохиолддог зүйл, одоо хүн бүрт байдаг, үнэхээр гайхалтай</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">2025 оны аравдугаар сарын 31</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 54" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-53">Би апп-д дуртай. Энэ нь маш үзэгдэхүйц бөгөөд үүнийг сурахад илүү хялбар байдаг (карт бүр зураг, түүний дуудлага, жишээ өгүүлбэртэй). Мөн жижиг уншлагатай (та япон бичгийг ромажи болон испани хэлээр харж болно). Хэрэв та хурдан сурахыг хүсч байгаа бөгөөд харааны хувьд маш хэрэгтэй. Таны дасгал сургуулилт маш сайн байна. Надад үнэгүй хувилбар байгаа бөгөөд энэ нь надад маш их тус болж байна. Татаж авах нь зүйтэй. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">2025 оны аравдугаар сарын 26</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 55" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-54">Платформ нь сайжирсан, сайн, сурахад хялбар, хурдан бөгөөд хирагана, катакана, ханз сурах олон арга замтай.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">2025 оны аравдугаар сарын 24</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 56" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-55">маш сайхан байна би япон хэлийг хурдан сурдаг</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">2025 оны аравдугаар сарын 17</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 57" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-56">Ханз сурахад маш хэрэгтэй програм</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">2025 оны аравдугаар сарын 5</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 58" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-57">Аппликэйшн нь маш гоё бөгөөд хөгжилтэй байх зуураа сурахад илүү дээр юм. Тоглогчдын эсрэг тоглогчдыг бага зэрэг Clash Royale шиг тогловол сайн байх болно гэхдээ болгоомжтой байгаарай энэ нь бусад тоглоомуудаас илүү чанартай байж магадгүй сөрөг талууд байгаа ч одоохондоо би олж харахгүй байна, гэхдээ энэ тоглоом зугаацахад маш сайхан бөгөөд хэрэв та альфа багцуудыг нээх дуртай бол бага зэрэг Pokémon карт эсвэл дуртай зүйлээ харах болно.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">2025 оны есдүгээр сарын 9</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 59" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-58">сайн</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">2025 оны есдүгээр сарын 5</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 60" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-59">Гайхалтай апп! Ингэж сурахад хялбар бөгөөд хөгжилтэй, тоглоом шиг карт цуглуулах нь таныг урамшуулж, асуулт хариултууд ч танд маш их тус болно!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">2025 оны есдүгээр сарын 4</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 61" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-60">Энэ апп-ын ханз сурах араатан... карт цуглуулж, асуулт хариултыг амжилттай гүйцэтгээрэй, мэргэжлийн хүн шиг, хөгжилтэй даалгавар, BS-гүй. Японы тэнэгүүдэд төгс тохирно. Энэ програм нь бусад програмын уйтгартай утгагүй зүйлгүйгээр ханз сурах хамгийн сайн арга юм</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">2025 оны есдүгээр сарын 1</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 62" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-61">Маш мэдээлэл сайтай, хэрэглэхэд хялбар програм. Магтаал! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">2025 оны наймдугаар сарын 31</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="сэтгэгдэл" aria-label="63-оос 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-аас 5 од</span></div>
+            <p id="review-text-62">Эцэст нь Япон ханз сурах хөгжилтэй програм... Надад үргэлж уйтгартай, урам хугарах програмууд олддог байсан ч эцэст нь энд өнгөлөг, хөгжилтэй програм байна. Дараа нь асуулт хариултууд нь маш их зорилготой бөгөөд үнэхээр үр дүнтэй байдаг. Баяр хүргэе</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">2025 оны долоодугаар сарын 15</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="Бүрэн тоймыг уншина уу" data-collapse-label="Шүүмжийг буулгах" data-expand-label="Бүрэн тоймыг уншина уу"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="Өмнөх үнэлгээ"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{total}-оос {current}">18-оос 1</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{total}-оос {current}">63-оос 1</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="Дараагийн үнэлгээ"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>Хамгийн сүүлийн тойм руу буцах</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon, хуудасны эхэнд буцах"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

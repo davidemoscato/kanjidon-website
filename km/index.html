@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"km","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/km/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"បម្លែងកានជីទៅជាកាតសម្រាប់ប្រមូល។ តេស្ត រឿង ការប្រកួត និងការរំលឹកតាមចន្លោះពី JLPT N5 ដល់ N1។ វិធីរៀនម៉ឺងម៉ាត់។ កម្មវិធីវិញ មិនសូវម៉ឺងម៉ាត់ទេ។","inLanguage":"km","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">ទាញយកឥតគិតថ្លៃ</a>
           <p>មិនត្រូវការកាតឥណទាន។ គ្មានពាណិជ្ជកម្ម។<br>មានតែអ្នក និងកានជីដំបូងក្នុងបណ្ដុំរបស់អ្នក។</p>
         </div>
+
+        <div class="hero-proof" aria-label="តួលេខសំខាន់ៗរបស់ Kanjidon">
+          <span><strong>35,000</strong> ការទាញយក</span>
+          <span><strong>6,000+</strong> កាត</span>
+          <span><strong>16</strong> ប្រភេទតេស្ត</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="Kanjidon កំពុងដំណើរការលើស្មាតហ្វូន">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="កញ្ចប់កាត JLPT N5" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="តួលេខសំខាន់ៗរបស់ Kanjidon">
-        <span><strong>33,000+</strong> ការទាញយក</span>
-        <span><strong>6,000+</strong> កាត</span>
-        <span><strong>16</strong> ប្រភេទតេស្ត</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon អបអរផ្កាយប្រាំ" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="ការវាយតម្លៃផ្កាយប្រាំពីអ្នកប្រើ Kanjidon">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="វង់" data-review-carousel aria-label="ការវាយតម្លៃផ្កាយប្រាំពីអ្នកប្រើ Kanjidon">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="1 ក្នុងចំណោម 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>ទីបំផុតមានកម្មវិធីដែលរៀបចំបានល្អ។ សប្បាយ ហើយមានប្រយោជន៍សម្រាប់ការចងចាំ។</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">កម្មវិធីល្អដើម្បីចាប់ផ្តើមជាភាសាជប៉ុន</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">10 វិច្ឆិកា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="2 ក្នុងចំណោម 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>ខ្ញុំស្រឡាញ់កម្មវិធីនេះ ហើយប្រើវារាល់ថ្ងៃ។ Kanjidon ជាឧបករណ៍ដ៏អស្ចារ្យសម្រាប់រៀនស្គាល់កានជី។</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">សួស្តី! កម្មវិធីគួរឱ្យចាប់អារម្មណ៍។ ខ្ញុំចូលចិត្តការអនុវត្ត រឿង និងការបង្ហាញសម្ភារៈ។ ការអភិវឌ្ឍន៍ជោគជ័យ!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">1 វិច្ឆិកា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="3 ក្នុងចំណោម 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>ការប្រមូលកាតដូចលេងហ្គេមជំរុញអ្នក ហើយតេស្តជួយបានច្រើន។</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">កម្មវិធីគឺអស្ចារ្យណាស់! ខ្ញុំស្វែងរកយូរហើយ តែរកមិនឃើញទេ របស់ល្អបែបនេះ មានទាំងប្រាក់ខែ ឬអត់ការងារ។ នៅទីនេះ ពួកគេនឹងទំពារអ្វីៗគ្រប់យ៉ាង ហើយដាក់ចូលទៅក្នុងមាត់របស់អ្នក។ Kanji, Hiragana, Katakana, Onyomi និង Kunyomi ត្រូវបានអនុវត្ត។ ទាញយកអ្នកនឹងមិនសោកស្តាយវា!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">28 តុលា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="4 ក្នុងចំណោម 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>កម្មវិធីនេះល្អណាស់សម្រាប់អ្នកទើបចាប់ផ្តើម។ អ្នកអាចរៀនដោយប្រមូលកាតកានជី ប្រកួតជាមួយអ្នកដទៃ បង្កើតប្រវត្តិរូប ស្គាល់មិត្តភក្តិ និងរៀបចំកញ្ចប់កាតផ្ទាល់ខ្លួន។ គួររៀនហ៊ីរ៉ាហ្គាណា និងកាតាកាណាជាមុន។ បើចង់រៀន សូមទាញយក, ខ្ញុំចូលចិត្តវាខ្លាំងណាស់។</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">ខ្ញុំផ្តល់ផ្កាយ 5 ពីព្រោះតាមគំនិតរបស់ខ្ញុំវាត្រូវបានសាងសង់យ៉ាងល្អ។ ជាមួយនឹងដៃគូបែបនេះនៅក្នុងហោប៉ៅរបស់អ្នក អ្នកអាចរៀនអក្សរកានជីបានយ៉ាងឆាប់រហ័ស!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">22 តុលា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="5 ក្នុងចំណោម 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>ខ្ញុំស្រឡាញ់ Kanjidon។</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">វាជាការសប្បាយក្នុងការរៀន។ ដូចជាហ្គេមដែលអ្នកទទួលបានពិន្ទុបទពិសោធន៍កាន់តែច្រើន។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">10 តុលា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="6 ក្នុងចំណោម 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>ទើបតែដំឡើងប៉ុណ្ណោះ ប៉ុន្តែចំណាប់អារម្មណ៍ដំបូងរបស់ខ្ញុំល្អណាស់៖ រចនាសម្ព័ន្ធសាមញ្ញ និងរៀបចំបានល្អ ហើយមានលំហាត់ជាច្រើនសម្រាប់ការសរសេរ ការយល់ និងការចងចាំ។ គំនិតបើកកញ្ចប់ពិតជាឆ្លាតវៃ ព្រោះវាភ្ជាប់រូបភាពជាមួយកានជីបានភ្លាមៗ។ ក្រុមអ្នកអភិវឌ្ឍបានបង្កើតកម្មវិធីដ៏ពិសេសមួយ។</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">ខ្ញុំពិតជាចូលចិត្តវានៅពេលនេះ :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">9 តុលា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="7 ក្នុងចំណោម 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>វិធីរៀនបែបលេងហ្គេមដែលសប្បាយ។ សហគមន៍ Discord រួសរាយ ហើយក្រុមការងារងាយទាក់ទង និងបើកចំហចំពោះយោបល់។ ល្អណាស់។</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">ខ្ញុំទើបតែដំឡើងកម្មវិធីនេះ - វាមើលទៅល្អ និងមានប្រយោជន៍សម្រាប់ទាំងការទន្ទេញអក្សរកាន់ជី និងការអនុវត្តវេយ្យាករណ៍!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">6 តុលា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="8 ក្នុងចំណោម 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>កម្មវិធីដ៏អស្ចារ្យសម្រាប់រៀនកានជី។ មានការសរសេរ កាតរំលឹក ការស្តាប់ សំណួរជ្រើសរើស និងរបៀបរូបភាព/អ៊ីមូជីដែលខ្ញុំចូលចិត្តបំផុត។ កាត Kanjidon មានអារម្មណ៍ដូចកាតសម្រាប់ប្រមូលពិតៗ ហើយមិនធុញទ្រាន់ឡើយ។</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">ស្អាតណាស់ ហើយមានប្រយោជន៍ខ្លាំងណាស់!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2 តុលា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="9 ក្នុងចំណោម 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>ចាប់តាំងពីខ្ញុំស្គាល់ Kanjidon ទស្សនៈរបស់ខ្ញុំចំពោះកានជីបានផ្លាស់ប្តូរទៅវិជ្ជមានទាំងស្រុង។ ការរៀនឥឡូវរលូន សប្បាយ និងមានប្រសិទ្ធភាពពិតប្រាកដ។ នេះជាឧបករណ៍ដែលខ្ញុំកំពុងស្វែងរក។ សម្រាប់អ្នកចង់រៀនភាសាជប៉ុនយ៉ាងម៉ឺងម៉ាត់ កម្មវិធីនេះពិតជាធ្វើឱ្យមានភាពខុសគ្នា។ ខ្ញុំសូមណែនាំពេញទំហឹង។</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">ល្អបំផុតនៃការរៀនភាសាជប៉ុន</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">29 កញ្ញា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="10 ក្នុងចំណោម 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>វាធ្វើឱ្យខ្ញុំភ្ញាក់ផ្អើលលើសពីការរំពឹងទុក។</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">កម្មវិធីចាប់ផ្តើមសប្បាយសម្រាប់ kana និង kanji ។ មានសក្តានុពលយ៉ាងច្រើន។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">24 កញ្ញា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="11 ក្នុងចំណោម 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>កម្មវិធីស្អាតខ្លាំង! អាចមើលឃើញច្បាស់ថាមានការស្រឡាញ់ និងការខិតខំជាច្រើននៅពីក្រោយវា។ ធ្វើបានល្អណាស់។</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">កម្មវិធីដ៏អស្ចារ្យ និងការគាំទ្រអតិថិជនមិនគួរឱ្យជឿ! ពួកគេបានជួយខ្ញុំដោះស្រាយបញ្ហាតម្លៃក្នុងតំបន់ភ្លាមៗ។ សូមណែនាំដល់អ្នកដែលរៀនភាសាជប៉ុន!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">16 សីហា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="12 ក្នុងចំណោម 63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>កម្មវិធីល្អសម្រាប់រៀនភាសាជប៉ុនដោយសប្បាយ។ ខ្ញុំចូលចិត្តប្រមូលកាត ហើយពណ៌ និងរូបគំនូរក៏ស្អាតណាស់។</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">គាំទ្រការវាយតម្លៃ 1000 ពួកគេឆ្លើយតបយ៉ាងឆាប់រហ័ស។ ពួកគេមានកំហុស ប៉ុន្តែពួកគេបានជួសជុលវាយ៉ាងឆាប់រហ័ស សូមអបអរសាទរ។ ក្រុមការងារយកចិត្តទុកដាក់ខ្លាំងណាស់ ទិញជាវមួយ ❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">12 សីហា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="13 ក្នុងចំណោម 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>កម្មវិធីស្អាតមួយដែលមានគំនិតថ្មី និងសប្បាយ ហើយពិតជាធ្វើឱ្យចង់រៀន។</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">ធ្វើបានល្អណាស់ កាតដ៏ស្រស់ស្អាត និងលើកទឹកចិត្ត។</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">31 កក្កដា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="14 ក្នុងចំណោម 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>កម្មវិធីគួរឱ្យចាប់អារម្មណ៍ដែលរចនាដូចហ្គេមកាត។ ការខិតខំរបស់អ្នកអភិវឌ្ឍមើលឃើញច្បាស់ ហើយការឆ្លើយតបរហ័សរបស់ក្រុមគឺជាអត្ថប្រយោជន៍ដ៏ធំមួយ។</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">ទីបំផុត​កម្មវិធី​សប្បាយៗ​ដែល​មាន​ប្រយោជន៍​ដែល​ជួយ​ឱ្យ​ខ្ញុំ​ទន្ទេញ​អក្សរ​កាន់​ជី​បាន​យ៉ាង​ស្រស់​ស្អាត!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">25 កក្កដា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="15 ក្នុងចំណោម 63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>ខ្ញុំចូលចិត្តកម្មវិធីនេះណាស់។ វាផ្តោតលើរូបភាពខ្លាំង ដូច្នេះងាយរៀន៖ កាតនីមួយៗមានរូប ការបញ្ចេញសំឡេង និងប្រយោគឧទាហរណ៍។ ក៏មានអត្ថបទខ្លីជាភាសាជប៉ុន រ៉ូម៉ាជិ និងអេស្ប៉ាញផងដែរ។ លំហាត់ល្អណាស់ ហើយសូម្បីកំណែឥតគិតថ្លៃក៏ជួយខ្ញុំបានច្រើន។ ស័ក្តិសមនឹងទាញយក។</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">មើលទៅពិតជាល្អណាស់ គុណភាពខ្ពស់ ល្អណាស់ ហើយគិតមេរៀន និងពន្យល់ ជូនពរឱ្យវាឥតគិតថ្លៃទាំងអស់ណា៎ ហេហេ តែកម្មវិធីល្អ ខ្ញុំឃើញវាធំឆាប់ៗ👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">24 កក្កដា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="16 ក្នុងចំណោម 63" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>កម្មវិធីនេះបានប្រសើរឡើងច្រើន។ អាចរៀនហ៊ីរ៉ាហ្គាណា កាតាកាណា និងកានជីបានងាយ រហ័ស និងតាមវិធីជាច្រើន។</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">កម្មវិធីគឺល្អណាស់សម្រាប់អ្នកសិក្សាថ្មី។ នៅក្នុងកម្មវិធីនេះ យើងចាប់ផ្តើមរៀនដោយការប្រមូលកាត kanji ។ យើងក៏អាចប្រកួតប្រជែងជាមួយអ្នកដទៃក្នុងការសិក្សានេះ។ យើងក៏អាចជ្រើសរើសគណនីមួយ និងបង្កើតមិត្តបានផងដែរ។ ជា​ការ​ពិត​ណាស់ ដំបូង​អ្នក​ត្រូវ​ទន្ទេញ​អក្សរ​ដូច​ជា Hiragana katakana។ អ្នកក៏អាចរៀបចំតុបានដែរ។ បើអ្នកចង់រៀនដំឡើងវា វាជាកម្មវិធីល្អ ខ្ញុំចូលចិត្តវា💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">23 កក្កដា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="17 ក្នុងចំណោម 63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>បន្ទាប់ពីសាកល្បងជាច្រើន ទីបំផុតខ្ញុំបានរកឃើញកម្មវិធីដែលល្អ និងសប្បាយ។ កំណែឥតគិតថ្លៃល្អរួចហើយ ហើយជាមួយការជាវ វាគ្មានគូប្រៀប។</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">ខ្ញុំនៅជាមួយកំណែមូលដ្ឋានដែលខ្ញុំចង់សាកល្បងដំបូង ប៉ុន្តែពិតជាធ្វើបានយ៉ាងល្អ។ គំនិតនៃការបើកស្រោមសំបុត្រដើម្បីដោះសោកាតគឺអស្ចារ្យណាស់ ផ្នែកនៃរឿងក៏ល្អណាស់ ហើយវេយ្យាករណ៍ហាក់ដូចជាធ្វើបានល្អ ដោយត្រូវបានភ្ជាប់ទៅកម្រិត n5 ។</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">23 កក្កដា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="18 ក្នុងចំណោម 63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
-            <p>កម្មវិធីរៀនដែលពិតជាខុសពីគេ។ កាតមានតួនាទីសំខាន់ ហើយសំណួរ និងវិធីរៀនត្រូវបានរៀបចំយ៉ាងល្អ។ ក្រុមការងារក៏ត្រៀមខ្លួនជានិច្ចដើម្បីឆ្លើយសំណួរ។</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">អស្ចារ្យ!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">18 កក្កដា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="19 ក្នុងចំណោម 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-18">ខ្ញុំស្រឡាញ់ KanjiDon</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">16 កក្កដា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="20 ក្នុងចំណោម 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-19">ខ្ញុំទើបតែដំឡើងកម្មវិធី ប៉ុន្តែនៅ glance ដំបូង វាមានរចនាសម្ព័ន្ធសាមញ្ញ និងធ្វើបានល្អមិនដូចកម្មវិធីផ្សេងទៀតដែលខ្ញុំបានសាកល្បងទេ។ អ្នកអាចហ្វឹកហាត់ជាមួយលំហាត់ផ្សេងៗគ្នាជាច្រើន ដើម្បីកែលម្អការសរសេរ ការយល់ដឹង ការចងចាំ និងច្រើនទៀត។ លើសពីនេះ គំនិតនៃការវេចខ្ចប់ពិតជាអស្ចារ្យ និងអនុញ្ញាតឱ្យអ្នកភ្ជាប់រូបភាពភ្លាមៗជាមួយនឹងអក្សរកាន់ជីខ្លួនឯង។ សូមអបអរសាទរដល់អ្នកអភិវឌ្ឍន៍ សូមបន្តនៅលើផ្លូវនេះ ព្រោះអ្នកបានបង្កើតត្បូងពិតប្រាកដ។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">25 មិថុនា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="21 ក្នុងចំណោម 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-20">កម្មវិធីដ៏ស្រស់ស្អាត បំពេញ និងលើកទឹកចិត្តអ្នកឱ្យបន្តការសិក្សា រហូតមកដល់ពេលនេះ ល្អបំផុតដែលខ្ញុំធ្លាប់សាកល្បង។ សំណួរ តើ​មាន​វិធី​ណា​ដែល​មិន​មាន​រូបភាព​ជា​ផ្ទៃ​ខាង​ក្រោយ​នៃ​អក្សរ​ខាន់​ជី​ក្នុង​ពេល​ធ្វើ​លំហាត់​ដែរ​ឬ​ទេ? បើមិនដូច្នេះទេ ខ្ញុំផ្ដោតលើរូបភាព មិនមែនលើរូបភាពទេ អរគុណ</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">21 មិថុនា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="22 ក្នុងចំណោម 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-21">ទាញយកកម្មវិធីដោយបិទភ្នែកម្តង ហើយវាឆ្កួត និងសប្បាយ។ តាមពិតទៅ មិនមែនមួយថ្ងៃកន្លងផុតទៅដោយគ្មានអ្នកនៅខាងក្នុងដើម្បីលេង និងរៀនក្នុងពេលតែមួយនោះទេ។</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">21 មិថុនា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="23 ក្នុងចំណោម 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-22">កម្មវិធីដ៏អស្ចារ្យដែលធ្វើឱ្យរឿងគួរឱ្យធុញដូចជាការរៀនអក្សរ Kanji សប្បាយ និងជំរុញចិត្ត ហើយក៏អស្ចារ្យផងដែរគឺការពិតដែលថាមានវេយ្យាករណ៍គ្រប់កម្រិតនៃ jlpt ហើយការសន្ទនាជាច្រើនដែលបែងចែកតាមកម្រិត ខ្ញុំសង្ឃឹមថាសម្រាប់កម្រិត N3, N2 និង N1 ការសន្ទនាបន្ថែមទៀតត្រូវបានបន្ថែម វានឹងក្លាយជាកម្មវិធីច្បាស់លាស់។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">20 មិថុនា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="24 ក្នុងចំណោម 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-23">បន្ទាប់ពីការព្យាយាមជាច្រើន ទីបំផុតខ្ញុំបានរកឃើញកម្មវិធីដ៏ល្អឥតខ្ចោះ និងរីករាយ!!! ឥតគិតថ្លៃ និងយល់ព្រម ប៉ុន្តែជាមួយនឹងការជាវ វាក្លាយជាមិនអាចឈ្នះ!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">16 មិថុនា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="25 ក្នុងចំណោម 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-24">កម្មវិធីនេះមិនគ្រាន់តែលេងឃ្លាប៉ុណ្ណោះទេ វាបង្រៀនអ្នកផងដែរ។</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">11 មិថុនា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="26 ក្នុងចំណោម 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-25">វិធីសាស្រ្តលេងសើចនិងរីករាយ។ ការមិនចុះសម្រុងជាមួយសហគមន៍មិត្តភាព និងក្រុមដែលអាចចូលដំណើរការបាន និងបើកចំហចំពោះការផ្ដល់យោបល់សម្រាប់ការកែលម្អ។ អស្ចារ្យ។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">30 ឧសភា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="27 ក្នុងចំណោម 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-26">កម្មវិធីដ៏អស្ចារ្យដើម្បីរៀនអក្សរកានជី។ វាមានរបៀបជាច្រើនដើម្បីអនុវត្តពួកវា៖ ការសរសេរ កាតពន្លឺ ការស្តាប់ ជម្រើស និងអ្វីដែលខ្ញុំចូលចិត្ត៖ របៀបរូបភាព/សញ្ញាអារម្មណ៍។ កាត Kanjidon Flash មានទម្រង់លេងបៀ Pokemon/digimon។ ពួកវាមិនធុញទ្រាន់ដូចកម្មវិធី flash card ផ្សេងទៀតទេ។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">28 ឧសភា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="28 ក្នុងចំណោម 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-27">អស្ចារ្យជាង</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">19 មីនា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="29 ក្នុងចំណោម 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-28">ចាប់តាំងពីខ្ញុំបានរកឃើញ KanjiDon វិធីសាស្រ្តរបស់ខ្ញុំចំពោះ Kanji បានផ្លាស់ប្តូរទាំងស្រុងសម្រាប់កាន់តែប្រសើរ។ ខ្ញុំ​រីករាយ​ជាមួយ​វា៖ កម្មវិធី​នេះ​ធ្វើ​ឱ្យ​ការ​រៀន​សូត្រ​មាន​ភាព​សប្បាយ​រីក​រាយ និង​ជា​ចុង​ក្រោយ​មាន​ប្រសិទ្ធភាព។ វា​ជា​ឧបករណ៍​ដែល​ខ្ញុំ​កំពុង​ស្វែង​រក​ដើម្បី​ទន្ទេញ​អក្សរ​កាន់​ជី​ដោយ​មិន​បាច់​ប្រឹង​ប្រែង។ ប្រសិនបើអ្នកចង់រៀនភាសាជប៉ុនយ៉ាងម៉ត់ចត់ កម្មវិធីនេះគឺជាកម្មវិធីផ្លាស់ប្តូរហ្គេម។ ផ្តល់អនុសាសន៍ខ្ពស់! ផងដែរព្រោះបន្ទាប់ពីមួយរយៈពេលខ្លីអ្នកនឹងដឹងថាអ្នកអាចយកឈ្នះជញ្ជាំងកានជីដែលជាការលំបាកក្នុងការសិក្សា ...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">18 មីនា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="30 ក្នុងចំណោម 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-29">កម្មវិធីខុសពីកម្មវិធីផ្សេងទៀតសម្រាប់ការរៀន។ កត្តាកាតដើរតួនាទីយ៉ាងសំខាន់ បន្ថែមពីលើការពិតដែលកម្រងសំណួរ និងវិធីសាស្រ្តសិក្សាត្រូវបានរៀបចំយ៉ាងល្អ។ ក្រុមការងារតែងតែមានដើម្បីឆ្លើយសំណួរណាមួយ។</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">17 មីនា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="31 ក្នុងចំណោម 63" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ ជាកម្មវិធីដែលគួរឱ្យចាប់អារម្មណ៍បំផុតមួយដែលខ្ញុំបានព្យាយាមរៀនអក្សរកានជី។ គំនិតកាតដែលប្រមូលបានធ្វើឱ្យការសិក្សាកាន់តែមានការចូលរួម ហើយការប្រកួតប្រជែង PvP បន្ថែមធាតុប្រកួតប្រជែងដ៏ល្អ។ សាច់រឿងក៏ត្រូវបានសរសេរយ៉ាងល្អ និងជួយធ្វើឱ្យកានជីងាយស្រួលក្នុងការចងចាំ។ ពាក្យដដែលៗដែលមានចន្លោះដំណើរការល្អ ហើយដំណើរការ JLPT គឺច្បាស់។ ការរួមបញ្ចូលជាមួយឧបករណ៍ដូចជា Satori Reader និង Anki នឹងធ្វើឱ្យវាកាន់តែប្រសើរឡើង។ សរុបមក កម្មវិធីដែលផលិតបានល្អណាស់។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">14 មីនា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="32 ក្នុងចំណោម 63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-31">ខ្ញុំបានសាកល្បងកម្មវិធីជាច្រើន ហើយកម្មវិធីនេះកំពុងវាយលុកពួកគេគ្រប់ផ្នែក។
+វាតែងតែគួរឱ្យរំភើបនៅពេលអ្នកបើកកញ្ចប់មួយផ្សេងទៀតជាមួយនឹងសំណុំអក្សរកានជីថ្មីៗដែលអ្នកអាចរៀនបាន។
+កម្រងសំណួរជាច្រើនប្រភេទដែលផ្ទៀងផ្ទាត់ចំណេះដឹងរបស់អ្នកអំពីកានជី ហើយអ្នកមានមតិកែលម្អភ្លាមៗថាតើអ្នករៀនពាក្យថ្មីបានល្អប៉ុណ្ណា។
+សម្រាប់អ្នកដែលចូលចិត្តការរៀនប្រកួតប្រជែង មាន Battle Arena ដែលអ្នកអាចពិនិត្យមើលថាតើអ្នកណាលឿនជាង និងពូកែក្នុងការស្គាល់អក្សរកាន់ជី។
+យ៉ាងហោចណាស់ ប៉ុន្តែមិនយូរទេ អ្នកអភិវឌ្ឍន៍មានការឆ្លើយតបយ៉ាងខ្លាំង និងបើកចំហចំពោះការផ្ដល់យោបល់សម្រាប់ការកែលម្អកម្មវិធី។
+ហើយប្រសិនបើអ្នកមានបញ្ហាណាមួយ ជំនួយគឺរហ័ស និងមានប្រយោជន៍។
+ដូច្នេះ ប្រសិនបើអ្នកកំពុងស្វែងរកកម្មវិធីដែលអ្នកពិតជាអាចរៀនអក្សរកានជី ខ្ញុំគិតថាអ្នកទើបតែរកឃើញវាហើយ។</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 មីនា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="33 ក្នុងចំណោម 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-32">អាប់ដេត៖ នៅក្នុងការអាប់ដេតចុងក្រោយបំផុត ការបកប្រែកាតត្រូវបានកែ វាមិនល្អឥតខ្ចោះទេ ប៉ុន្តែប្រសើរជាង។ Upd៖ កម្មវិធីត្រូវបានគាំទ្រយ៉ាងសកម្មដោយអ្នកអភិវឌ្ឍន៍។ ការគាំទ្រឆ្លើយតបយ៉ាងឆាប់រហ័សចំពោះសំណើ</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 មីនា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="34 ក្នុងចំណោម 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-33">ខ្ញុំពិតជាចូលចិត្តកម្មវិធីនេះ វាមានអ្វីគ្រប់យ៉ាងដែលខ្ញុំត្រូវការពីកម្មវិធីបែបនេះ វាពិតជាមើលទៅហាក់ដូចជាអ្នកអភិវឌ្ឍន៍បានប្រឹងប្រែងអស់ពីសមត្ថភាព។ ដោយវិធីនេះ ពួកគេបានជួយខ្ញុំដោះស្រាយបញ្ហារបស់ខ្ញុំពីរថ្ងៃដូចគ្នា ដែលខ្ញុំបានសុំវា អរគុណច្រើនអ្នក!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">4 មីនា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="35 ក្នុងចំណោម 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-34">វាធ្វើឱ្យខ្ញុំភ្ញាក់ផ្អើលជាវិជ្ជមាន។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">19 កុម្ភៈ 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="36 ក្នុងចំណោម 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-35">មិនគួរឱ្យជឿ, ពិតជា</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">15 កុម្ភៈ 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="37 ក្នុងចំណោម 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-36">កម្មវិធីដ៏ស្រស់ស្អាត! ពិតជាមានចំណង់ចំណូលចិត្តច្រើនណាស់! ធ្វើបានល្អ!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">12 កុម្ភៈ 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="38 ក្នុងចំណោម 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-37">ខ្ញុំ​គិត​ថា​វា​ជា​កម្មវិធី​ដ៏​ល្អ​មួយ​ដែល​អ្នក​អាច​រៀន​ភាសា​ជប៉ុន​យ៉ាង​សប្បាយ។ ខ្ញុំពិតជាចូលចិត្តការប្រមូលសន្លឹកបៀ ហើយខ្ញុំពិតជាពេញចិត្តចំពោះពណ៌ និងការរចនា</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 មករា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="39 ក្នុងចំណោម 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-38">ខ្ញុំចូលចិត្តកម្មវិធីខ្លាំងណាស់។ ប្រសិនបើតម្លៃនៃការជាវទាបជាងបន្តិច ខ្ញុំនឹងទិញជាវ។ ប្រសិនបើថ្លៃប្រចាំឆ្នាំទាបជាងខ្ញុំអាចទិញវាបាន។ ឬប្រសិនបើតម្លៃនៃជម្រើសពេញមួយជីវិតគឺទាបជាងថ្លៃសេវាប្រចាំឆ្នាំ ខ្ញុំពេញចិត្តនឹងអ្វីៗផ្សេងទៀត។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 មករា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="40 ក្នុងចំណោម 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-39">កម្មវិធីដ៏ស្រស់ស្អាតជាមួយនឹងគំនិតច្នៃប្រឌិត និងរីករាយ ដើម្បីជំរុញការរៀនសូត្រ។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">23 មករា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="41 ក្នុងចំណោម 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-40">ខ្ញុំបានរកឃើញកម្មវិធីនៅលើ tiktok ហើយបានទាញយកវាភ្លាមៗ។ ខ្ញុំបានប្រើវាពីរបីសប្តាហ៍ហើយ (ខ្ញុំបានជាវឥឡូវនេះ) ហើយខ្ញុំចូលចិត្តវា វាគ្រាន់តែជាអ្វីដែលខ្ញុំកំពុងស្វែងរកក្នុងនាមជាអ្នករៀនភាសាជប៉ុនដែលទើបចាប់ផ្តើម។ លើសពីនេះការគាំទ្រពិតជាល្អណាស់! ខ្ញុំ​កំពុង​រៀន​អក្សរ​កាន់​ជី​ក្នុង​របៀប​ដែល​គួរ​ឱ្យ​ចាប់​អារម្មណ៍​ដែល​ពិត​ជា​មាន​ប្រសិទ្ធភាព​សម្រាប់​ខ្ញុំ! ផ្តល់អនុសាសន៍ខ្ពស់។</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">23 មករា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="42 ក្នុងចំណោម 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-41">កម្មវិធីអស្ចារ្យ! តើអ្នកអាចបន្ថែម kanas សម្រាប់ yi, ye, wi, wu និងពួកយើងបានទេ?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">19 មករា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="43 ក្នុងចំណោម 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-42">កម្មវិធីគួរឱ្យចាប់អារម្មណ៍។ ធ្វើឱ្យច្បាស់សម្រាប់ហ្គេមកាត។ វាច្បាស់ណាស់ថាអ្នកអភិវឌ្ឍន៍កំពុងព្យាយាម។ និងការបូកដ៏ធំសម្រាប់ការទំនាក់ទំនងរហ័សជាមួយក្រុមអភិវឌ្ឍន៍។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">15 មករា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="44 ក្នុងចំណោម 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-43">រហូតមកដល់ពេលនេះ ចម្រាញ់ គួរឱ្យចាប់អារម្មណ៍ និងជាក់ស្តែងណាស់!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">12 មករា 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="45 ក្នុងចំណោម 63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-44">ខ្ញុំចូលចិត្តកម្មវិធីនេះ ហើយខ្ញុំប្រើវាជារៀងរាល់ថ្ងៃ។  កម្មវិធីដែលមានមូលដ្ឋានលើសត្វទីទុយបានទទួលការអាក្រក់យ៉ាងខ្លាំងដែលខ្ញុំត្រូវតែឈប់ប្រើវា ប៉ុន្តែខ្ញុំនៅតែចង់បានអ្វីមួយដើម្បីជួយខ្ញុំក្នុងការអនុវត្ត និងរៀនភាសាជប៉ុនមួយចំនួន។  Kanjidon ជា​ឧបករណ៍​ដ៏​អស្ចារ្យ​សម្រាប់​ជួយ​អ្នក​រៀន​ស្គាល់​អក្សរ​កាន់​ជី​ផ្សេងៗ។
+
+សូម​រក្សា​អំពើ​ល្អ​កុំ​ធ្វើ​ខុស​!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">18 ធ្នូ 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="46 ក្នុងចំណោម 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-45">អ្នក​ណា​ដែល​បាន​ព្យាយាម​សិក្សា​អក្សរ​កាន់​ជី​នឹង​ដឹង​ថា​វា​ធុញទ្រាន់​និង​ស្មុគស្មាញ​ប៉ុណ្ណា។ វិធីសាស្រ្តរបស់ Kanjidon គឺខុសគ្នាទាំងស្រុង។ វារួមបញ្ចូលគ្នានូវការលេង និងការរៀន អស្ចារ្យ!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">1 ធ្នូ 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="47 ក្នុងចំណោម 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-46">ខ្ញុំតែងតែរៀនដោយការលេង ដូច្នេះខ្ញុំពិតជាពេញចិត្តចំពោះស្ទីលរបស់កម្មវិធី! មានប្រយោជន៍ខ្លាំងណាស់នៅចុងបញ្ចប់នៃវគ្គសិក្សា ដើម្បីបន្តអនុវត្តភាសាជប៉ុន! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">20 វិច្ឆិកា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="48 ក្នុងចំណោម 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-47">ពិតជាកម្មវិធីងាយស្រួល និងរីករាយ! វាមានផ្នែកគួរឱ្យចាប់អារម្មណ៍ជាច្រើន ដែលខ្លះលាក់បន្តិចបន្តួច ហើយរង់ចាំការរកឃើញ ដើម្បីរក្សាខ្លួនអ្នកឱ្យហ្វឹកហាត់ និងរៀនអក្សរកានជីថ្មី! 👏👏👏👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">19 វិច្ឆិកា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="49 ក្នុងចំណោម 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-48">ទីបំផុតកម្មវិធីដែលមានរចនាសម្ព័ន្ធល្អ! សប្បាយ និងមានប្រយោជន៍សម្រាប់ការទន្ទេញចាំ! 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">17 វិច្ឆិកា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="50 ក្នុងចំណោម 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-49">កម្មវិធីដ៏អស្ចារ្យសម្រាប់ការរៀន / កែសម្រួលភាសាជប៉ុនគ្រប់កម្រិត។ ងាយស្រួល វិចារណញាណ និងពេញលេញ។</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">14 វិច្ឆិកា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="51 ក្នុងចំណោម 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-50">កម្មវិធីដ៏ល្អសម្រាប់អ្នកដែលចង់បណ្តុះបណ្តាល និងសិក្សាភាសាជប៉ុន សាមញ្ញ វិចារណញាណ និងរីករាយណាស់។</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">13 វិច្ឆិកា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="52 ក្នុងចំណោម 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-51">មានប្រយោជន៍ណាស់។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">10 វិច្ឆិកា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="53 ក្នុងចំណោម 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-52">ពិតជាមានប្រយោជន៍ ខ្ញុំកំពុងរៀនកានជីជាច្រើន និងមានភាពសប្បាយរីករាយជាច្រើន! គ្មានការផ្សាយពាណិជ្ជកម្មទេ ហើយនោះជារឿងដ៏កម្រនៅក្នុងកម្មវិធី ដែលគ្រប់គ្នាមានវាឥឡូវនេះ ពិតជាអស្ចារ្យណាស់។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">31 តុលា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="54 ក្នុងចំណោម 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-53">ខ្ញុំចូលចិត្តកម្មវិធី។ វាមើលឃើញច្បាស់ណាស់ ហើយវាកាន់តែងាយស្រួលរៀនតាមវិធីនេះ (កាតនីមួយៗមានរូបភាព ការបញ្ចេញសំឡេងរបស់វា និងប្រយោគឧទាហរណ៍)។ វាក៏មានការអានខ្នាតតូចផងដែរ (អ្នកអាចមើលឃើញការសរសេរជាភាសាជប៉ុន ជាភាសារ៉ូម៉ាជី និងភាសាអេស្ប៉ាញ)។ មានប្រយោជន៍ណាស់ប្រសិនបើអ្នកចង់រៀនបានលឿន និងមើលឃើញ។ លំហាត់អនុវត្តរបស់អ្នកគឺល្អណាស់។ ខ្ញុំមានកំណែឥតគិតថ្លៃហើយវាកំពុងជួយខ្ញុំច្រើន។ វាមានតម្លៃក្នុងការទាញយក។ 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">26 តុលា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="55 ក្នុងចំណោម 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-54">វេទិកានេះត្រូវបានកែលម្អ វាល្អ វាងាយស្រួលរៀន លឿន ហើយវាក៏មានវិធីជាច្រើនដើម្បីរៀន ហ៊ីរ៉ាហ្គាណា កាតាកាណា និងកានជី។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">24 តុលា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="56 ក្នុងចំណោម 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-55">ឡូយណាស់ខ្ញុំរៀនភាសាជប៉ុនលឿនជាង</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">17 តុលា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="57 ក្នុងចំណោម 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-56">កម្មវិធីមានប្រយោជន៍ខ្លាំងណាស់សម្រាប់ការរៀនអក្សរកានជី</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">5 តុលា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="58 ក្នុងចំណោម 63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-57">កម្មវិធីនេះគឺល្អណាស់ ហើយល្អជាងសម្រាប់ការរៀនខណៈពេលដែលមានភាពសប្បាយរីករាយ វាជាការល្អក្នុងការធ្វើអ្នកលេងប្រឆាំងនឹងអ្នកលេងដូចជា clash Royale បន្តិច ប៉ុន្តែត្រូវប្រយ័ត្នវាមានគុណភាពជាងហ្គេមផ្សេងទៀត ប្រហែលជាមានផ្នែកអវិជ្ជមាន ប៉ុន្តែសម្រាប់ពេលនេះខ្ញុំមិនឃើញទេ ប៉ុន្តែហ្គេមនេះគឺល្អណាស់សម្រាប់ការសប្បាយ ហើយប្រសិនបើអ្នកចូលចិត្តបើក alpha packs ដូចជាកាត Pokémon បន្តិច ឬអ្វីមួយដែលខ្ញុំពិតជាណែនាំអ្នកឱ្យកាន់តែរីករាយ។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">9 កញ្ញា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="59 ក្នុងចំណោម 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-58">ល្អ</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">5 កញ្ញា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="60 ក្នុងចំណោម 63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-59">កម្មវិធីអស្ចារ្យ! វាជាការងាយស្រួល និងរីករាយក្នុងការរៀនដូចនេះ ការប្រមូលសន្លឹកបៀដូចជាវាជាហ្គេមដែលជំរុញអ្នក ហើយកម្រងសំណួរក៏ជួយអ្នកបានច្រើនដែរ!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">4 កញ្ញា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="61 ក្នុងចំណោម 63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-60">សត្វរៀនអក្សរកានជីរបស់កម្មវិធីនេះ... ប្រមូលកាត បំបែកកម្រងសំណួរ និងបង្កើនកម្រិតដូចអ្នកជំនាញ បេសកកម្មសប្បាយៗ និងគ្មាន BS ទេ។ ល្អឥតខ្ចោះសម្រាប់ nerds ជប៉ុន។ កម្មវិធីនេះគឺជាវិធីល្អបំផុតដើម្បីរៀនអក្សរ kanji ដោយមិនចាំបាច់ធុញទ្រាន់នឹងកម្មវិធីផ្សេងទៀត។</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">1 កញ្ញា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="62 ក្នុងចំណោម 63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-61">មានព័ត៌មាន និងងាយស្រួលប្រើកម្មវិធី។ សរសើរ! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">31 សីហា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="មតិវាយតម្លៃ" aria-label="63 ក្នុងចំណោម 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">ផ្កាយ ៥ លើ ៥</span></div>
+            <p id="review-text-62">ទីបំផុត​កម្មវិធី​សប្បាយ​មួយ​សម្រាប់​រៀន​អក្សរ​កានជី​ជប៉ុន... ខ្ញុំ​តែងតែ​រក​ឃើញ​កម្មវិធី​គួរ​ឱ្យ​ធុញ និង​ខក​ចិត្ត ប៉ុន្តែ​ទី​បំផុត​នេះ​ជា​កម្មវិធី​ចម្រុះ​ពណ៌ និង​លេង​សើច។ បន្ទាប់មក កម្រងសំណួរត្រូវបានកំណត់គោលដៅ និងមានប្រសិទ្ធភាពពិតប្រាកដ។ សរសើរ</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">15 កក្កដា 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="អានការពិនិត្យឡើងវិញពេញលេញ" data-collapse-label="បង្រួមការពិនិត្យឡើងវិញ" data-expand-label="អានការពិនិត្យឡើងវិញពេញលេញ"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="ការវាយតម្លៃមុន"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} ក្នុងចំណោម {total}">1 ក្នុងចំណោម 18</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current} ក្នុងចំណោម {total}">1 ក្នុងចំណោម 63</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="ការវាយតម្លៃបន្ទាប់"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>ត្រឡប់ទៅការពិនិត្យចុងក្រោយបង្អស់</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon ត្រឡប់ទៅដើមទំព័រ"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

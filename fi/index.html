@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"fi","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/fi/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"Muuta kanjit keräilykorteiksi visojen, tarinoiden, taistelujen ja jaksotetun kertauksen avulla JLPT N5:stä N1:een.","inLanguage":"fi","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">Lataa ilmaiseksi</a>
           <p>Ei luottokorttia. Ei mainoksia.<br>Vain sinä ja kokoelmasi ensimmäinen kanji.</p>
         </div>
+
+        <div class="hero-proof" aria-label="Kanjidon lukuina">
+          <span><strong>35 000</strong> latausta</span>
+          <span><strong>6 000+</strong> korttia</span>
+          <span><strong>16</strong> visatyyppiä</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="Kanjidon älypuhelimessa">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="JLPT N5 -korttipakka" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="Kanjidon lukuina">
-        <span><strong>33 000+</strong> latausta</span>
-        <span><strong>6 000+</strong> korttia</span>
-        <span><strong>16</strong> visatyyppiä</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon juhlii viittä tähteä" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="Kanjidon-käyttäjien viiden tähden arvostelut">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="karuselli" data-review-carousel aria-label="Kanjidon-käyttäjien viiden tähden arvostelut">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="1/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Vihdoin kunnolla rakennettu sovellus. Hauska ja oikeasti hyödyllinen muistamiseen.</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">hyvä sovellus aloittaa japaniksi</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">10. marraskuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="2/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Rakastan tätä sovellusta ja käytän sitä joka päivä. Kanjidon on loistava työkalu kanjien tunnistamisen opetteluun.</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">Hei! Mielenkiintoinen sovellus. Pidin harjoittelusta, tarinoista ja materiaalin esittämisestä. Onnistunutta kehitystä!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">1. marraskuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="3/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Korttien kerääminen kuin pelissä motivoi, ja visat auttavat todella paljon.</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">sovellus on ihana! Etsin pitkään, mutta en löytänyt niin hyvää, oli joko maksettuja tai ei-toimivia. täällä he pureskelevat kaiken ja työntävät sen suuhusi. Harjoitetaan kanji, hiragana, katakana, omai ja kunyi. lataa, et tule katumaan sitä!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">28. lokakuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="4/63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Loistava sovellus aloittelijalle. Opit keräämällä kanjikortteja, voit kilpailla muiden kanssa, luoda profiilin, löytää ystäviä ja rakentaa omia pakkoja. Hiragana ja katakana kannattaa opetella ensin. Jos haluat oppia, lataa sovellus, minä pidin siitä todella paljon.</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">Annan 5 tähteä, koska mielestäni se on erittäin hyvin rakennettu. Kun tuollainen seuralainen taskussasi on, opit kanjin nopeasti!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">22. lokakuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="5/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Rakastan Kanjidonia.</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">On hauskaa oppia. Kuten pelissä, saat enemmän kokemuspisteitä.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">10. lokakuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="6/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Olin juuri asentanut sovelluksen, mutta ensivaikutelma oli heti erinomainen: rakenne on selkeä ja hyvin suunniteltu, toisin kuin monissa muissa kokeilemissani sovelluksissa. Harjoituksia on runsaasti kirjoittamiseen, ymmärtämiseen, muistamiseen ja paljon muuhun. Pakkojen avaaminen on nerokas idea ja auttaa yhdistämään kuvan kanjiin saman tien. Kehittäjät ovat luoneet todellisen helmen.</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">Tykkään kovasti tällä hetkellä :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">9. lokakuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="7/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Leikkisä ja hauska lähestymistapa. Discord-yhteisö on mukava, ja tiimi on helposti tavoitettavissa sekä avoin ehdotuksille. Loistava.</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">Asensin juuri tämän sovelluksen - se näyttää mukavalta ja hyödylliseltä sekä kanjin ulkoa oppimiseen että kieliopin harjoitteluun!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">6. lokakuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="8/63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Erinomainen sovellus kanjien opiskeluun. Siinä voi harjoitella kirjoittamalla, muistikorteilla, kuuntelemalla ja monivalinnoilla sekä suosikkitilassani kuvien ja emojien avulla. Kanjidonin kortit tuntuvat oikeilta keräilykorteilta eivätkä ole lainkaan tylsiä.</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">erittäin kaunis ja erittäin hyödyllinen!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2. lokakuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="9/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Kanjidonin löytämisen jälkeen suhteeni kanjeihin muuttui täysin parempaan suuntaan. Oppiminen on sujuvaa, hauskaa ja viimein tehokasta. Juuri tällaista työkalua etsin. Jos haluat oppia japania tosissasi, tämä sovellus muuttaa kaiken. Suosittelen lämpimästi.</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">paras japanin oppiminen</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">29. syyskuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="10/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Sovellus ylitti odotukseni ja yllätti todella iloisesti.</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">hauska aloittelijasovellus kanalle ja kanjille. on valtava määrä potentiaalia.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">24. syyskuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="11/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Upea sovellus. Siitä huomaa, kuinka paljon intohimoa sen tekemiseen on käytetty. Hienoa työtä.</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">Upea sovellus ja aivan uskomaton asiakastuki! He auttoivat minua ratkaisemaan alueellisen hinnoitteluongelman välittömästi. Suosittelen kaikille japania opiskeleville!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">16. elokuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="12/63" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Mainio sovellus japanin opiskeluun hauskalla tavalla. Rakastan korttien keräämistä, ja värit sekä kuvitukset ovat upeita.</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">Tukiluokitus 1000 He vastaavat nopeasti. Heillä oli virhe, mutta he korjasivat sen nopeasti, onnittelut. Erittäin tarkkaavainen porukka, kannattaa ostaa tilaus❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">12. elokuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="13/63" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Kaunis sovellus, jonka omaperäinen ja hauska idea saa oikeasti haluamaan oppia.</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">Hyvin tehty, kauniita kortteja ja inspiroivia.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">31. heinäkuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="14/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Kiinnostava korttipelin tavoin rakennettu sovellus. Kehittäjien panostus näkyy, ja tiimin nopeat vastaukset ovat valtava plussa.</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">Lopuksi hyödyllinen, hauska sovellus, joka auttaa minua muistamaan kanjit, kaunis!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">25. heinäkuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="15/63" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Rakastan tätä sovellusta. Se on erittäin visuaalinen, joten oppiminen tuntuu helpommalta: jokaisessa kortissa on kuvitus, ääntämys ja esimerkkilause. Mukana on myös lyhyitä tekstejä japaniksi, romajilla ja espanjaksi. Harjoitukset ovat erinomaisia, ja jo ilmaisversiosta on ollut minulle paljon hyötyä. Kannattaa ladata.</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">vaikuttaa erittäin mukavalta, laadukkaalta, erittäin hyviltä ja harkituilta oppitunneilta ja selittelyltä, toivon, että kaikki olisi ilmaista, mutta nahhh, mutta hyviä sovelluksia näen sen olevan suuri pian 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">24. heinäkuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="16/63" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Sovellus on kehittynyt paljon. Hiraganaa, katakanaa ja kanjeja voi oppia nopeasti, helposti ja monella eri tavalla.</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">Sovellus on erittäin hyvä uusille oppijoille. Tässä sovelluksessa aloitamme oppimisen keräämällä kanji-kortteja. Pystymme myös kilpailemaan muiden kanssa tässä oppimisessa. Voimme myös valita tilin ja saada ystäviä. Tietenkin ensin sinun on opittava ulkoa aakkoset, kuten hiragana katakana. Voit myös pystyttää kannen. Jos haluat oppia, asenna se, se on kiva sovellus, pidin siitä💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">23. heinäkuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="17/63" data-review-tone="2" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Monien yritysten jälkeen löysin vihdoin täydellisen ja samalla hauskan sovelluksen. Ilmaisversio on jo erinomainen, mutta tilauksella siitä tulee lyömätön.</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">Olen perusversiolla, jota halusin kokeilla ensin, mutta todella hyvin tehty. Ajatus kirjekuorten avaamisesta korttien lukituksen avaamiseksi on loistava, tarinan osa on myös erittäin mukava ja kielioppi vaikuttaa hyvin tehdyltä, liitettäessä tasolle n5 jne. Jos olisi jotain tarjousta, vaihtaisin ehdottomasti premium-versioon, mutta suosittelen!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">23. heinäkuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="18/63" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
-            <p>Aidosti erilainen oppimissovellus. Korteilla on tärkeä rooli, ja sekä visat että oppimismenetelmä on suunniteltu hyvin. Tiimi vastaa aina mielellään kysymyksiin.</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">Hienoa!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">18. heinäkuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="19/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-18">Rakastan KanjiDonia</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">16. heinäkuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="20/63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-19">Asensin juuri sovelluksen, mutta ensisilmäyksellä sillä on todella yksinkertainen ja hyvin tehty rakenne toisin kuin monet muut kokeilemani. Voit harjoitella useilla eri harjoituksilla parantaaksesi kirjoittamista, ymmärtämistä, muistia ja paljon muuta. Lisäksi idea purkamisesta on todella loistava ja antaa sinun yhdistää kuvan välittömästi kanjiin. Onnittelut kehittäjille, jatka tällä tiellä, koska olet todella luonut jalokiven.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">25. kesäkuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="21/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-20">Kaunis sovellus, täydellinen ja kannustaa jatkamaan opiskelua, tähän mennessä paras, mitä olen koskaan kokeillut. kysymys, onko mahdollista, että kuva ei ole kanjin taustana harjoitusten aikana? Muuten keskityn kuvaan enkä vedoihin, kiitos</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">21. kesäkuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="22/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-21">Lataa sovellus silmät kiinni kerran ja se on hullua ja hauskaa. Itse asiassa ei mene päivääkään ilman, että olet sisällä leikkimässä ja oppimassa samaan aikaan.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">21. kesäkuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="23/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-22">fantastinen sovellus, joka tekee tylsästä asiasta, kuten kanjin oppimisesta hauskaa ja stimuloivaa, fantastinen on myös se, että siellä on jlpt:n kaikkien tasojen kielioppi ja paljon dialogeja tasoilla jaettuna. Toivon, että tasoille N3, N2 ja N1 lisätään dialogeja, se olisi lopullinen sovellus</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">20. kesäkuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="24/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-23">Monien yritysten jälkeen löysin vihdoin täydellisen ja hauskan sovelluksen!!! Ilmainen ja jo ok, mutta tilauksella siitä tulee lyömätön!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">16. kesäkuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="25/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-24">Sovellus ei vain toista lauseita, se opettaa sinulle</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">11. kesäkuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="26/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-25">Leikkisä ja hauska lähestymistapa. Erimielisyydet ystävällisen ja tiimiyhteisön kanssa, joka on tavoitettavissa ja avoin parannusehdotuksille. Hienoa.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">30. toukokuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="27/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-26">Upea sovellus kanjin oppimiseen. Siinä on useita harjoitustiloja: kirjoittaminen, flash-kortit, kuuntelu, valinnat ja suosikkini: kuva/emoji-tila. Kanjidon Flash -kortit ovat pokemon/digimon-pelikorttien tyyliä. Ne eivät ole tylsiä kuten muut flash-korttisovellukset.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">28. toukokuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="28/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-27">Enemmän kuin upea</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">19. maaliskuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="29/63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-28">Siitä lähtien kun löysin KanjiDonin, lähestymistapani kanjiin on muuttunut täysin parempaan suuntaan. Olen erittäin tyytyväinen: sovellus tekee oppimisesta sujuvaa, hauskaa ja lopulta tehokasta. Se on työkalu, jota etsin, jotta voin muistaa kanjit vaivattomasti. Jos haluat oppia japania vakavasti, tämä sovellus on pelin vaihtaja. Erittäin suositeltavaa! myös siksi, että lyhyen ajan kuluttua huomaat, että voit voittaa kanji-seinän oppimisvaikeudeksi...</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">18. maaliskuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="30/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-29">Erilainen sovellus oppimiseen. Korttitekijällä on tärkeä rooli sen lisäksi, että tietokilpailut ja oppimismenetelmä ovat hyvin jäsennelty. Ryhmä on aina käytettävissä vastaamaan kaikkiin kysymyksiin.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">17. maaliskuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="31/63" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ Yksi mielenkiintoisimmista sovelluksista, joita olen kokeillut kanjin oppimiseen. Keräilykorttiidea tekee opiskelusta paljon mukaansatempaavampaa, ja PvP-haasteet lisäävät mukavan kilpailuelementin. Tarinat ovat myös hyvin kirjoitettuja ja auttavat tekemään kanjista helpompia muistaa. Jaettu toisto toimii hyvin ja JLPT-eteneminen on selkeä. Integrointi työkaluihin, kuten Satori Reader ja Anki, tekisi siitä vielä paremman. Kaiken kaikkiaan erittäin hyvin tehty sovellus.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">14. maaliskuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="32/63" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-31">Olen kokeillut monia sovelluksia, ja tämä päihittää ne kaikilta osin.
+On aina jännittävää, kun avaat uuden pakkauksen tuoreella kanjisarjalla, jonka voit oppia.
+Erityyppiset tietokilpailut vahvistavat kanji-tietosi ja saat välitöntä palautetta siitä, kuinka hyvin opit uusia sanoja.
+Kilpailevan oppimisen ystäville on Battle Arena, jossa voit tarkistaa, kuka tunnistaa kanjit nopeammin ja paremmin.
+Vähintään, mutta ei viimeisenä, kehittäjät ovat erittäin reagoivia ja avoimia ehdotuksille sovelluksen parantamiseksi.
+Ja jos sinulla on ongelmia, tuki on nopeaa ja hyödyllistä.
+Joten jos etsit sovellusta, jossa voit vihdoin todella oppia kanjia, luulen, että löysit sen juuri.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5. maaliskuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="33/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-32">Upd: uusimmassa päivityksessä korttien käännös korjattiin, se ei ollut täydellinen, mutta paljon parempi. Päivitys: kehittäjät tukevat sovellusta aktiivisesti. Tuki vastaa nopeasti pyyntöihin</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5. maaliskuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="34/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-33">Pidän todella tästä sovelluksesta, siinä on kaikki mitä tarvitsen sellaisesta sovelluksesta, näyttää todella siltä, että kehittäjät tekivät parhaansa. Muuten, he auttoivat minua ratkaisemaan kaksi ongelmaani samana päivänä, kun pyysin sitä, kiitos paljon!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">4. maaliskuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="35/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-34">Se yllätti minut erittäin positiivisesti.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">19. helmikuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="36/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-35">uskomatonta, todella</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">15. helmikuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="37/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-36">Kaunis sovellus! Sen takana on todella paljon intohimoa! Hyvin tehty!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">12. helmikuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="38/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-37">Mielestäni se on mukava sovellus, jossa voit oppia japania hauskalla tavalla. Pidän todella korttien keräämisestä ja arvostan todella värejä ja malleja</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25. tammikuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="39/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-38">Pidin sovelluksesta erittäin paljon. Jos tilaushinta olisi hieman alhaisempi, ostaisin liittymän. Jos vuosimaksu olisi pienempi, voisin ostaa sen. Tai jos elinikäisen vaihtoehdon hinta oli vuosimaksua alhaisempi, olen kaikkeen muuhun tyytyväinen.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25. tammikuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="40/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-39">Kaunis sovellus, jossa on innovatiivinen ja hauska idea oppimisen stimuloimiseksi.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">23. tammikuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="41/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-40">Löysin sovelluksen tiktokista ja latasin sen heti. Olen käyttänyt sitä pari viikkoa (tilain nyt) ja rakastan sitä, juuri sitä etsin aloittelijana japanin kielen oppijana. Lisäksi tuki oli erittäin mukavaa! Opiskelen kanjia kiinnostavalla tavalla, joka todella toimii minulle! Erittäin suositeltavaa</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">23. tammikuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="42/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-41">Upea sovellus! Voitko lisätä kanaa yille, ye, wi, wu ja meille?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">19. tammikuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="43/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-42">Mielenkiintoinen sovellus. Teroitus korttipeliin. On selvää, että kehittäjät yrittävät. Ja valtava plussa nopeasta yhteydenpidosta kehitystiimin kanssa.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">15. tammikuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="44/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-43">toistaiseksi erittäin hienostunut, mielenkiintoinen ja käytännöllinen!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">12. tammikuuta 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="45/63" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-44">Rakastan tätä sovellusta ja käytän sitä päivittäin.  Pöllöpohjainen sovellus oli mennyt niin kauheaksi, että minun piti lopettaa sen käyttö, mutta halusin silti jotain, joka auttaisi minua harjoittelemaan ja oppimaan japania.  Kanjidon on loistava työkalu, joka auttaa sinua oppimaan tunnistamaan erilaisia ​​kanjija.
+
+Jatka samaan malliin, älä tee pöllön virheitä!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">18. joulukuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="46/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-45">Jokainen, joka on kokeillut kanjin opiskelua, tietää, kuinka työlästä ja monimutkaista se on. Kanjidonin lähestymistapa on täysin erilainen. Siinä yhdistyvät leikki ja oppiminen, loistavaa!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">1. joulukuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="47/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-46">Olen aina oppinut pelaamalla, joten arvostan todella sovelluksen tyyliä! Erittäin hyödyllinen myös opintojakson lopussa jatkamaan japanin kielen harjoittelua! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">20. marraskuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="48/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-47">Todella helppo ja hauska sovellus! Siinä on useita mielenkiintoisia osioita, joista jotkut ovat jopa hieman piilossa ja odottavat löytäjäänsä, jotta voit pitää itsesi koulutettuna ja oppia uusia kanjia! Se voi vain parantua 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">19. marraskuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="49/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-48">Lopuksi hyvin jäsennelty sovellus! Hauskaa ja hyödyllistä ulkoa! 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">17. marraskuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="50/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-49">Upea sovellus japanin oppimiseen / tarkistamiseen kaikilla tasoilla. Helppo, intuitiivinen ja täydellinen.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">14. marraskuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="51/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-50">Erinomainen sovellus niille, jotka haluavat harjoitella ja opiskella japanin kieltä, yksinkertainen, intuitiivinen ja erittäin hauska</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">13. marraskuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="52/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-51">varsin hyödyllinen</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">10. marraskuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="53/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-52">Todella hyödyllinen, opin paljon kanjia ja pidän hauskaa! Ei mainoksia, ja se on harvinaista sovelluksissa, kaikilla on niitä nyt, todella hienoja</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">31. lokakuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="54/63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-53">Rakastan sovellusta. Se on ERITTÄIN visuaalinen ja se on helpompi oppia tällä tavalla (jokaisessa kortissa on kuvat, sen ääntäminen ja esimerkkilause). Siinä on myös minilukemat (näet japanilaista kirjoitusta, romaji- ja espanjaksi). ERITTÄIN hyödyllinen, jos haluat oppia nopeasti ja olla visuaalinen. Harjoittelusi ovat erittäin hyviä. Minulla on ilmainen versio ja se auttaa minua paljon. Kannattaa ladata. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">26. lokakuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="55/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-54">Alustaa on parannettu, se on hyvä, se on helppo oppia, nopea ja siinä on myös monia tapoja oppia hiraganaa, katakanaa ja kanjia.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">24. lokakuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="56/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-55">on hienoa, että opin japanin nopeammin</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">17. lokakuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="57/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-56">Erittäin hyödyllinen sovellus kanjin oppimiseen</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">5. lokakuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="58/63" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-57">Sovellus on erittäin mukava ja paljon parempi oppimiseen hauskanpidon aikana, olisi hyvä tehdä pelaajia vastaan ​​kuin vähän clash royalea, mutta ole varovainen, sillä se on laadukkaampi kuin muissa peleissä, siinä on ehkä negatiivisia puolia, mutta tällä hetkellä en näe, mutta tämä peli on erittäin mukava hauskanpitoon ja jos pidät alfapakkausten avaamisesta, kuten vähän Pokémon-kortteja tai jotain, jota suosittelen, että sinulla on hauskempaa</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">9. syyskuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="59/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-58">hyvä</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">5. syyskuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="60/63" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-59">Upea sovellus! Näin oppiminen on helppoa ja hauskaa, korttien kerääminen pelin lailla stimuloi ja tietokilpailut auttavat myös paljon!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">4. syyskuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="61/63" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-60">Tämän sovelluksen kanji-oppiva peto... kerää kortteja, murskaa tietokilpailuja ja nosta tasoa kuin ammattilainen, hauskoja tehtäviä ilman BS:ää. Täydellinen Japanin nörteille. tämä sovellus on paras tapa oppia kanjia ilman muiden sovellusten tylsää hölynpölyä</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">1. syyskuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="arvostelu" aria-label="62/63" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-61">Erittäin informatiivinen ja helppokäyttöinen sovellus. Onnittelut! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">31. elokuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="arvostelu" aria-label="63/63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5 tähteä 5:stä</span></div>
+            <p id="review-text-62">Vihdoinkin hauska sovellus japanin kanjin oppimiseen... Olen aina pitänyt sovellukset tylsinä ja pettymyksenä, mutta tässä on vihdoin värikäs ja leikkisä. Sitten tietokilpailut ovat erittäin kohdennettuja ja todella tehokkaita. Onnittelut</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">15. heinäkuuta 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="Lue koko arvostelu" data-collapse-label="Tiivistä arvostelu" data-expand-label="Lue koko arvostelu"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="Edellinen arvostelu"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current}/{total}">1/18</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{current}/{total}">1/63</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="Seuraava arvostelu"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>Takaisin viimeisimpään arvosteluun</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon, takaisin alkuun"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 

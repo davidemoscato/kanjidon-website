@@ -76,7 +76,7 @@
   <link rel="preload" href="/assets/fonts/nunito-500.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="/assets/fonts/nunito-800.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" as="image" href="/assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp" imagesrcset="../assets/images/optimized/home/hero-phone-480.f6865f9a.webp 480w, ../assets/images/optimized/home/hero-phone-720.cc1a1d4d.webp 720w" imagesizes="(max-width: 720px) 60vw, 360px" fetchpriority="high">
-  <link rel="stylesheet" href="../styles.css?v=20261007-collector-auto">
+  <link rel="stylesheet" href="../styles.css?v=20261201-home">
   <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://kanjidon.com/#organization","name":"Kanjidon","url":"https://kanjidon.com/","logo":{"@type":"ImageObject","url":"https://kanjidon.com/assets/images/kanjidon-app-icon.png?v=0d4be7f5","width":1024,"height":1024},"sameAs":["https://www.reddit.com/r/kanjidon/","https://apps.apple.com/app/id6747951805","https://play.google.com/store/apps/details?id=com.davidemoscato.kanjidon"],"email":"info@kanjidon.com","address":{"@type":"PostalAddress","addressCountry":"IT"},"vatID":"IT01691020083"},{"@type":"WebSite","@id":"https://kanjidon.com/#website","url":"https://kanjidon.com/","name":"Kanjidon","publisher":{"@id":"https://kanjidon.com/#organization"},"inLanguage":"ta","dateModified":"2026-09-14"},{"@type":"MobileApplication","@id":"https://kanjidon.com/#app","name":"Kanjidon","url":"https://kanjidon.com/ta/","operatingSystem":"iOS, Android","applicationCategory":"EducationalApplication","description":"Kanji-யை சேகரிப்பு கார்டுகளாக கற்பீர். JLPT N5 முதல் N1 வரை quiz, கதைகள், battle மற்றும் இடைவெளி மீள்பயிற்சி.","inLanguage":"ta","author":{"@id":"https://kanjidon.com/#organization"}}]}</script>
   <script src="/privacy-consent.js?v=20260908-openai-consent-v3" defer></script>
   <script src="/conversion.js?v=20260908-openai-store-conversion" defer></script>
@@ -99,7 +99,7 @@
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" tabindex="-1">
       <img class="hero-stamp hero-stamp-tokyo" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/stamps/v4/timbro_tokyo_tower.webp" alt="" aria-hidden="true" decoding="async" width="768" height="768">
 
       <div class="hero-copy">
@@ -115,6 +115,13 @@
           <a class="button button-primary" href="#download" data-smart-download data-placement="hero">இலவசமாகப் பதிவிறக்கு</a>
           <p>வங்கி card தேவையில்லை. விளம்பரம் இல்லை.<br>நீயும் உன் collection-ன் முதல் kanji-யும் மட்டும்.</p>
         </div>
+
+        <div class="hero-proof" aria-label="எண்களில் Kanjidon">
+          <span><strong>35,000</strong> பதிவிறக்கங்கள்</span>
+          <span><strong>6,000+</strong> கார்டுகள்</span>
+          <span><strong>16</strong> வகை quiz-கள்</span>
+          <span><strong>N5–N1</strong> JLPT</span>
+        </div>
       </div>
 
       <div class="hero-product" aria-label="smartphone-ல் Kanjidon">
@@ -123,13 +130,6 @@
         <img class="hero-card hero-card-a" src="../assets/images/optimized/home/hero-card-horse-640.df785b77.webp" srcset="../assets/images/optimized/home/hero-card-horse-320.0e500aa3.webp 320w, ../assets/images/optimized/home/hero-card-horse-640.df785b77.webp 640w" sizes="(max-width: 720px) 32vw, 220px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-card hero-card-b" src="../assets/images/optimized/home/hero-card-north-640.51fb0459.webp" srcset="../assets/images/optimized/home/hero-card-north-320.968b64d0.webp 320w, ../assets/images/optimized/home/hero-card-north-640.51fb0459.webp 640w" sizes="(max-width: 720px) 30vw, 190px" alt="" aria-hidden="true" width="640" height="960" decoding="async">
         <img class="hero-pack" src="../assets/images/optimized/home/hero-pack-512.e540dd92.webp" alt="JLPT N5 card பேக்" width="512" height="768" decoding="async">
-      </div>
-
-      <div class="hero-proof" aria-label="எண்களில் Kanjidon">
-        <span><strong>33,000+</strong> பதிவிறக்கங்கள்</span>
-        <span><strong>6,000+</strong> கார்டுகள்</span>
-        <span><strong>16</strong> வகை quiz-கள்</span>
-        <span><strong>N5–N1</strong> JLPT</span>
       </div>
     </section>
 
@@ -456,106 +456,340 @@
       </div>
       <div class="reviews-stage">
         <img class="review-dodon" src="https://gjralasjbogndfzkcczc.supabase.co/storage/v1/object/public/live-activity/review/live_review_v1.webp" alt="DoDon ஐந்து நட்சத்திரங்களைக் கொண்டாடுகிறார்" width="1200" height="675" decoding="async" loading="lazy">
-<div class="review-carousel" data-review-carousel aria-label="Kanjidon பயனர்களின் ஐந்து நட்சத்திர மதிப்புரைகள்">
+<div class="review-carousel review-store-carousel" id="recensioni" role="region" aria-roledescription="கொணர்வி" data-review-carousel aria-label="Kanjidon பயனர்களின் ஐந்து நட்சத்திர மதிப்புரைகள்">
         <div class="review-carousel-viewport" data-review-viewport tabindex="0">
           <div class="review-carousel-track">
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 1" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>கடைசியாக நன்றாக வடிவமைக்கப்பட்ட app. வேடிக்கையாகவும், நினைவில் வைக்க உண்மையாகவே பயனுள்ளதாகவும் இருக்கிறது.</p>
-            <cite>Mike</cite>
+            <p id="review-text-0">ஜப்பானிய மொழியில் தொடங்க நல்ல பயன்பாடு</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-10">10 நவம்பர், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-0" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 2" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>இந்த app எனக்கு மிகவும் பிடிக்கும்; தினமும் பயன்படுத்துகிறேன். kanji-யை அடையாளம் காண Kanjidon அருமையான கருவி.</p>
-            <cite>Mitchellinus</cite>
+            <p id="review-text-1">வணக்கம்! சுவாரஸ்யமான விண்ணப்பம். நடைமுறை, கதைகள் மற்றும் பொருளின் விளக்கக்காட்சி எனக்கு பிடித்திருந்தது. வெற்றிகரமான வளர்ச்சி!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-11-01">1 நவம்பர், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-1" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 3" data-review-tone="0" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>game போல card சேகரிப்பது ஆர்வத்தை வைத்திருக்கிறது; quiz-களும் நிறைய உதவுகின்றன.</p>
-            <cite>Gabriele</cite>
+            <p id="review-text-2">பயன்பாடு அற்புதம்! நான் நீண்ட நேரம் தேடினேன், ஆனால் அத்தகைய நல்லதைக் கண்டுபிடிக்க முடியவில்லை, பணம் செலுத்தியவர்கள் அல்லது வேலை செய்யாதவர்கள் இருந்தனர். இங்கே அவர்கள் எல்லாவற்றையும் மென்று உங்கள் வாயில் திணிப்பார்கள். காஞ்சி, ஹிரகனா, கடகனா, ஓனியோமி மற்றும் குன்யோமி ஆகியவை நடைமுறையில் உள்ளன. பதிவிறக்குங்கள், நீங்கள் வருத்தப்பட மாட்டீர்கள்!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-28">28 அக்டோபர், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-2" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 4" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>புதிதாகக் கற்பவர்களுக்கு இந்தச் செயலி மிகச் சிறந்தது. காஞ்சி அட்டைகளைச் சேகரித்துக்கொண்டே கற்கலாம், மற்றவர்களுடன் போட்டியிடலாம், சுயவிவரம் உருவாக்கலாம், நண்பர்களைப் பெறலாம், சொந்த டெக்கையும் அமைக்கலாம். முதலில் ஹிரகானா, கடகானா கற்றுக்கொள்வது நல்லது. கற்க விரும்பினால் பதிவிறக்குங்கள், எனக்கு மிகவும் பிடித்தது.</p>
-            <cite>Eylul Uzun</cite>
+            <p id="review-text-3">நான் 5 நட்சத்திரங்களைக் கொடுக்கிறேன், ஏனென்றால், என் கருத்துப்படி, இது மிகவும் நன்றாக கட்டப்பட்டுள்ளது. உங்கள் பாக்கெட்டில் அத்தகைய துணையுடன் நீங்கள் விரைவில் கஞ்சி கற்றுக்கொள்ளலாம் !!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-10-22">22 அக்டோபர், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-3" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 5" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>எனக்கு Kanjidon மிகவும் பிடிக்கும்.</p>
-            <cite>Luis Miguel Iozwiak</cite>
+            <p id="review-text-4">கற்றுக்கொள்வது வேடிக்கையாக உள்ளது. ஒரு விளையாட்டைப் போல நீங்கள் அதிக அனுபவ புள்ளிகளைப் பெறுவீர்கள்.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-10">10 அக்டோபர், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-4" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 6" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>செயலியை நிறுவிய உடனேயே முதல் அனுபவம் அருமையாக இருந்தது: அமைப்பு எளிமையாகவும் நன்றாகத் திட்டமிடப்பட்டும் உள்ளது; எழுதுதல், புரிதல், நினைவாற்றல் ஆகியவற்றுக்கு ஏராளமான பயிற்சிகள் உள்ளன. பேக்குகளைத் திறக்கும் யோசனை அசத்தல், படத்துக்கும் காஞ்சிக்கும் உடனே தொடர்பு உருவாகிறது. உருவாக்குநர்கள் உண்மையிலேயே ஒரு அரிய செயலியை உருவாக்கியிருக்கிறார்கள்.</p>
-            <cite>Riccardo Marangon</cite>
+            <p id="review-text-5">இந்த நேரத்தில் நான் மிகவும் விரும்புகிறேன் :)</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-09">9 அக்டோபர், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-5" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 7" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>விளையாட்டாகக் கற்பிக்கும் மகிழ்ச்சியான அணுகுமுறை. Discord சமூகம் நட்பாக உள்ளது; குழுவை எளிதில் அணுகலாம், பரிந்துரைகளுக்கும் அவர்கள் திறந்த மனதுடன் இருக்கிறார்கள். அருமை.</p>
-            <cite>Sarah Delvaux</cite>
+            <p id="review-text-6">நான் இந்த பயன்பாட்டை நிறுவியிருக்கிறேன் - காஞ்சியை மனப்பாடம் செய்வதற்கும் இலக்கணத்தைப் பயிற்சி செய்வதற்கும் இது அழகாகவும் பயனுள்ளதாகவும் இருக்கிறது!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-06">6 அக்டோபர், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-6" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 8" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>காஞ்சி கற்கச் சிறந்த செயலி. எழுதுதல், ஃபிளாஷ் கார்டுகள், கேட்புப் பயிற்சி, பல்தேர்வு மற்றும் எனக்குப் பிடித்த படம்/எமோஜி முறை என அனைத்தும் உள்ளன. Kanjidon அட்டைகள் உண்மையான சேகரிப்பு அட்டைகளைப் போலவே உள்ளன; சிறிதும் சலிப்பில்லை.</p>
-            <cite>Kazbek Kaztay</cite>
+            <p id="review-text-7">மிகவும் அழகான மற்றும் மிகவும் பயனுள்ள!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-10-02">2 அக்டோபர், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-7" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 9" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>Kanjidon-ஐ கண்டுபிடித்த பிறகு காஞ்சி கற்கும் என் முறையே நல்லபடியாக மாறிவிட்டது. கற்றல் இப்போது இயல்பாகவும் மகிழ்ச்சியாகவும் உண்மையிலேயே பயனுள்ளதாகவும் உள்ளது. நான் தேடிய கருவி இதுதான். ஜப்பானியத்தை தீவிரமாகக் கற்க விரும்புபவர்களுக்கு இந்தச் செயலி பெரிய மாற்றத்தை ஏற்படுத்தும். முழு மனதுடன் பரிந்துரைக்கிறேன்.</p>
-            <cite>Christian Santorelli</cite>
+            <p id="review-text-8">ஜப்பானிய மொழியைக் கற்றுக்கொள்வதில் சிறந்தது</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-29">29 செப்டம்பர், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-8" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 10" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>என் எதிர்பார்ப்பை மிஞ்சி உண்மையிலேயே ஆச்சரியப்படுத்தியது.</p>
-            <cite>Mayara Soares</cite>
+            <p id="review-text-9">கானா மற்றும் காஞ்சிக்கான வேடிக்கையான தொடக்க பயன்பாடு. ஒரு பெரிய அளவு சாத்தியம் உள்ளது.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-09-24">24 செப்டம்பர், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-9" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 11" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>மிக அழகான செயலி! இதற்குப் பின்னுள்ள ஆர்வமும் உழைப்பும் தெளிவாகத் தெரிகிறது. பாராட்டுகள்.</p>
-            <cite>Mattia</cite>
+            <p id="review-text-10">அற்புதமான பயன்பாடு மற்றும் முற்றிலும் நம்பமுடியாத வாடிக்கையாளர் ஆதரவு! பிராந்திய விலைச் சிக்கலை உடனடியாகத் தீர்க்க அவர்கள் எனக்கு உதவினார்கள். ஜப்பானிய மொழியைக் கற்கும் எவருக்கும் மிகவும் பரிந்துரைக்கப்படுகிறது!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-08-16">16 ஆகஸ்ட், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-10" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 12" data-review-tone="1" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>மகிழ்ச்சியாக ஜப்பானியம் கற்க அருமையான செயலி. அட்டைகளைச் சேகரிப்பது எனக்கு மிகவும் பிடிக்கும்; வண்ணங்களும் ஓவியங்களும் அழகாக உள்ளன.</p>
-            <cite>Sabrina Boussoffara</cite>
+            <p id="review-text-11">ஆதரவு மதிப்பீடு 1000 அவர்கள் விரைவாக பதிலளிக்கிறார்கள். அவர்களுக்கு ஒரு பிழை இருந்தது, ஆனால் அவர்கள் அதை விரைவாக சரிசெய்தனர், வாழ்த்துக்கள். மிகவும் கவனமுள்ள குழு, சந்தாவை வாங்குவது மதிப்புக்குரியது❤️‍🩹</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-08-12">12 ஆகஸ்ட், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-11" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 13" data-review-tone="2" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>புதுமையான, மகிழ்ச்சியான யோசனையைக் கொண்ட அழகான செயலி; உண்மையிலேயே கற்க வேண்டும் என்ற ஆர்வத்தைத் தூண்டுகிறது.</p>
-            <cite>Edoardo Forti</cite>
+            <p id="review-text-12">மிகவும் நன்றாக உள்ளது, அழகான அட்டைகள் மற்றும் ஊக்கமளிக்கும்.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-31">31 ஜூலை, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-12" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 14" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>அட்டை விளையாட்டைப் போல வடிவமைக்கப்பட்ட சுவாரசியமான செயலி. உருவாக்குநர்களின் உழைப்பு தெரிகிறது; குழுவின் வேகமான பதில் மிகப் பெரிய பலம்.</p>
-            <cite>Kane</cite>
+            <p id="review-text-13">இறுதியாக காஞ்சியை மனப்பாடம் செய்ய உதவும் பயனுள்ள, வேடிக்கையான பயன்பாடு, அழகு!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-25">25 ஜூலை, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-13" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 15" data-review-tone="0" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>எனக்கு இந்தச் செயலி மிகவும் பிடிக்கும். படங்களுக்கு முக்கியத்துவம் கொடுத்திருப்பதால் கற்பது எளிது: ஒவ்வொரு அட்டையிலும் படம், உச்சரிப்பு, எடுத்துக்காட்டு வாக்கியம் உள்ளன. ஜப்பானியம், ரோமாஜி, ஸ்பானிஷ் மொழிகளில் சிறு வாசிப்புகளும் உள்ளன. பயிற்சிகள் மிகச் சிறந்தவை; இலவசப் பதிப்பே எனக்கு நிறைய உதவுகிறது. பதிவிறக்கத் தகுந்தது.</p>
-            <cite>Anahí Q</cite>
+            <p id="review-text-14">மிகவும் அருமையாகவும், உயர்தரமாகவும், மிகவும் சிறப்பாகவும், சிந்தனையுடன் கூடிய பாடங்கள் மற்றும் விளக்கமாகவும் தெரிகிறது, இவை அனைத்தும் இலவசம் ஆனால் நல்ல பயன்பாடுகள் இருந்தால் விரைவில் பெரியதாக இருப்பதைக் காணலாம் 👏👏👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-24">24 ஜூலை, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-14" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 16" data-review-tone="1" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>செயலி மிகவும் மேம்பட்டுள்ளது. ஹிரகானா, கடகானா மற்றும் காஞ்சியை எளிதாகவும் வேகமாகவும் பல வழிகளிலும் கற்கலாம்.</p>
-            <cite>Jose Wilber</cite>
+            <p id="review-text-15">புதிதாகக் கற்றுக்கொள்பவர்களுக்கு பயன்பாடு மிகவும் நல்லது. இந்த பயன்பாட்டில், நாங்கள் கஞ்சி அட்டைகளை சேகரிப்பதன் மூலம் கற்கத் தொடங்குகிறோம். இந்தக் கற்றலில் மற்றவர்களுடன் போட்டியிடவும் முடியும். நாம் ஒரு கணக்கைத் தேர்ந்தெடுத்து நண்பர்களை உருவாக்கலாம். நிச்சயமாக, முதலில் நீங்கள் ஹிரகனா கடகனா போன்ற எழுத்துக்களை மனப்பாடம் செய்ய வேண்டும். நீங்கள் ஒரு தளத்தையும் அமைக்கலாம். நீங்கள் கற்றுக்கொள்ள விரும்பினால், நிறுவவும், இது ஒரு நல்ல பயன்பாடு, நான் அதை விரும்பினேன்💖🎀</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-23">23 ஜூலை, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-15" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 17" data-review-tone="2" data-long-review tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>பல செயலிகளை முயன்ற பிறகு இறுதியாக சரியான, மகிழ்ச்சியான செயலி கிடைத்தது. இலவசப் பதிப்பே அருமை; சந்தாவுடன் இதற்கு இணை இல்லை.</p>
-            <cite>Davide</cite>
+            <p id="review-text-16">நான் முதலில் முயற்சி செய்ய விரும்பிய அடிப்படை பதிப்பில் இருக்கிறேன், ஆனால் மிகவும் சிறப்பாக உருவாக்கப்பட்டுள்ளது. கார்டுகளைத் திறக்க உறைகளைத் திறக்கும் யோசனை புத்திசாலித்தனமானது, கதையின் பகுதியும் மிகவும் அருமையாக உள்ளது மற்றும் இலக்கணமும் நன்றாக உள்ளது, நிலை n5 போன்றவற்றுடன் இணைக்கப்பட்டுள்ளது. ஏதேனும் சலுகை இருந்தால், நான் நிச்சயமாக பிரீமியம் பதிப்பிற்கு மாறுவேன், ஆனால் மிகவும் பரிந்துரைக்கப்படுகிறது!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-23">23 ஜூலை, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-16" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
-          <blockquote class="review-slide" data-review-slide tabindex="-1">
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 18" data-review-tone="3" tabindex="-1">
             <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
-            <p>கற்றலுக்கான உண்மையிலேயே வித்தியாசமான செயலி. அட்டைகள் முக்கியப் பங்கு வகிக்கின்றன; வினாடி வினாக்களும் கற்றல் முறையும் நன்றாக வடிவமைக்கப்பட்டுள்ளன. எந்தக் கேள்விக்கும் பதிலளிக்க குழுவும் எப்போதும் தயாராக உள்ளது.</p>
-            <cite>ガブZero3DArt</cite>
+            <p id="review-text-17">அருமை!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-07-18">18 ஜூலை, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-17" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 19" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-18">நான் கஞ்சிடானை விரும்புகிறேன்</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-07-16">16 ஜூலை, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-18" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 20" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-19">நான் பயன்பாட்டை நிறுவினேன், ஆனால் முதல் பார்வையில் நான் முயற்சித்த பலரைப் போலல்லாமல் இது மிகவும் எளிமையான மற்றும் நன்கு தயாரிக்கப்பட்ட கட்டமைப்பைக் கொண்டுள்ளது. எழுத்து, புரிதல், நினைவாற்றல் மற்றும் பலவற்றை மேம்படுத்த பல்வேறு பயிற்சிகளுடன் நீங்கள் பயிற்சி செய்யலாம். மேலும், அன்பேக்கிங் யோசனை உண்மையிலேயே புத்திசாலித்தனமானது மற்றும் உடனடியாக ஒரு படத்தை காஞ்சியுடன் இணைக்க உங்களை அனுமதிக்கிறது. டெவலப்பர்களுக்கு வாழ்த்துக்கள், இந்தப் பாதையில் தொடருங்கள், ஏனென்றால் நீங்கள் உண்மையிலேயே ஒரு ரத்தினத்தை உருவாக்கியுள்ளீர்கள்.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-25">25 ஜூன், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-19" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 21" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-20">அழகான பயன்பாடு, முழுமையானது மற்றும் தொடர்ந்து படிக்க உங்களை ஊக்குவிக்கிறது, இதுவரை நான் முயற்சித்ததில் சிறந்தது. கேள்வி, பயிற்சியின் போது காஞ்சியின் பின்னணியில் உருவம் இல்லாமல் இருக்க வழி உள்ளதா? மற்றபடி நான் படத்தின் மீது கவனம் செலுத்துகிறேன், பக்கவாதம் மீது அல்ல, நன்றி</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-21">21 ஜூன், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-20" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 22" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-21">ஒருமுறை கண்களை மூடிக்கொண்டு செயலியைப் பதிவிறக்குங்கள், இது மிகவும் வேடிக்கையாகவும் வேடிக்கையாகவும் இருக்கிறது. உண்மையில், ஒரே நேரத்தில் விளையாடுவதற்கும் கற்றுக்கொள்வதற்கும் நீங்கள் இல்லாமல் ஒரு நாளும் போவதில்லை.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-21">21 ஜூன், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-21" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 23" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-22">கஞ்சியைக் கற்றுக்கொள்வது மற்றும் உற்சாகப்படுத்துவது போன்ற சலிப்பூட்டும் செயலை உருவாக்கும் அருமையான பயன்பாடு, jlpt இன் அனைத்து நிலைகளின் இலக்கணமும், நிறைய உரையாடல்களை நிலைகளால் வகுக்கப்படுவதும் அற்புதமானது, N3, N2 மற்றும் N1 நிலைகளுக்கு மேலும் உரையாடல்கள் சேர்க்கப்படும் என்று நம்புகிறேன், இது உறுதியான பயன்பாடாக இருக்கும்.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-06-20">20 ஜூன், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-22" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 24" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-23">பல முயற்சிகளுக்குப் பிறகு நான் இறுதியாக சரியான மற்றும் வேடிக்கையான பயன்பாட்டைக் கண்டேன் !!! இலவசம் மற்றும் ஏற்கனவே சரி ஆனால் சந்தாவுடன் அது தோற்கடிக்க முடியாததாகிவிடும்!!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-16">16 ஜூன், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-23" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 25" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-24">பயன்பாடு சொற்றொடர்களை மட்டும் இயக்காது, அது உங்களுக்குக் கற்பிக்கிறது</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-06-11">11 ஜூன், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-24" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 26" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-25">விளையாட்டுத்தனமான மற்றும் வேடிக்கையான அணுகுமுறை. அணுகக்கூடிய மற்றும் மேம்படுத்துவதற்கான பரிந்துரைகளுக்குத் திறந்திருக்கும் நட்பு மற்றும் குழு சமூகத்துடன் கருத்து வேறுபாடு. பெரிய.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-30">30 மே, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-25" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 27" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-26">காஞ்சி கற்க சிறந்த பயன்பாடு. அவற்றைப் பயிற்சி செய்ய இது பல முறைகளைக் கொண்டுள்ளது: எழுதுதல், ஃபிளாஷ் கார்டுகள், கேட்பது, தேர்வுகள் மற்றும் எனக்குப் பிடித்தவை: படம்/ஈமோஜி முறை. கஞ்சிடன் ஃபிளாஷ் கார்டுகள் போகிமொன்/டிஜிமான் விளையாடும் அட்டைகளின் பாணியில் உள்ளன. மற்ற ஃபிளாஷ் கார்டு பயன்பாடுகளைப் போல அவை சலிப்படையவில்லை.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-05-28">28 மே, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-26" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 28" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-27">அற்புதமானதை விட</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-19">19 மார்ச், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-27" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 29" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-28">நான் கஞ்சிடானைக் கண்டுபிடித்ததிலிருந்து, காஞ்சிக்கான எனது அணுகுமுறை முற்றிலும் சிறப்பாக மாறிவிட்டது. நான் இதில் மிகவும் மகிழ்ச்சியடைகிறேன்: பயன்பாடு கற்றலை திரவமாகவும், வேடிக்கையாகவும், இறுதியாக பயனுள்ளதாகவும் ஆக்குகிறது. கஞ்சியை சிரமமின்றி மனப்பாடம் செய்ய நான் தேடிக்கொண்டிருந்த கருவி அது. நீங்கள் தீவிரமாக ஜப்பானிய மொழியைக் கற்க விரும்பினால், இந்த ஆப் ஒரு கேம் சேஞ்சர் ஆகும். மிகவும் பரிந்துரைக்கப்படுகிறது! கற்றல் சிரமமாக காஞ்சி சுவரை நீங்கள் கடக்க முடியும் என்பதை சிறிது நேரத்திற்குப் பிறகு நீங்கள் புரிந்துகொள்வீர்கள்.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-18">18 மார்ச், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-28" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 30" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-29">கற்றலுக்கான பயன்பாடு மற்றவற்றிலிருந்து வேறுபட்டது. வினாடி வினாக்கள் மற்றும் கற்றல் முறை ஆகியவை நன்கு கட்டமைக்கப்பட்டிருப்பதைத் தவிர, அட்டை காரணி முக்கிய பங்கு வகிக்கிறது. எந்தவொரு கேள்விக்கும் பதிலளிக்க குழு எப்போதும் தயாராக உள்ளது.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-17">17 மார்ச், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-29" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 31" data-review-tone="0" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-30">⭐⭐⭐⭐⭐ கஞ்சி கற்க நான் முயற்சித்த மிகவும் சுவாரஸ்யமான பயன்பாடுகளில் ஒன்று. சேகரிக்கக்கூடிய அட்டை யோசனை படிப்பதை மிகவும் ஈடுபாட்டுடன் ஆக்குகிறது, மேலும் PvP சவால்கள் ஒரு நல்ல போட்டித் தன்மையைச் சேர்க்கின்றன. கதைகளும் நன்றாக எழுதப்பட்டு காஞ்சியை எளிதாக நினைவில் வைக்க உதவுகின்றன. இடைவெளி மீண்டும் மீண்டும் நன்றாக வேலை செய்கிறது மற்றும் JLPT முன்னேற்றம் தெளிவாக உள்ளது. சடோரி ரீடர் மற்றும் அங்கி போன்ற கருவிகளுடன் ஒருங்கிணைப்பது இன்னும் சிறப்பாக இருக்கும். ஒட்டுமொத்தமாக, மிகவும் சிறப்பாக உருவாக்கப்பட்ட பயன்பாடு.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-03-14">14 மார்ச், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-30" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 32" data-review-tone="1" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-31">நான் பல பயன்பாடுகளை முயற்சித்தேன், இது எல்லா அம்சங்களிலும் அவற்றை முறியடிக்கிறது.
+நீங்கள் கற்றுக்கொள்ளக்கூடிய புதிய காஞ்சியுடன் மற்றொரு பேக்கைத் திறக்கும்போது அது எப்போதும் உற்சாகமாக இருக்கும்.
+பல்வேறு வகையான வினாடி வினாக்கள் காஞ்சி பற்றிய உங்கள் அறிவைச் சரிபார்க்கின்றன, மேலும் புதிய சொற்களை நீங்கள் எவ்வளவு நன்றாகக் கற்றுக்கொண்டீர்கள் என்பதை உடனடி கருத்துகளைப் பெறுவீர்கள்.
+போட்டிக் கற்றலை விரும்புவோருக்கு, காஞ்சியை யார் வேகமாகவும் சிறப்பாகவும் அங்கீகரிப்பார்கள் என்பதை நீங்கள் பார்க்கக்கூடிய போர் அரங்கம் உள்ளது.
+குறைந்தபட்சம் ஆனால் கடைசியாக இல்லை, டெவலப்பர்கள் மிகவும் பதிலளிக்கக்கூடியவர்கள் மற்றும் பயன்பாட்டை மேம்படுத்துவதற்கான பரிந்துரைகளுக்குத் திறந்திருக்கிறார்கள்.
+உங்களுக்கு ஏதேனும் சிக்கல்கள் இருந்தால், ஆதரவு விரைவாகவும் பயனுள்ளதாகவும் இருக்கும்.
+எனவே நீங்கள் இறுதியாக கஞ்சியை கற்கக்கூடிய பயன்பாட்டைத் தேடுகிறீர்களானால், நீங்கள் அதைக் கண்டுபிடித்தீர்கள் என்று நினைக்கிறேன்.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 மார்ச், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-31" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 33" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-32">மேம்படுத்தல்: சமீபத்திய புதுப்பிப்பில் கார்டுகளின் மொழிபெயர்ப்பு சரி செய்யப்பட்டது, அது சரியானதாக இல்லை, ஆனால் மிகவும் சிறப்பாக இருந்தது. மேம்படுத்தல்: பயன்பாடு டெவலப்பர்களால் தீவிரமாக ஆதரிக்கப்படுகிறது. ஆதரவு கோரிக்கைகளுக்கு விரைவாக பதிலளிக்கிறது</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-05">5 மார்ச், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-32" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 34" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-33">நான் இந்த பயன்பாட்டை மிகவும் விரும்புகிறேன், அத்தகைய பயன்பாட்டிலிருந்து எனக்குத் தேவையான அனைத்தையும் இது கொண்டுள்ளது, டெவலப்பர்கள் தங்களால் முடிந்ததைச் செய்ததைப் போல் தெரிகிறது. சொல்லப்போனால், நான் கேட்ட அதே நாளில் என்னுடைய இரண்டு பிரச்சினைகளையும் தீர்க்க அவர்கள் எனக்கு உதவினார்கள், மிக்க நன்றி நண்பர்களே!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-03-04">4 மார்ச், 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-33" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 35" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-34">இது என்னை மிகவும் நேர்மறையாக ஆச்சரியப்படுத்தியது.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-19">19 பிப்ரவரி, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-34" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 36" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-35">நம்பமுடியாத, உண்மையில்</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-15">15 பிப்ரவரி, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-35" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 37" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-36">அழகான பயன்பாடு! உண்மையில் அதன் பின்னால் நிறைய பேரார்வம் இருக்கிறது! நல்லது!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-02-12">12 பிப்ரவரி, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-36" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 38" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-37">நீங்கள் ஜாப்பனீஸ் கற்கக்கூடிய ஒரு நல்ல ஆப்ஸ் என்று நான் நினைக்கிறேன். நான் கார்டுகளை சேகரிப்பதை மிகவும் விரும்புகிறேன் மற்றும் வண்ணங்கள் மற்றும் வடிவமைப்புகளை நான் மிகவும் பாராட்டுகிறேன்</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 ஜனவரி, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-37" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 39" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-38">நான் விண்ணப்பத்தை மிகவும் விரும்பினேன். சந்தா விலை கொஞ்சம் குறைவாக இருந்தால், நான் சந்தா வாங்குவேன். வருடாந்திர கட்டணம் குறைவாக இருந்தால், நான் அதை வாங்க முடியும். அல்லது வாழ்நாள் விருப்பத்தின் விலை வருடாந்திர கட்டணத்தை விட குறைவாக இருந்தால், மற்ற எல்லாவற்றிலும் நான் திருப்தி அடைகிறேன்.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-25">25 ஜனவரி, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-38" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 40" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-39">கற்றலைத் தூண்டுவதற்கான புதுமையான மற்றும் வேடிக்கையான யோசனையுடன் கூடிய அழகான பயன்பாடு.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-23">23 ஜனவரி, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-39" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 41" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-40">நான் டிக்டாக்கில் பயன்பாட்டைக் கண்டுபிடித்து உடனடியாக பதிவிறக்கம் செய்தேன். நான் இதை இரண்டு வாரங்களாகப் பயன்படுத்துகிறேன் (நான் இப்போது குழுசேர்ந்துள்ளேன்) மற்றும் நான் அதை விரும்புகிறேன், இது ஒரு தொடக்க ஜப்பானிய கற்றவராக நான் தேடுவது தான். மேலும் ஆதரவு நன்றாக இருந்தது! நான் கஞ்சியை ஈர்க்கும் விதத்தில் கற்றுக் கொண்டிருக்கிறேன், அது எனக்கு மிகவும் பயனுள்ளதாக இருக்கிறது! மிகவும் பரிந்துரைக்கப்படுகிறது</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2026-01-23">23 ஜனவரி, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-40" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 42" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-41">அற்புதமான பயன்பாடு! yi, ye, wi, wu மற்றும் we ஆகியவற்றிற்கு கானாவைச் சேர்க்க முடியுமா?</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-19">19 ஜனவரி, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-41" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 43" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-42">சுவாரஸ்யமான விண்ணப்பம். சீட்டாட்டம் விளையாட்டுக்காக கூர்மைப்படுத்துதல். டெவலப்பர்கள் முயற்சி செய்கிறார்கள் என்பது தெளிவாகிறது. மற்றும் மேம்பாட்டுக் குழுவுடன் விரைவான தொடர்புக்கு ஒரு பெரிய பிளஸ்.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-15">15 ஜனவரி, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-42" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 44" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-43">இதுவரை மிகவும் சுத்திகரிக்கப்பட்ட, சுவாரஸ்யமான மற்றும் நடைமுறை!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2026-01-12">12 ஜனவரி, 2026</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-43" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 45" data-review-tone="2" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-44">நான் இந்த பயன்பாட்டை விரும்புகிறேன் மற்றும் நான் அதை தினமும் பயன்படுத்துகிறேன்.  ஆந்தை அடிப்படையிலான பயன்பாடு மிகவும் பயங்கரமானதாகிவிட்டது, நான் அதைப் பயன்படுத்துவதை நிறுத்த வேண்டியிருந்தது, ஆனால் இன்னும் கொஞ்சம் ஜப்பானிய மொழியைப் பயிற்சி செய்யவும் கற்றுக்கொள்ளவும் எனக்கு ஏதாவது உதவ வேண்டும்.  வெவ்வேறு கஞ்சியை அடையாளம் காண கற்றுக்கொள்ள உதவும் ஒரு அற்புதமான கருவி Kanjidon.
+
+தயவுசெய்து நல்ல வேலையைத் தொடருங்கள், ஆந்தையின் தவறுகளைச் செய்யாதீர்கள்!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-18">18 டிசம்பர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-44" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 46" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-45">கஞ்சி படிப்பதில் முயற்சி செய்த எவருக்கும் அது எவ்வளவு கடினமான மற்றும் சிக்கலானது என்பதை அறிவார்கள். கஞ்சிடோனின் அணுகுமுறை முற்றிலும் வேறுபட்டது. இது விளையாட்டு மற்றும் கற்றலை ஒருங்கிணைக்கிறது, புத்திசாலித்தனம்!</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-12-01">1 டிசம்பர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-45" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 47" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-46">நான் எப்போதும் விளையாடுவதன் மூலம் கற்றுக்கொண்டேன், எனவே பயன்பாட்டின் பாணியை நான் மிகவும் பாராட்டுகிறேன்! ஜப்பானிய மொழியைப் பயிற்சி செய்வதைத் தொடர படிப்பு அமர்வின் முடிவில் மிகவும் பயனுள்ளதாக இருக்கும்! 🎌</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-20">20 நவம்பர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-46" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 48" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-47">மிகவும் எளிதான மற்றும் வேடிக்கையான பயன்பாடு! இது பல சுவாரசியமான பிரிவுகளைக் கொண்டுள்ளது, சில கொஞ்சம் மறைக்கப்பட்டு, கண்டுபிடிக்கப்படுவதற்குக் காத்திருக்கிறது, உங்களைப் பயிற்றுவிக்கவும் புதிய கஞ்சியைக் கற்றுக்கொள்ளவும்! 👏 சிறப்பாக மட்டுமே வர முடியும்</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-19">19 நவம்பர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-47" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 49" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-48">இறுதியாக நன்கு கட்டமைக்கப்பட்ட பயன்பாடு! மனப்பாடம் செய்வதற்கு வேடிக்கையாகவும் பயனுள்ளதாகவும் இருக்கிறது! 5 ⭐️</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-17">17 நவம்பர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-48" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 50" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-49">அனைத்து நிலைகளிலும் ஜப்பானிய மொழியைக் கற்க/திருத்துவதற்கான அருமையான பயன்பாடு. எளிதான, உள்ளுணர்வு மற்றும் முழுமையானது.</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-14">14 நவம்பர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-49" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 51" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-50">ஜப்பானிய மொழியைப் பயிற்றுவிக்கவும் படிக்கவும் விரும்புபவர்களுக்கான சிறந்த பயன்பாடு, எளிமையானது, உள்ளுணர்வு மற்றும் மிகவும் வேடிக்கையானது</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-11-13">13 நவம்பர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-50" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 52" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-51">மிகவும் பயனுள்ள</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-11-10">10 நவம்பர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-51" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 53" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-52">மிகவும் பயனுள்ளதாக இருக்கிறது, நான் நிறைய கஞ்சி கற்றுக் கொண்டிருக்கிறேன் மற்றும் மிகவும் வேடிக்கையாக இருக்கிறேன்! விளம்பரங்கள் இல்லை, பயன்பாடுகளில் இது மிகவும் அரிதான விஷயம், இப்போது அனைவரிடமும் உள்ளது, மிகவும் அருமை</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-31">31 அக்டோபர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-52" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 54" data-review-tone="3" data-long-review tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-53">நான் பயன்பாட்டை விரும்புகிறேன். இது மிகவும் காட்சியானது மற்றும் இந்த வழியில் கற்றுக்கொள்வது எளிதானது (ஒவ்வொரு அட்டையிலும் படங்கள், அதன் உச்சரிப்பு மற்றும் ஒரு எடுத்துக்காட்டு வாக்கியம் உள்ளது). இது மினி ரீடிங்குகளையும் கொண்டுள்ளது (ஜப்பானிய எழுத்துக்களை ரோமாஜி மற்றும் ஸ்பானிஷ் மொழிகளில் பார்க்கலாம்). நீங்கள் விரைவாகக் கற்றுக் கொள்ள விரும்பினால் மற்றும் பார்வைக்கு மிகவும் பயனுள்ளதாக இருக்கும். உங்கள் பயிற்சிகள் மிகவும் நன்றாக உள்ளது. என்னிடம் இலவச பதிப்பு உள்ளது, அது எனக்கு நிறைய உதவுகிறது. பதிவிறக்கம் செய்வது மதிப்பு. 👌🏼✨</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-26">26 அக்டோபர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-53" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 55" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-54">தளம் மேம்படுத்தப்பட்டுள்ளது, இது நல்லது, கற்றுக்கொள்வது எளிது, வேகமானது மற்றும் ஹிரகனா, கடகனா மற்றும் கஞ்சி ஆகியவற்றைக் கற்க பல வழிகள் உள்ளன.</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-24">24 அக்டோபர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-54" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 56" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-55">நான் ஜப்பானிய மொழியை வேகமாக கற்றுக்கொள்வது மிகவும் அருமையாக இருக்கிறது</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-17">17 அக்டோபர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-55" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 57" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-56">கஞ்சி கற்க மிகவும் பயனுள்ள பயன்பாடு</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-10-05">5 அக்டோபர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-56" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 58" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-57">இந்த அப்ளிகேஷன் மிகவும் அருமையாக உள்ளது மற்றும் கற்கும் போது கற்கும் வகையில் விளையாடுவது நல்லது</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-09">9 செப்டம்பர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-57" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 59" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-58">நல்லது</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-05">5 செப்டம்பர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-58" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 60" data-review-tone="1" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-59">அற்புதமான பயன்பாடு! இப்படிக் கற்றுக்கொள்வது எளிதானது மற்றும் வேடிக்கையானது, ஒரு விளையாட்டைப் போல அட்டைகளைச் சேகரிப்பது உங்களைத் தூண்டுகிறது, மேலும் வினாடி வினாக்களும் உங்களுக்கு மிகவும் உதவுகின்றன!</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-04">4 செப்டம்பர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-59" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 61" data-review-tone="2" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-60">இந்த பயன்பாட்டின் காஞ்சி கற்றல் மிருகம்... கார்டுகளைச் சேகரித்து, வினாடி வினாக்களை அடித்து நொறுக்கி, ஒரு சார்பு, வேடிக்கையான பணிகள் மற்றும் BS இல்லை. ஜப்பான் மேதாவிகளுக்கு ஏற்றது. பிற பயன்பாடுகளின் சலிப்பான முட்டாள்தனம் இல்லாமல் காஞ்சியை கற்க இந்த பயன்பாடு சிறந்த வழியாகும்</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-09-01">1 செப்டம்பர், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-60" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="google-play" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 62" data-review-tone="3" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-61">மிகவும் தகவல் மற்றும் பயன்பாடு பயன்படுத்த எளிதானது. பாராட்டுக்கள்! 👏</p>
+            <div class="review-attribution"><span>Google Play</span><time datetime="2025-08-31">31 ஆகஸ்ட், 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-61" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
+          </blockquote>
+          <blockquote class="review-slide" data-review-slide data-store="app-store" role="group" aria-roledescription="மதிப்புரை" aria-label="63-இல் 63" data-review-tone="0" tabindex="-1">
+            <div class="review-stars"><span aria-hidden="true">★★★★★</span><span class="sr-only">5-இல் 5 நட்சத்திரங்கள்</span></div>
+            <p id="review-text-62">இறுதியாக ஜப்பானிய கஞ்சியைக் கற்க ஒரு வேடிக்கையான ஆப்ஸ்... நான் எப்போதுமே சலிப்பான மற்றும் ஏமாற்றமளிக்கும் ஆப்ஸைக் கண்டேன், ஆனால் இறுதியாக இதோ வண்ணமயமான மற்றும் விளையாட்டுத்தனமான ஒன்று. பின்னர் வினாடி வினாக்கள் சூப்பர் இலக்கு மற்றும் உண்மையிலேயே பயனுள்ளதாக இருக்கும். வாழ்த்துகள்</p>
+            <div class="review-attribution"><span>App Store</span><time datetime="2025-07-15">15 ஜூலை, 2025</time><button hidden type="button" class="review-expand" aria-expanded="false" aria-controls="review-text-62" aria-label="முழு மதிப்பாய்வைப் படியுங்கள்" data-collapse-label="மதிப்பாய்வைச் சுருக்கவும்" data-expand-label="முழு மதிப்பாய்வைப் படியுங்கள்"><span aria-hidden="true">⌄</span></button></div>
           </blockquote>
           </div>
         </div>
         <div class="review-carousel-controls">
           <button class="review-carousel-button" type="button" data-review-previous aria-label="முந்தைய மதிப்புரை"><span aria-hidden="true">←</span></button>
-          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{total}-இல் {current}">18-இல் 1</p>
+          <p class="review-carousel-position" data-review-position aria-live="polite" data-position-template="{total}-இல் {current}">63-இல் 1</p>
           <button class="review-carousel-button" type="button" data-review-next aria-label="அடுத்த மதிப்புரை"><span aria-hidden="true">→</span></button>
         </div>
+        <div class="review-latest-slot"><button type="button" class="review-latest" data-review-latest hidden>சமீபத்திய மதிப்பாய்வுக்குத் திரும்பு</button></div>
       </div>
       </div>
     </section>
@@ -678,6 +912,7 @@
       </a>
     </div>
   </aside>
+  <a class="home-back-to-top" href="#top" hidden aria-label="Kanjidon, மேலே திரும்பு"><span aria-hidden="true">↑</span></a>
 
   <script src="/card-flip.js?v=20261007-collector-immediate" defer></script>
   <script src="/home-motion.js?v=20260924" defer></script>
@@ -724,46 +959,116 @@
         const next = carousel.querySelector('[data-review-next]');
         const position = carousel.querySelector('[data-review-position]');
         const template = position.dataset.positionTemplate;
-        let activeIndex = 0;
+        const latest = carousel.querySelector('[data-review-latest]');
+        const looping = carousel.classList.contains('review-store-carousel');
+        const track = carousel.querySelector('.review-carousel-track');
+        let activeIndex = -1;
+        let pendingWrap = false;
+        let queuedStep = 0;
+        const rtl = getComputedStyle(viewport).direction === 'rtl';
         let dragPointerId = null;
         let dragStartX = 0;
         let dragStartScrollLeft = 0;
         let dragMoved = false;
 
+        const edgeCount = looping ? 2 : 0;
+        const copies = new Map();
+        let rendered = slides;
+        if (looping) {
+          const clone = (slide) => {
+            const copy = slide.cloneNode(true);
+            copy.removeAttribute('data-review-slide');
+            copy.removeAttribute('tabindex');
+            copy.querySelector('p').removeAttribute('id');
+            copy.querySelector('.review-expand').remove();
+            copy.setAttribute('aria-hidden', 'true');
+            copy.inert = true;
+            copies.set(slide, [...(copies.get(slide) || []), copy]);
+            return copy;
+          };
+          track.prepend(...slides.slice(-edgeCount).map(clone));
+          track.append(...slides.slice(0, edgeCount).map(clone));
+          rendered = [...track.children];
+          slides.forEach(slide => { slide.inert = true; });
+          carousel.classList.add('is-looping');
+        }
+
+        const center = (slide, behavior) => {
+          const rect = slide.getBoundingClientRect();
+          const middle = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
+          viewport.scrollTo({ left: viewport.scrollLeft + rect.left + rect.width / 2 - middle, behavior });
+        };
+
+        const refreshDisclosure = () => {
+          if (!looping || activeIndex < 0) return;
+          const slide = slides[activeIndex];
+          const text = slide.querySelector('p');
+          const button = slide.querySelector('.review-expand');
+          button.hidden = !slide.hasAttribute('data-expanded') && text.scrollHeight <= text.clientHeight + 1;
+        };
         const updatePosition = (index) => {
-          activeIndex = (index + slides.length) % slides.length;
+          const newIndex = (index + slides.length) % slides.length;
+          if (newIndex === activeIndex) return;
+          const mark = (i, active) => {
+            slides[i].setAttribute('aria-current', String(active));
+            if (!looping) return;
+            slides[i].inert = !active;
+            slides[i].classList.toggle('is-current', active);
+            if (!active) {
+              slides[i].removeAttribute('data-expanded');
+              const button = slides[i].querySelector('.review-expand');
+              button.hidden = true;
+              button.setAttribute('aria-expanded', 'false');
+              button.setAttribute('aria-label', button.dataset.expandLabel);
+            }
+            copies.get(slides[i])?.forEach(copy => copy.classList.toggle('is-current', active));
+          };
+          if (activeIndex >= 0) mark(activeIndex, false);
+          activeIndex = newIndex;
+          if (latest) latest.hidden = newIndex < 2;
+          mark(activeIndex, true);
+          refreshDisclosure();
           position.textContent = template
             .replace('{current}', String(activeIndex + 1))
             .replace('{total}', String(slides.length));
-          slides.forEach((slide, slideIndex) => slide.setAttribute('aria-current', String(slideIndex === activeIndex)));
         };
 
         const goTo = (index, focusSlide = false) => {
           const targetIndex = (index + slides.length) % slides.length;
           updatePosition(targetIndex);
-          slides[targetIndex].scrollIntoView({
-            behavior: reducedMotion ? 'auto' : 'smooth',
-            block: 'nearest',
-            inline: 'center',
-          });
+          const behavior = reducedMotion ? 'instant' : 'smooth';
+          if (looping) {
+            pendingWrap = index < 0 || index >= slides.length;
+            center(rendered[index + edgeCount], behavior);
+          } else {
+            slides[targetIndex].scrollIntoView({ behavior, block: 'nearest', inline: 'center' });
+          }
           if (focusSlide) slides[targetIndex].focus({ preventScroll: true });
         };
 
-        previous.addEventListener('click', () => goTo(activeIndex - 1));
-        next.addEventListener('click', () => goTo(activeIndex + 1));
+        const step = (direction, focusSlide = false) => {
+          if (pendingWrap) {
+            queuedStep = direction;
+            return;
+          }
+          goTo(activeIndex + direction, focusSlide);
+        };
+        previous.addEventListener('click', () => step(-1));
+        next.addEventListener('click', () => step(1));
         viewport.addEventListener('keydown', (event) => {
           if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
           event.preventDefault();
-          goTo(activeIndex + (event.key === 'ArrowRight' ? 1 : -1), true);
+          step((event.key === 'ArrowRight') !== rtl ? 1 : -1, true);
         });
 
         const closestSlideIndex = () => {
           const viewportCenter = viewport.getBoundingClientRect().left + viewport.clientWidth / 2;
-          return slides.reduce((best, slide, index) => {
+          const closest = rendered.reduce((best, slide, index) => {
             const rect = slide.getBoundingClientRect();
             const distance = Math.abs(rect.left + rect.width / 2 - viewportCenter);
             return distance < best.distance ? { index, distance } : best;
           }, { index: 0, distance: Infinity }).index;
+          return closest - edgeCount;
         };
 
         const resetDrag = () => {
@@ -775,7 +1080,7 @@
         };
 
         viewport.addEventListener('pointerdown', (event) => {
-          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary) return;
+          if (event.pointerType !== 'mouse' || event.button !== 0 || !event.isPrimary || event.target.closest('button')) return;
           dragPointerId = event.pointerId;
           dragStartX = event.clientX;
           dragStartScrollLeft = viewport.scrollLeft;
@@ -788,8 +1093,7 @@
           if (event.pointerId !== dragPointerId) return;
           const deltaX = event.clientX - dragStartX;
           dragMoved ||= Math.abs(deltaX) > 3;
-          const direction = getComputedStyle(viewport).direction === 'rtl' ? 1 : -1;
-          viewport.scrollLeft = dragStartScrollLeft + deltaX * direction;
+          viewport.scrollLeft = dragStartScrollLeft - deltaX;
           if (dragMoved) event.preventDefault();
         });
 
@@ -806,18 +1110,51 @@
           goTo(closestSlideIndex());
         });
 
-        let scrollTimer;
-        viewport.addEventListener('scroll', () => {
-          window.clearTimeout(scrollTimer);
-          scrollTimer = window.setTimeout(() => {
-            if (dragPointerId === null) updatePosition(closestSlideIndex());
-          }, 90);
-        }, { passive: true });
+        const settle = () => {
+          if (dragPointerId !== null) return;
+          const index = closestSlideIndex();
+          updatePosition(index);
+          if (looping && (index < 0 || index >= slides.length)) center(slides[activeIndex], 'instant');
+          pendingWrap = false;
+          if (queuedStep) {
+            const direction = queuedStep;
+            queuedStep = 0;
+            step(direction);
+          }
+        };
+        if ('onscrollend' in viewport) {
+          viewport.addEventListener('scrollend', settle);
+        } else {
+          let scrollTimer;
+          viewport.addEventListener('scroll', () => {
+            window.clearTimeout(scrollTimer);
+            scrollTimer = window.setTimeout(settle, 100);
+          }, { passive: true });
+        }
         updatePosition(0);
+        if (looping) {
+          latest.addEventListener('click', () => {
+            pendingWrap = false;
+            queuedStep = 0;
+            updatePosition(0);
+            center(slides[0], 'instant');
+            slides[0].focus({ preventScroll: true });
+          });
+          center(slides[0], 'instant');
+          viewport.addEventListener('click', event => {
+            const button = event.target.closest('.review-expand');
+            if (!button) return;
+            const expanded = slides[activeIndex].toggleAttribute('data-expanded');
+            button.setAttribute('aria-expanded', String(expanded));
+            button.setAttribute('aria-label', expanded ? button.dataset.collapseLabel : button.dataset.expandLabel);
+          });
+          if (window.ResizeObserver) new ResizeObserver(refreshDisclosure).observe(viewport);
+        }
       }
 
       const stickyBar = document.getElementById('stickyDownload');
       const hero = document.getElementById('top');
+      const backToTop = document.querySelector('.home-back-to-top');
       const downloadSection = document.getElementById('download');
       const footer = document.querySelector('footer');
       const appleBadge = stickyBar.querySelector('.sticky-ios');
@@ -838,6 +1175,7 @@
       const updateStickyBar = () => {
         updateScheduled = false;
         const hasPassedHero = window.scrollY > heroThreshold;
+        backToTop.hidden = window.scrollY < window.innerHeight;
         const isNearDestination = downloadVisible || footerVisible;
         const shouldShow = hasPassedHero && !isNearDestination;
 
